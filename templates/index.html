@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bengaluru house price estimator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <h1>Bengaluru house prices</h1>
+      <p class="lede">Describe a home to get a price estimate, then see real listings of similar homes and other areas that fit your budget.</p>
+      <dl class="facts" id="facts">
+        <div class="f-mari"><dt>Homes in the data</dt><dd id="kHomes">-</dd></div>
+        <div class="f-teal"><dt>Locations</dt><dd id="kLocs">-</dd></div>
+        <div class="f-pink"><dt>Median price</dt><dd id="kPrice">-</dd></div>
+        <div class="f-sky"><dt>Median per sq ft</dt><dd id="kPpsf">-</dd></div>
+      </dl>
+    </div>
+    <div class="skyline" aria-hidden="true"></div>
+  </header>
+
+  <main class="wrap">
+    {% if model_error %}
+    <div class="banner" role="alert">{{ model_error }}</div>
+    {% endif %}
+
+    <section class="estimate" aria-label="Price estimator">
+      <form id="form" class="panel tone-jac form" novalidate>
+        <h2>Home details</h2>
+
+        <div class="field">
+          <label for="location">Location</label>
+          <div class="combo" id="combo">
+            <input id="location" type="text" role="combobox" aria-autocomplete="list"
+                   aria-expanded="false" aria-controls="locList" autocomplete="off"
+                   placeholder="Search all locations" value="Whitefield" required>
+            <button type="button" class="combo-btn" id="comboBtn" tabindex="-1" aria-label="Show all locations">
+              <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul id="locList" role="listbox" hidden></ul>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="sqft">Total area (sq ft)</label>
+          <div class="sqft-row">
+            <input id="sqft" name="total_sqft" type="number" min="300" max="15000" step="10" value="1200" required>
+            <input id="sqftRange" type="range" min="300" max="5000" step="50" value="1200" aria-label="Area slider">
+          </div>
+        </div>
+
+        <div class="steppers">
+          <div class="field">
+            <span id="bhkLabel" class="lbl">Bedrooms (BHK)</span>
+            <div class="stepper" role="group" aria-labelledby="bhkLabel">
+              <button type="button" data-step="-1" data-target="bhk" aria-label="Fewer bedrooms">&minus;</button>
+              <output id="bhkOut">2</output>
+              <button type="button" data-step="1" data-target="bhk" aria-label="More bedrooms">+</button>
+            </div>
+          </div>
+          <div class="field">
+            <span id="bathLabel" class="lbl">Bathrooms</span>
+            <div class="stepper" role="group" aria-labelledby="bathLabel">
+              <button type="button" data-step="-1" data-target="bath" aria-label="Fewer bathrooms">&minus;</button>
+              <output id="bathOut">2</output>
+              <button type="button" data-step="1" data-target="bath" aria-label="More bathrooms">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="budget">Your budget (&#8377; lakh)</label>
+          <input id="budget" type="number" min="5" max="5000" step="1" inputmode="numeric" placeholder="Optional, for example 80">
+          <small class="muted">Leave it empty to compare with the estimate instead.</small>
+        </div>
+
+        <p class="form-error" id="formError" role="alert" hidden></p>
+        <button class="go" type="submit" id="goBtn">Estimate price</button>
+
+        <div class="recent" id="recent" hidden>
+          <p class="lbl">Recent estimates</p>
+          <div class="chips" id="chips"></div>
+        </div>
+      </form>
+
+      <section class="result" aria-live="polite" aria-label="Estimate">
+        <p class="r-label">Estimated price</p>
+        <p class="r-price" id="rPrice">-</p>
+        <p class="r-range" id="rRange" hidden></p>
+        <p class="r-sub" id="rSub">Fill in the details to see an estimate.</p>
+        <p class="r-budget" id="rBudget" hidden></p>
+
+        <div class="place" id="place" hidden>
+          <p class="place-title" id="placeTitle"></p>
+          <div class="track" id="track">
+            <span class="band" id="band"></span>
+            <span class="tick" id="tickMed"></span>
+            <span class="pin" id="pin"><i></i></span>
+          </div>
+          <div class="track-labels">
+            <span id="tLow"></span>
+            <span id="tMed"></span>
+            <span id="tHigh"></span>
+          </div>
+          <p class="place-note" id="placeNote"></p>
+        </div>
+      </section>
+    </section>
+
+    <section class="block" id="homesBlock" aria-label="Homes like yours" hidden>
+      <div class="block-head">
+        <h2 id="hereTitle">Similar homes</h2>
+        <p class="muted" id="hereHint"></p>
+      </div>
+      <div class="cards" id="hereCards"></div>
+
+      <div class="block-head gap">
+        <h2 id="altTitle">Other areas near your budget</h2>
+        <p class="muted" id="altHint"></p>
+      </div>
+      <div class="cards" id="altCards"></div>
+
+      <article class="panel tone-sky wide-chart">
+        <h2 id="areaChartTitle">Your home among homes in this area</h2>
+        <p class="hint">Each dot is a listing. The gold marker is your estimate.</p>
+        <div class="chart-box tall"><canvas id="chArea"></canvas></div>
+      </article>
+    </section>
+
+    <div class="block-head across"><h2>Across Bengaluru</h2></div>
+    <section class="charts" aria-label="Market overview">
+      <article class="panel tone-jac c-wide">
+        <h2>Where homes cost most per sq ft</h2>
+        <p class="hint">Median price per sq ft in the ten priciest locations with at least 10 listings.</p>
+        <div class="chart-box tall"><canvas id="chLoc"></canvas></div>
+      </article>
+
+      <article class="panel tone-teal c-narrow">
+        <h2>How prices are spread</h2>
+        <p class="hint">Number of homes in each price band, in lakh.</p>
+        <div class="chart-box tall"><canvas id="chHist"></canvas></div>
+      </article>
+
+      <article class="panel tone-mari c-wide">
+        <h2>Size against price</h2>
+        <p class="hint">Each dot is one home. Bigger homes cost more, but the spread widens.</p>
+        <div class="chart-box tall"><canvas id="chScatter"></canvas></div>
+      </article>
+
+      <article class="panel tone-pink c-narrow">
+        <h2>Price by bedrooms</h2>
+        <p class="hint">Median price in lakh for each BHK size.</p>
+        <div class="chart-box tall"><canvas id="chBhk"></canvas></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p id="modelNote">Prices are in lakh (1 lakh = 100,000 rupees). The estimate comes from a Ridge regression, while the similar homes are real listings from the dataset.</p>
+  </footer>
+
+  <script type="application/json" id="locData">{{ loc_info|tojson }}</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

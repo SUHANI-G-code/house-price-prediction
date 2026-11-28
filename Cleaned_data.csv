@@ -1,0 +1,3940 @@
+,location,total_sqft,bath,price,bhk
+0,1st Phase JP Nagar,2825.0,4.0,250.0,4
+1,1st Phase JP Nagar,1875.0,3.0,167.0,3
+2,1st Phase JP Nagar,1394.0,2.0,100.0,2
+3,1st Phase JP Nagar,1077.0,2.0,93.0,2
+4,1st Phase JP Nagar,1590.0,3.0,131.0,3
+5,1st Phase JP Nagar,2180.0,3.0,210.0,3
+6,1st Phase JP Nagar,2077.0,3.0,175.0,3
+7,1st Phase JP Nagar,1205.0,2.0,85.0,2
+8,1st Phase JP Nagar,2615.0,5.0,222.0,4
+9,5th Phase JP Nagar,1150.0,3.0,52.5,2
+11,5th Phase JP Nagar,600.0,1.0,30.0,1
+12,5th Phase JP Nagar,1000.0,2.0,48.0,2
+13,5th Phase JP Nagar,1350.0,2.0,75.0,3
+14,5th Phase JP Nagar,1030.0,2.0,57.0,2
+15,5th Phase JP Nagar,1190.0,2.0,61.8,2
+16,5th Phase JP Nagar,1080.0,2.0,53.0,2
+17,5th Phase JP Nagar,1041.0,2.0,54.0,2
+18,5th Phase JP Nagar,1450.0,2.0,73.0,3
+19,7th Phase JP Nagar,1080.0,2.0,72.0,2
+20,7th Phase JP Nagar,1270.0,2.0,93.0,2
+21,7th Phase JP Nagar,1420.0,2.0,100.0,3
+22,7th Phase JP Nagar,1245.0,2.0,94.0,2
+23,7th Phase JP Nagar,1175.0,2.0,82.0,2
+24,7th Phase JP Nagar,1400.0,2.0,95.0,3
+25,7th Phase JP Nagar,2225.0,3.0,160.0,3
+26,7th Phase JP Nagar,1050.0,2.0,71.0,2
+27,7th Phase JP Nagar,1450.0,2.0,100.0,3
+28,7th Phase JP Nagar,1420.0,2.0,96.0,3
+29,7th Phase JP Nagar,1680.0,3.0,120.0,3
+30,7th Phase JP Nagar,980.0,2.0,69.0,2
+31,7th Phase JP Nagar,1180.0,2.0,72.0,2
+33,7th Phase JP Nagar,1270.0,2.0,83.0,2
+34,7th Phase JP Nagar,2503.0,4.0,188.0,4
+36,7th Phase JP Nagar,1575.0,2.0,110.0,3
+37,7th Phase JP Nagar,1850.0,3.0,140.0,3
+38,7th Phase JP Nagar,1575.0,2.0,120.0,3
+39,7th Phase JP Nagar,1680.0,3.0,120.0,3
+40,7th Phase JP Nagar,1175.0,2.0,82.5,2
+41,7th Phase JP Nagar,1215.0,2.0,90.0,2
+42,7th Phase JP Nagar,1050.0,2.0,75.0,2
+43,7th Phase JP Nagar,1300.0,3.0,89.13,3
+44,7th Phase JP Nagar,1130.0,2.0,73.0,2
+45,7th Phase JP Nagar,1450.0,3.0,100.0,3
+46,7th Phase JP Nagar,1275.0,2.0,87.0,2
+48,7th Phase JP Nagar,1680.0,3.0,117.0,3
+49,7th Phase JP Nagar,1000.0,2.0,53.0,2
+50,7th Phase JP Nagar,1680.0,3.0,125.0,3
+51,7th Phase JP Nagar,1460.0,2.0,100.0,3
+53,7th Phase JP Nagar,1200.0,2.0,62.5,2
+54,7th Phase JP Nagar,1000.0,2.0,70.65,2
+55,7th Phase JP Nagar,1080.0,2.0,75.0,2
+56,7th Phase JP Nagar,1680.0,3.0,125.0,3
+58,7th Phase JP Nagar,1100.0,3.0,60.0,2
+60,7th Phase JP Nagar,1680.0,3.0,117.0,3
+61,7th Phase JP Nagar,1050.0,2.0,77.0,2
+62,7th Phase JP Nagar,1050.0,2.0,75.0,2
+63,7th Phase JP Nagar,1040.0,2.0,75.0,2
+64,7th Phase JP Nagar,1400.0,2.0,95.0,3
+65,7th Phase JP Nagar,1800.0,3.0,130.0,3
+66,7th Phase JP Nagar,1050.0,2.0,68.0,2
+67,7th Phase JP Nagar,1000.0,2.0,60.0,2
+68,7th Phase JP Nagar,1680.0,3.0,125.0,3
+69,7th Phase JP Nagar,1050.0,2.0,77.47,2
+70,7th Phase JP Nagar,1270.0,2.0,80.0,2
+71,7th Phase JP Nagar,1680.0,3.0,122.0,3
+72,7th Phase JP Nagar,1130.0,2.0,85.0,2
+73,7th Phase JP Nagar,1680.0,3.0,130.0,3
+74,7th Phase JP Nagar,980.0,2.0,77.44,2
+77,7th Phase JP Nagar,1976.0,3.0,145.0,3
+78,7th Phase JP Nagar,1600.0,2.0,110.0,3
+80,7th Phase JP Nagar,1450.0,2.0,102.0,3
+81,7th Phase JP Nagar,1575.0,2.0,110.0,3
+83,7th Phase JP Nagar,750.0,1.0,47.0,1
+84,7th Phase JP Nagar,1430.0,2.0,102.0,3
+85,7th Phase JP Nagar,1128.0,2.0,60.0,2
+86,8th Phase JP Nagar,451.0,1.0,29.9,1
+87,8th Phase JP Nagar,1062.0,2.0,42.47,2
+88,8th Phase JP Nagar,1455.0,3.0,73.31,3
+89,8th Phase JP Nagar,871.0,2.0,55.0,2
+90,8th Phase JP Nagar,1098.0,2.0,43.91,2
+91,8th Phase JP Nagar,1062.0,2.0,42.47,2
+92,8th Phase JP Nagar,500.0,1.0,31.0,1
+93,8th Phase JP Nagar,909.0,2.0,40.9,2
+94,8th Phase JP Nagar,500.0,1.0,30.0,1
+96,8th Phase JP Nagar,1504.0,2.0,83.0,3
+98,8th Phase JP Nagar,1089.0,2.0,43.55,2
+100,8th Phase JP Nagar,1513.0,2.0,62.0,2
+101,8th Phase JP Nagar,1006.0,2.0,44.0,2
+102,8th Phase JP Nagar,500.0,1.0,33.0,1
+103,8th Phase JP Nagar,1510.0,2.0,80.0,2
+105,8th Phase JP Nagar,1046.0,2.0,48.0,2
+107,8th Phase JP Nagar,1408.0,3.0,80.0,3
+109,9th Phase JP Nagar,1005.0,2.0,50.0,2
+111,9th Phase JP Nagar,1035.0,2.0,45.0,2
+112,9th Phase JP Nagar,1005.0,2.0,42.0,2
+113,9th Phase JP Nagar,1005.0,2.0,43.0,2
+114,9th Phase JP Nagar,835.0,2.0,37.0,2
+115,9th Phase JP Nagar,1466.0,2.0,71.0,2
+116,9th Phase JP Nagar,1480.0,2.0,80.0,2
+117,9th Phase JP Nagar,1073.0,2.0,52.36,2
+118,9th Phase JP Nagar,1719.3,2.0,88.0,3
+119,9th Phase JP Nagar,1780.0,3.0,88.0,3
+122,9th Phase JP Nagar,890.0,2.0,45.0,2
+123,9th Phase JP Nagar,1331.95,2.0,69.0,2
+124,AECS Layout,1199.0,2.0,65.0,2
+125,AECS Layout,1080.0,2.0,55.0,2
+126,AECS Layout,1123.0,2.0,64.0,2
+127,AECS Layout,1308.0,2.0,60.0,2
+128,AECS Layout,1005.0,2.0,55.0,2
+129,AECS Layout,2000.0,3.0,90.0,3
+130,Abbigere,985.0,2.0,40.39,2
+131,Abbigere,795.0,2.0,32.54,2
+132,Abbigere,1005.0,2.0,39.59,2
+134,Abbigere,1020.0,2.0,41.82,2
+135,Abbigere,985.0,2.0,40.39,2
+136,Abbigere,795.0,2.0,32.54,2
+137,Abbigere,1130.0,2.0,46.33,2
+138,Abbigere,795.0,1.0,32.6,2
+139,Abbigere,985.0,2.0,38.92,2
+140,Abbigere,1000.0,2.0,41.0,2
+141,Abbigere,995.0,2.0,40.8,2
+142,Abbigere,1020.0,2.0,40.8,2
+144,Akshaya Nagar,1897.0,3.0,120.0,3
+145,Akshaya Nagar,1410.0,2.0,80.0,3
+148,Akshaya Nagar,1430.0,2.0,75.0,3
+150,Akshaya Nagar,1092.0,2.0,60.0,2
+152,Akshaya Nagar,1884.0,3.0,98.0,3
+153,Akshaya Nagar,1314.0,2.0,68.8,2
+155,Akshaya Nagar,1265.0,2.0,67.0,2
+157,Akshaya Nagar,1420.0,2.0,75.0,3
+158,Akshaya Nagar,1412.0,2.0,88.0,3
+159,Akshaya Nagar,1434.0,3.0,84.0,3
+160,Akshaya Nagar,1419.0,2.0,87.0,3
+162,Akshaya Nagar,1100.0,2.0,48.0,2
+163,Akshaya Nagar,1896.0,3.0,102.0,3
+164,Akshaya Nagar,1300.0,2.0,66.0,2
+165,Akshaya Nagar,1225.0,2.0,68.0,2
+167,Akshaya Nagar,900.0,2.0,45.0,2
+168,Ambalipura,1105.0,2.0,75.0,2
+169,Ambalipura,1150.0,2.0,80.0,2
+170,Ambalipura,1332.0,2.0,79.0,2
+171,Ambalipura,1730.0,3.0,120.0,3
+172,Ambalipura,1351.0,2.0,77.0,2
+173,Ambalipura,2550.0,4.0,149.0,4
+174,Ambalipura,1625.0,2.0,145.0,3
+175,Ambalipura,1303.0,2.0,80.0,2
+176,Ambalipura,1607.0,2.0,112.0,3
+177,Ambalipura,1700.0,2.0,76.0,2
+178,Ambalipura,1607.0,2.0,112.0,3
+179,Ambedkar Nagar,1935.0,4.0,130.0,3
+180,Ambedkar Nagar,1424.0,2.0,90.0,2
+181,Ambedkar Nagar,2225.0,4.0,169.0,3
+182,Ambedkar Nagar,1850.0,4.0,139.0,3
+183,Ambedkar Nagar,1862.0,3.0,119.0,3
+184,Ambedkar Nagar,1424.0,2.0,90.0,2
+185,Ambedkar Nagar,2150.0,4.0,125.0,3
+186,Ambedkar Nagar,3530.0,4.0,290.0,4
+187,Ambedkar Nagar,1852.0,3.0,130.0,3
+188,Ambedkar Nagar,1850.0,4.0,120.0,3
+189,Ambedkar Nagar,1367.0,2.0,86.0,2
+190,Ambedkar Nagar,3565.0,4.0,255.0,4
+191,Ambedkar Nagar,1409.0,2.0,95.0,2
+192,Ambedkar Nagar,1950.0,4.0,120.0,3
+193,Ambedkar Nagar,1921.0,4.0,129.0,3
+194,Ambedkar Nagar,1935.0,4.0,125.0,3
+195,Ambedkar Nagar,1852.0,4.0,122.0,3
+196,Ambedkar Nagar,1950.0,4.0,120.0,3
+197,Ambedkar Nagar,1852.0,3.0,125.0,3
+198,Ambedkar Nagar,1850.0,4.0,121.0,3
+199,Ambedkar Nagar,1425.0,2.0,94.0,2
+200,Ambedkar Nagar,2395.0,4.0,150.0,3
+201,Anandapura,1167.0,2.0,43.76,2
+202,Anandapura,1141.0,2.0,42.79,2
+203,Anandapura,1576.0,3.0,59.1,3
+204,Anandapura,1151.0,2.0,43.1,2
+205,Anandapura,1141.0,2.0,42.75,2
+206,Anandapura,1151.0,2.0,42.9,2
+208,Anandapura,1250.0,2.0,45.0,2
+209,Anandapura,1151.0,2.0,43.16,2
+210,Anandapura,1576.0,3.0,58.7,3
+211,Ardendale,1750.0,3.0,100.0,3
+212,Ardendale,3198.0,4.0,200.0,4
+213,Ardendale,2422.0,4.0,160.0,4
+214,Ardendale,1750.0,3.0,100.0,3
+215,Ardendale,3200.0,4.0,205.0,4
+216,Ardendale,1728.0,3.0,95.0,3
+217,Ardendale,1732.46,3.0,92.0,3
+218,Ardendale,1224.0,2.0,70.0,2
+219,Ardendale,1777.26,3.0,105.0,3
+220,Ardendale,1650.0,3.0,82.0,3
+221,Ardendale,1650.0,3.0,82.0,3
+222,Ardendale,1224.0,2.0,67.0,2
+223,Ardendale,1723.0,3.0,95.0,3
+224,Ardendale,1777.26,3.0,89.0,3
+225,Ardendale,1777.26,3.0,92.0,3
+226,Attibele,450.0,1.0,11.0,1
+227,Attibele,1600.0,4.0,52.8,4
+228,Attibele,656.0,2.0,25.0,2
+229,Attibele,400.0,1.0,11.0,1
+230,Attibele,400.0,1.0,12.0,1
+231,Attibele,400.0,1.0,14.0,1
+232,Attibele,500.0,1.0,17.0,1
+233,Attibele,395.0,1.0,10.25,1
+234,Attibele,420.0,1.0,17.0,1
+236,Attibele,418.0,1.0,12.0,1
+237,Attibele,400.0,1.0,10.0,1
+238,Attibele,695.0,1.0,25.0,2
+239,Attibele,850.0,1.0,25.0,2
+240,Attibele,450.0,1.0,12.5,1
+244,Attibele,782.0,1.0,19.55,1
+246,Attibele,656.0,2.0,25.0,2
+247,Attibele,400.0,1.0,11.5,1
+248,Attibele,460.0,1.0,13.0,1
+249,Attibele,418.0,2.0,11.5,1
+250,Attibele,550.0,1.0,11.5,1
+252,Attibele,400.0,1.0,10.25,1
+253,Attibele,656.0,2.0,25.0,2
+254,Attibele,520.0,1.0,15.0,1
+255,BTM 2nd Stage,950.0,2.0,52.0,2
+256,BTM 2nd Stage,1200.0,2.0,80.0,2
+257,BTM 2nd Stage,1274.0,2.0,70.0,2
+258,BTM 2nd Stage,1070.0,2.0,48.0,2
+259,BTM 2nd Stage,1280.0,2.0,80.0,2
+260,BTM 2nd Stage,1100.0,2.0,70.0,2
+261,BTM 2nd Stage,1000.0,2.0,58.0,2
+262,BTM 2nd Stage,1265.0,2.0,55.0,2
+263,BTM 2nd Stage,965.0,2.0,56.0,2
+264,BTM 2nd Stage,1147.0,2.0,75.0,2
+265,BTM 2nd Stage,1400.0,2.0,90.0,2
+266,BTM 2nd Stage,1200.0,2.0,70.0,2
+268,Badavala Nagar,1494.0,2.0,94.55,3
+269,Badavala Nagar,1274.0,2.0,81.0,2
+270,Badavala Nagar,1842.0,3.0,115.0,3
+271,Badavala Nagar,1494.0,2.0,94.55,3
+272,Badavala Nagar,1274.0,2.0,81.0,2
+273,Badavala Nagar,1494.0,2.0,94.55,3
+274,Badavala Nagar,1842.0,3.0,115.0,3
+275,Badavala Nagar,1842.0,3.0,115.0,3
+276,Badavala Nagar,1842.0,3.0,115.0,3
+277,Balagere,1210.0,2.0,80.9,2
+278,Balagere,1205.0,2.0,78.5,2
+279,Balagere,1145.0,2.0,65.0,2
+280,Balagere,1012.0,2.0,54.59,2
+281,Balagere,1020.07,2.0,68.38,2
+282,Balagere,1205.47,2.0,81.0,2
+283,Balagere,1007.0,2.0,65.0,2
+284,Balagere,1205.0,2.0,70.0,2
+285,Balagere,1210.0,2.0,74.0,2
+286,Balagere,1210.0,2.0,83.0,2
+287,Balagere,675.0,1.0,45.0,1
+288,Balagere,656.0,1.0,43.0,1
+289,Balagere,1012.0,2.0,54.59,2
+290,Balagere,1012.0,2.0,64.0,2
+291,Balagere,1007.0,2.0,62.0,2
+292,Balagere,1007.0,2.0,67.0,2
+293,Balagere,1007.0,2.0,66.0,2
+294,Balagere,1210.0,2.0,69.0,2
+295,Balagere,1012.0,2.0,65.0,2
+296,Balagere,656.0,1.0,38.77,1
+297,Balagere,645.0,1.0,39.0,1
+298,Balagere,645.0,1.0,41.0,1
+299,Balagere,1210.0,2.0,82.0,2
+300,Balagere,1205.0,2.0,73.87,2
+301,Balagere,1012.0,2.0,70.0,2
+302,Balagere,1007.0,2.0,68.0,2
+303,Balagere,1205.0,2.0,67.0,2
+304,Balagere,1205.0,2.0,79.0,2
+305,Balagere,1012.0,2.0,68.0,2
+306,Banashankari,1300.0,2.0,75.0,3
+307,Banashankari,1800.0,3.0,115.0,3
+308,Banashankari,1125.0,2.0,63.0,2
+309,Banashankari,1310.0,2.0,80.0,2
+311,Banashankari,1260.0,2.0,75.0,2
+312,Banashankari,1350.0,2.0,83.0,3
+314,Banashankari,1700.0,3.0,125.0,3
+315,Banashankari,1390.0,2.0,86.0,2
+316,Banashankari,1460.0,2.0,70.0,2
+317,Banashankari,1200.0,2.0,60.0,2
+318,Banashankari,1290.0,2.0,80.0,2
+319,Banashankari,1186.0,2.0,65.0,2
+320,Banashankari,1650.0,3.0,101.0,3
+321,Banashankari,1330.0,2.0,77.0,2
+322,Banashankari,1185.0,2.0,67.0,2
+323,Banashankari,1650.0,3.0,101.0,3
+324,Banashankari,1310.0,2.0,80.43,2
+325,Banashankari,1430.0,2.0,87.8,2
+327,Banashankari,1800.0,3.0,125.0,3
+329,Banashankari,1770.0,3.0,108.0,3
+330,Banashankari,1800.0,3.0,125.0,3
+331,Banashankari,1100.0,2.0,63.0,2
+332,Banashankari,1260.0,2.0,75.0,2
+333,Banashankari,1426.0,3.0,85.0,3
+334,Bannerghatta Road,1050.0,2.0,65.0,2
+335,Bannerghatta Road,1170.0,2.0,66.0,3
+336,Bannerghatta Road,595.0,1.0,33.32,1
+337,Bannerghatta Road,1460.0,2.0,90.0,3
+339,Bannerghatta Road,1179.0,2.0,66.02,2
+340,Bannerghatta Road,1400.0,2.0,78.0,2
+341,Bannerghatta Road,1654.0,3.0,100.0,3
+343,Bannerghatta Road,1200.0,2.0,75.0,2
+345,Bannerghatta Road,595.0,1.0,31.83,1
+346,Bannerghatta Road,1255.0,2.0,65.26,2
+350,Bannerghatta Road,912.0,2.0,55.0,2
+351,Bannerghatta Road,1115.0,2.0,65.12,2
+352,Bannerghatta Road,1600.0,3.0,95.0,3
+353,Bannerghatta Road,1275.0,2.0,65.0,2
+354,Bannerghatta Road,892.0,2.0,39.0,2
+356,Bannerghatta Road,1260.0,2.0,70.0,2
+358,Bannerghatta Road,950.0,2.0,38.0,2
+359,Bannerghatta Road,1220.0,2.0,80.0,2
+360,Bannerghatta Road,1130.0,2.0,78.0,2
+361,Bannerghatta Road,1486.0,3.0,83.22,3
+363,Bannerghatta Road,1015.0,2.0,48.0,2
+364,Bannerghatta Road,1115.0,2.0,61.0,2
+365,Bannerghatta Road,1136.0,2.0,48.0,2
+366,Bannerghatta Road,1200.0,2.0,69.0,3
+368,Bannerghatta Road,1200.0,2.0,65.0,2
+369,Bannerghatta Road,1240.0,2.0,65.0,2
+371,Bannerghatta Road,1268.0,2.0,69.0,2
+372,Bannerghatta Road,1450.0,2.0,87.0,3
+373,Bannerghatta Road,960.0,2.0,58.0,2
+374,Bannerghatta Road,1275.0,2.0,73.0,2
+376,Bannerghatta Road,1215.0,2.0,68.0,2
+377,Bannerghatta Road,1215.0,2.0,68.0,2
+378,Bannerghatta Road,1894.0,3.0,115.0,3
+381,Bannerghatta Road,1280.0,2.0,60.16,2
+383,Bannerghatta Road,1215.0,2.0,68.0,2
+384,Bannerghatta Road,1365.0,3.0,76.18,3
+385,Bannerghatta Road,1115.0,2.0,78.0,2
+388,Bannerghatta Road,1247.0,2.0,47.39,2
+389,Bannerghatta Road,905.0,2.0,65.0,2
+390,Bannerghatta Road,2185.0,3.0,120.0,4
+391,Bannerghatta Road,1012.0,2.0,45.0,2
+393,Bannerghatta Road,1460.0,2.0,80.0,3
+394,Bannerghatta Road,1340.0,2.0,85.0,2
+396,Bannerghatta Road,1115.0,2.0,61.0,2
+397,Bannerghatta Road,1250.0,2.0,48.0,2
+398,Bannerghatta Road,1640.0,3.0,105.0,3
+402,Bannerghatta Road,1550.0,3.0,96.0,3
+403,Bannerghatta Road,1200.0,2.0,78.0,2
+405,Bannerghatta Road,700.0,1.0,31.2,1
+408,Bannerghatta Road,905.0,2.0,58.0,2
+410,Bannerghatta Road,1920.0,3.0,122.0,3
+412,Bannerghatta Road,1270.0,2.0,73.0,3
+413,Bannerghatta Road,1846.0,3.0,120.0,3
+414,Bannerghatta Road,1655.0,3.0,95.0,3
+415,Bannerghatta Road,1206.0,2.0,53.0,2
+416,Bannerghatta Road,1150.0,2.0,55.0,2
+417,Bannerghatta Road,1215.0,2.0,65.0,2
+418,Bannerghatta Road,1510.0,2.0,110.0,3
+419,Bannerghatta Road,1246.0,2.0,47.35,2
+420,Bannerghatta Road,1470.0,2.0,85.0,3
+421,Bannerghatta Road,970.0,2.0,57.0,2
+422,Battarahalli,1779.0,3.0,89.61,3
+423,Battarahalli,1945.0,3.0,97.42,3
+424,Battarahalli,1880.0,3.0,94.36,3
+425,Battarahalli,1636.0,2.0,82.89,2
+426,Battarahalli,1779.0,3.0,90.0,3
+427,Battarahalli,1516.0,3.0,65.0,3
+428,Battarahalli,2082.0,3.0,104.0,3
+429,Battarahalli,2024.0,3.0,103.0,3
+430,Battarahalli,1097.0,2.0,49.0,2
+432,Begur,1419.0,2.0,59.0,3
+433,Begur,1580.0,3.0,75.0,3
+434,Begur,1445.0,2.0,47.1,3
+435,Begur,1475.0,2.0,74.0,3
+436,Begur,3500.0,4.0,185.0,3
+437,Begur,1100.0,2.0,55.0,2
+438,Begur,1306.0,2.0,65.0,2
+439,Begur,1304.0,3.0,65.0,3
+440,Begur,1411.0,2.0,60.0,3
+441,Begur,815.0,2.0,40.0,2
+442,Begur,1443.0,2.0,70.0,3
+443,Begur Road,1200.0,2.0,44.0,2
+444,Begur Road,1200.0,2.0,46.8,2
+445,Begur Road,1160.0,2.0,44.0,2
+447,Begur Road,1615.0,3.0,59.76,3
+448,Begur Road,1200.0,2.0,43.2,2
+449,Begur Road,1160.0,2.0,44.08,2
+450,Begur Road,1200.0,2.0,45.0,2
+451,Begur Road,1410.0,2.0,53.0,3
+452,Begur Road,1260.0,2.0,46.62,2
+454,Begur Road,1500.0,2.0,70.0,3
+455,Begur Road,1160.0,2.0,42.0,2
+456,Begur Road,1200.0,2.0,45.0,2
+457,Begur Road,1500.0,2.0,55.0,3
+458,Begur Road,1410.0,2.0,52.17,3
+460,Begur Road,1583.0,3.0,74.4,3
+461,Begur Road,1170.0,2.0,46.0,2
+462,Begur Road,1160.0,2.0,42.92,2
+463,Begur Road,1410.0,2.0,52.17,3
+465,Begur Road,1565.0,2.0,59.76,3
+466,Begur Road,1160.0,2.0,42.0,2
+468,Begur Road,1410.0,2.0,53.58,3
+469,Begur Road,1200.0,2.0,42.6,2
+470,Begur Road,1160.0,2.0,42.0,2
+471,Begur Road,1334.0,2.0,42.69,2
+472,Begur Road,1565.0,2.0,57.91,3
+473,Begur Road,1200.0,2.0,45.6,2
+474,Begur Road,1215.0,2.0,43.13,2
+475,Begur Road,1160.0,2.0,36.54,2
+477,Begur Road,1200.0,2.0,44.4,2
+479,Begur Road,1160.0,2.0,44.0,2
+482,Begur Road,1200.0,2.0,42.0,2
+483,Begur Road,1240.0,2.0,45.88,2
+485,Begur Road,1200.0,2.0,44.0,2
+487,Begur Road,1100.0,2.0,42.6,2
+488,Begur Road,1565.0,2.0,57.91,3
+489,Begur Road,1200.0,2.0,44.4,2
+490,Begur Road,1160.0,2.0,36.54,2
+491,Begur Road,1215.0,2.0,43.75,2
+492,Begur Road,1200.0,2.0,44.73,2
+493,Begur Road,1410.0,2.0,54.99,3
+494,Bellandur,1250.0,2.0,76.0,2
+495,Bellandur,1000.0,2.0,50.0,2
+496,Bellandur,921.0,2.0,40.0,2
+498,Bellandur,1490.0,2.0,98.0,3
+501,Bellandur,1299.0,2.0,82.0,2
+502,Bellandur,900.0,2.0,56.0,2
+503,Bellandur,1457.0,2.0,85.0,2
+504,Bellandur,1050.0,2.0,72.0,2
+505,Bellandur,3600.0,4.0,260.0,4
+506,Bellandur,1310.0,2.0,72.0,2
+507,Bellandur,1785.0,3.0,118.0,3
+508,Bellandur,1051.0,2.0,60.0,2
+510,Bellandur,1685.0,3.0,100.0,3
+511,Bellandur,982.0,2.0,55.0,2
+512,Bellandur,1063.0,2.0,58.0,2
+513,Bellandur,1325.0,2.0,65.0,2
+514,Bellandur,1281.0,2.0,87.0,2
+515,Bellandur,1200.0,2.0,52.0,2
+516,Bellandur,1785.0,3.0,120.0,3
+517,Bellandur,1088.0,2.0,48.0,2
+518,Bellandur,1310.0,2.0,85.0,2
+519,Bellandur,1465.0,3.0,90.0,2
+520,Bellandur,1767.0,3.0,109.0,3
+521,Bellandur,1150.0,2.0,69.44,2
+522,Bellandur,1410.0,3.0,92.0,2
+523,Bellandur,1015.0,2.0,60.0,2
+525,Bellandur,1685.0,3.0,101.0,3
+526,Bellandur,1685.0,3.0,115.0,3
+527,Bellandur,1049.0,2.0,51.0,2
+530,Bellandur,1200.0,2.0,62.0,2
+534,Bellandur,960.0,2.0,48.0,2
+535,Bellandur,1690.0,2.0,116.0,3
+536,Bellandur,850.0,2.0,45.0,2
+537,Bellandur,1454.0,2.0,90.0,2
+539,Bellandur,1195.0,2.0,52.0,2
+541,Bellandur,1260.0,2.0,83.5,2
+542,Bellandur,1047.0,2.0,75.0,2
+543,Bharathi Nagar,1322.0,2.0,68.0,2
+544,Bharathi Nagar,1351.0,2.0,70.0,2
+545,Bharathi Nagar,1351.0,2.0,74.0,2
+546,Bharathi Nagar,1432.0,2.0,68.0,2
+547,Bharathi Nagar,1328.0,2.0,69.0,2
+548,Bhoganhalli,1670.0,3.0,99.0,3
+551,Bhoganhalli,1444.0,2.0,75.97,2
+552,Bhoganhalli,1447.0,2.0,75.97,2
+553,Bhoganhalli,1700.0,3.0,126.0,3
+554,Bhoganhalli,1447.0,2.0,75.97,2
+558,Bhoganhalli,1760.0,3.0,127.0,3
+560,Bhoganhalli,1447.0,2.0,75.97,2
+561,Bhoganhalli,1949.0,3.0,129.0,3
+562,Bhoganhalli,1760.0,3.0,128.0,3
+563,Bhoganhalli,1447.0,2.0,75.97,2
+564,Bhoganhalli,2439.0,4.0,185.0,4
+568,Bhoganhalli,1444.0,2.0,75.97,2
+569,Bhoganhalli,1205.0,2.0,64.47,2
+570,Bhoganhalli,1447.0,2.0,75.97,2
+571,Bhoganhalli,2439.0,5.0,170.0,4
+573,Bhoganhalli,1205.0,2.0,68.32,2
+574,Bhoganhalli,1260.0,2.0,69.9,2
+575,Bhoganhalli,2439.0,4.0,170.0,4
+576,Bhoganhalli,1707.0,3.0,115.0,3
+578,Bhoganhalli,970.0,2.0,52.5,2
+580,Bhoganhalli,1277.0,2.0,79.89,2
+582,Bhoganhalli,1703.0,3.0,120.0,3
+584,Billekahalli,1125.0,2.0,62.0,2
+585,Billekahalli,1090.0,2.0,52.0,2
+586,Billekahalli,1112.0,2.0,62.0,2
+587,Billekahalli,950.0,2.0,58.11,2
+588,Billekahalli,1360.0,2.0,110.0,2
+589,Billekahalli,1125.0,2.0,65.0,2
+590,Billekahalli,950.0,2.0,56.0,2
+591,Binny Pete,1755.0,3.0,122.0,3
+592,Binny Pete,665.0,1.0,50.75,1
+593,Binny Pete,2465.0,5.0,234.0,3
+594,Binny Pete,660.0,1.0,54.0,1
+595,Binny Pete,660.0,1.0,62.0,1
+596,Binny Pete,1365.0,2.0,122.0,2
+597,Binny Pete,2940.0,6.0,280.0,4
+598,Binny Pete,1795.0,3.0,139.0,3
+599,Binny Pete,1740.0,3.0,150.0,3
+600,Binny Pete,2406.0,5.0,289.0,3
+601,Binny Pete,1516.0,3.0,147.0,3
+602,Bisuvanahalli,1180.0,3.0,48.0,3
+606,Bisuvanahalli,1075.0,2.0,45.0,3
+608,Bisuvanahalli,845.0,2.0,33.0,2
+609,Bisuvanahalli,1075.0,2.0,45.0,3
+610,Bisuvanahalli,845.0,2.0,37.0,2
+613,Bisuvanahalli,845.0,2.0,29.0,2
+614,Bisuvanahalli,1075.0,2.0,47.0,3
+615,Bisuvanahalli,850.0,1.0,32.0,2
+616,Bisuvanahalli,1075.0,2.0,50.0,3
+617,Bisuvanahalli,1075.0,2.0,52.0,3
+618,Bisuvanahalli,1180.0,2.0,46.0,3
+619,Bisuvanahalli,1075.0,2.0,42.0,3
+620,Bisuvanahalli,845.0,2.0,37.0,2
+621,Bisuvanahalli,1075.0,2.0,43.0,3
+622,Bisuvanahalli,700.0,1.0,32.0,2
+623,Bisuvanahalli,1075.0,2.0,52.0,3
+624,Bisuvanahalli,1075.0,2.0,50.0,3
+626,Bisuvanahalli,845.0,2.0,33.0,2
+627,Bisuvanahalli,945.0,2.0,33.0,2
+628,Bisuvanahalli,845.0,2.0,30.0,2
+631,Bisuvanahalli,1075.0,2.0,43.0,3
+632,Bisuvanahalli,1080.0,2.0,45.0,3
+633,Bisuvanahalli,1180.0,2.0,55.5,3
+634,Bisuvanahalli,1075.0,2.0,47.0,3
+635,Bisuvanahalli,1075.0,2.0,48.0,3
+637,Bisuvanahalli,1075.0,2.0,45.0,3
+638,Bisuvanahalli,1075.0,2.0,44.0,3
+639,Bisuvanahalli,850.0,2.0,27.0,2
+640,Bisuvanahalli,1075.0,2.0,42.0,3
+641,Bisuvanahalli,845.0,2.0,32.0,2
+643,Bisuvanahalli,845.0,2.0,34.0,2
+645,Bommanahalli,910.0,2.0,45.0,2
+646,Bommanahalli,1050.0,2.0,46.0,2
+647,Bommanahalli,1100.0,1.0,55.0,2
+648,Bommanahalli,1350.0,2.0,72.0,2
+649,Bommanahalli,1020.0,2.0,55.0,2
+650,Bommanahalli,1160.0,2.0,53.0,2
+651,Bommanahalli,1050.0,2.0,54.0,2
+652,Bommasandra,1260.0,3.0,49.36,3
+653,Bommasandra,1200.0,3.0,46.0,3
+654,Bommasandra,1035.0,2.0,41.0,2
+655,Bommasandra,1035.0,2.0,41.73,2
+656,Bommasandra,1034.0,2.0,40.0,2
+657,Bommasandra,877.0,2.0,30.0,2
+658,Bommasandra,920.0,2.0,37.46,2
+659,Bommasandra,1035.0,2.0,41.43,2
+660,Bommasandra,1295.0,2.0,50.28,3
+661,Bommasandra,1015.0,2.0,40.0,2
+662,Bommasandra,1000.0,2.0,35.0,2
+663,Bommasandra,955.0,2.0,35.28,2
+664,Bommasandra,1005.0,2.0,39.77,2
+665,Bommasandra,1014.0,2.0,35.0,2
+666,Bommasandra,1020.0,2.0,40.89,2
+667,Bommasandra,920.0,2.0,37.2,2
+668,Bommasandra,800.0,1.0,32.0,2
+669,Bommasandra,1280.0,3.0,50.0,3
+670,Bommasandra,1127.0,2.0,45.0,2
+672,Bommasandra,877.0,2.0,29.0,2
+673,Bommasandra,1365.0,3.0,52.81,3
+674,Bommasandra,842.0,2.0,30.0,2
+675,Bommasandra,1260.0,3.0,49.36,3
+676,Bommasandra,1365.0,3.0,52.82,3
+677,Bommasandra,955.0,2.0,37.97,2
+678,Bommasandra,1089.0,2.0,40.0,2
+679,Bommasandra,1365.0,3.0,53.96,3
+680,Bommenahalli,1200.0,3.0,125.0,3
+681,Bommenahalli,1632.0,3.0,145.0,4
+682,Bommenahalli,1670.0,3.0,135.0,4
+683,Bommenahalli,1680.0,3.0,135.0,4
+684,Bommenahalli,1632.0,3.0,128.0,4
+685,Bommenahalli,3339.0,3.0,250.0,3
+686,Bommenahalli,1355.0,3.0,135.0,4
+687,Bommenahalli,1232.0,3.0,96.0,3
+688,Bommenahalli,1632.0,3.0,140.0,4
+689,Brookefield,1150.0,2.0,69.0,2
+690,Brookefield,1142.0,2.0,70.0,2
+693,Brookefield,1476.0,3.0,105.0,3
+694,Brookefield,1262.0,2.0,75.0,2
+695,Brookefield,1139.0,2.0,80.0,2
+696,Brookefield,1125.0,2.0,70.0,2
+697,Brookefield,1420.0,3.0,85.0,3
+699,Brookefield,941.0,2.0,48.0,2
+702,Brookefield,1100.0,2.0,55.0,2
+703,Brookefield,2400.0,3.0,140.0,4
+704,Brookefield,1225.0,2.0,66.5,2
+705,Brookefield,1080.0,2.0,50.0,2
+706,Brookefield,1200.0,2.0,75.0,2
+707,Brookefield,1089.0,2.0,49.0,2
+708,Brookefield,1130.0,2.0,56.0,2
+709,Brookefield,1270.0,2.0,95.0,2
+710,Brookefield,1706.0,3.0,115.0,3
+711,Brookefield,1389.0,2.0,94.0,2
+713,Brookefield,1225.0,2.0,72.0,2
+715,Brookefield,1746.0,3.0,115.0,3
+717,Brookefield,1382.0,2.0,84.5,2
+718,Brookefield,1260.0,2.0,70.0,2
+719,Budigere,1153.0,2.0,56.4,2
+720,Budigere,1162.0,2.0,59.9,2
+721,Budigere,1991.0,4.0,103.0,3
+722,Budigere,1153.0,2.0,57.0,2
+723,Budigere,1162.0,2.0,57.0,2
+724,Budigere,1139.0,2.0,62.0,2
+725,Budigere,1139.0,2.0,56.8,2
+726,Budigere,1139.0,2.0,56.85,2
+727,Budigere,1991.0,4.0,100.0,3
+728,Budigere,664.0,1.0,35.0,1
+729,Budigere,1820.0,3.0,93.0,3
+730,Budigere,1636.0,3.0,85.0,3
+731,Budigere,1444.0,2.0,70.0,2
+732,Budigere,1139.0,2.0,60.0,2
+734,Budigere,1820.0,3.0,93.0,3
+735,Budigere,1162.0,2.0,58.0,2
+736,Budigere,1636.0,3.0,85.0,3
+737,Budigere,1087.0,2.0,54.3,2
+739,Budigere,664.0,1.0,35.4,1
+740,Budigere,1153.0,2.0,56.7,2
+741,Budigere,1139.0,2.0,56.5,2
+742,Budigere,1636.0,3.0,83.0,3
+743,Budigere,664.0,1.0,34.0,1
+744,Budigere,1162.0,2.0,58.0,2
+745,Budigere,1153.0,2.0,60.0,2
+746,Budigere,1820.0,3.0,99.0,3
+747,Budigere,1820.0,3.0,95.0,3
+748,Budigere,1991.0,4.0,100.0,3
+749,Budigere,1820.0,3.0,95.5,3
+750,Budigere,1153.0,2.0,56.0,2
+751,Budigere,1153.0,2.0,56.5,2
+752,Budigere,1153.0,2.0,58.0,2
+753,Budigere,1636.0,3.0,88.0,3
+754,Budigere,1153.0,2.0,56.55,2
+755,Budigere,1153.0,2.0,56.5,2
+756,Budigere,1153.0,2.0,60.0,2
+757,CV Raman Nagar,1120.0,2.0,55.0,2
+758,CV Raman Nagar,740.0,2.0,37.0,2
+759,CV Raman Nagar,1392.0,2.0,98.0,2
+760,CV Raman Nagar,1825.0,3.0,126.0,3
+761,CV Raman Nagar,1025.0,2.0,50.0,2
+762,CV Raman Nagar,1198.0,2.0,60.0,2
+763,CV Raman Nagar,1560.0,2.0,85.0,2
+765,CV Raman Nagar,1100.0,2.0,58.0,2
+766,CV Raman Nagar,1051.0,2.0,61.0,2
+767,CV Raman Nagar,1020.0,2.0,55.0,2
+768,CV Raman Nagar,1285.0,2.0,65.0,2
+769,CV Raman Nagar,1040.0,2.0,50.0,2
+770,CV Raman Nagar,1392.0,2.0,95.0,2
+771,CV Raman Nagar,705.0,2.0,50.0,1
+772,Chandapura,650.0,1.0,17.0,2
+773,Chandapura,645.0,1.0,16.45,1
+774,Chandapura,645.0,1.0,16.45,1
+776,Chandapura,1015.0,2.0,25.88,2
+777,Chandapura,530.0,1.0,11.66,1
+779,Chandapura,1025.0,2.0,27.68,2
+780,Chandapura,1015.0,2.0,25.88,2
+782,Chandapura,1065.0,2.0,33.0,3
+784,Chandapura,590.0,1.0,13.57,1
+785,Chandapura,645.0,1.0,16.45,1
+786,Chandapura,630.0,1.0,13.86,1
+788,Chandapura,1015.0,2.0,25.88,2
+789,Chandapura,520.0,1.0,14.04,1
+790,Chandapura,975.0,2.0,24.86,2
+791,Chandapura,645.0,1.0,16.45,1
+792,Chandapura,985.0,2.0,25.12,2
+793,Chandapura,645.0,1.0,16.45,1
+794,Chandapura,975.0,2.0,24.86,2
+795,Chandapura,700.0,1.0,19.0,2
+797,Chandapura,1095.0,2.0,32.0,3
+798,Chandapura,1208.51,3.0,42.0,3
+799,Chandapura,876.0,2.0,29.5,2
+800,Chandapura,645.0,1.0,16.45,1
+801,Chandapura,1505.0,2.0,42.0,3
+802,Chandapura,645.0,1.0,16.45,1
+803,Chandapura,937.0,2.0,30.0,2
+804,Chandapura,1025.0,2.0,27.68,2
+805,Chandapura,975.0,2.0,24.86,2
+806,Chandapura,800.0,2.0,25.0,2
+807,Chandapura,645.0,1.0,16.45,1
+809,Chandapura,950.0,2.0,25.65,2
+810,Chandapura,645.0,1.0,16.45,1
+811,Chandapura,1110.0,2.0,29.97,3
+812,Chandapura,1225.0,3.0,33.08,3
+815,Chandapura,1110.0,2.0,29.97,3
+816,Chandapura,985.0,2.0,25.12,2
+818,Chandapura,1025.0,2.0,27.68,2
+820,Chandapura,1015.0,2.0,25.88,2
+821,Chandapura,1345.0,2.0,39.5,3
+822,Chandapura,1015.0,2.0,25.88,2
+824,Chandapura,975.0,2.0,24.86,2
+825,Chandapura,520.0,1.0,14.04,1
+828,Chandapura,1323.0,2.0,42.0,3
+829,Chandapura,985.0,2.0,25.12,2
+830,Chandapura,645.0,1.0,16.45,1
+831,Chandapura,645.0,1.0,16.45,1
+832,Chandapura,740.0,1.0,22.0,2
+833,Chandapura,876.0,2.0,28.47,2
+835,Chandapura,520.0,1.0,14.04,1
+836,Channasandra,1340.0,2.0,48.33,3
+837,Channasandra,1009.0,2.0,38.34,2
+838,Channasandra,1065.0,2.0,35.0,2
+839,Channasandra,1115.0,2.0,33.45,2
+840,Channasandra,1030.0,2.0,34.5,2
+841,Channasandra,1104.0,2.0,35.5,2
+842,Channasandra,1065.0,2.0,40.47,2
+843,Channasandra,1310.0,2.0,45.0,3
+844,Channasandra,1050.0,2.0,35.0,2
+845,Channasandra,1093.0,2.0,34.0,2
+846,Channasandra,1123.0,2.0,36.0,2
+847,Channasandra,1000.0,2.0,35.0,2
+848,Channasandra,1093.0,2.0,37.0,2
+849,Channasandra,1115.0,2.0,35.8,2
+850,Channasandra,1065.0,2.0,36.0,2
+851,Channasandra,1050.0,2.0,44.41,2
+852,Channasandra,1010.0,2.0,32.0,2
+853,Chikka Tirupathi,2600.0,5.0,120.0,4
+854,Chikka Tirupathi,1808.0,4.0,80.27,3
+855,Chikka Tirupathi,3297.0,3.0,135.0,3
+856,Chikka Tirupathi,3500.0,5.0,150.0,4
+857,Chikka Tirupathi,2704.0,5.0,105.0,4
+858,Chikka Tirupathi,3250.0,4.0,136.0,4
+859,Chikka Tirupathi,2665.0,5.0,125.0,4
+860,Choodasandra,1115.0,2.0,50.0,2
+861,Choodasandra,1300.0,2.0,57.0,2
+862,Choodasandra,1530.0,3.0,77.0,3
+865,Choodasandra,1197.0,2.0,63.0,2
+866,Choodasandra,1465.0,3.0,75.0,3
+867,Choodasandra,1115.0,2.0,50.0,2
+868,Choodasandra,1215.0,2.0,59.0,2
+869,Choodasandra,1254.0,2.0,65.0,3
+870,Choodasandra,725.0,2.0,36.0,2
+872,Choodasandra,1075.0,2.0,45.0,2
+873,Choodasandra,1180.0,2.0,71.22,2
+874,Choodasandra,1140.0,2.0,62.0,2
+876,Choodasandra,1560.0,3.0,78.0,3
+877,Choodasandra,1065.0,2.0,46.0,2
+878,Choodasandra,1115.0,2.0,50.0,2
+880,Choodasandra,1115.0,2.0,50.0,2
+881,Dasanapura,708.0,2.0,37.0,2
+882,Dasanapura,708.0,1.0,40.0,2
+883,Dasanapura,1286.0,3.0,61.44,3
+884,Dasanapura,814.0,2.0,42.0,2
+885,Dasanapura,1163.0,2.0,65.0,2
+886,Dasanapura,1286.0,2.0,68.0,3
+887,Dasanapura,708.0,1.0,41.0,1
+888,Dasanapura,814.0,2.0,43.7,2
+889,Dasarahalli,1295.0,2.0,65.0,2
+890,Dasarahalli,1520.0,2.0,75.0,3
+891,Dasarahalli,1150.0,2.0,70.0,2
+892,Dasarahalli,2100.0,3.0,120.0,3
+893,Dasarahalli,1333.0,2.0,78.56,2
+894,Dasarahalli,1220.0,2.0,62.0,2
+895,Devanahalli,1260.0,2.0,66.78,2
+896,Devanahalli,1282.0,2.0,68.52,3
+897,Devanahalli,1360.0,2.0,65.0,2
+898,Devanahalli,1010.0,2.0,51.0,2
+899,Devanahalli,1080.0,2.0,53.35,2
+900,Devanahalli,1080.0,2.0,44.0,2
+902,Devanahalli,1174.0,2.0,59.0,2
+903,Devanahalli,658.0,1.0,34.0,1
+904,Devanahalli,658.0,1.0,26.91,1
+905,Devanahalli,1080.0,2.0,52.0,2
+906,Devanahalli,1498.0,3.0,79.15,3
+907,Devanahalli,1466.0,3.0,77.59,3
+908,Devanahalli,1020.0,2.0,49.87,1
+910,Devanahalli,1340.0,2.0,65.0,2
+911,Devanahalli,1230.0,2.0,56.45,2
+912,Devanahalli,658.0,1.0,26.91,1
+914,Devanahalli,1010.0,2.0,58.0,2
+917,Dodda Nekkundi,1260.0,2.0,55.0,2
+918,Dodda Nekkundi,850.0,2.0,28.0,2
+919,Dodda Nekkundi,1080.0,2.0,50.0,2
+920,Dodda Nekkundi,1252.0,2.0,71.0,3
+921,Dodda Nekkundi,1145.0,2.0,46.5,2
+922,Dodda Nekkundi,1135.0,2.0,58.0,2
+923,Dodda Nekkundi,1200.0,2.0,71.0,2
+924,Dodda Nekkundi,1585.0,2.0,79.0,3
+925,Dodda Nekkundi,1005.0,2.0,45.0,2
+926,Doddathoguru,970.0,2.0,33.0,2
+927,Doddathoguru,1030.0,2.0,42.0,2
+928,Doddathoguru,1549.0,3.0,65.0,3
+929,Doddathoguru,1015.0,2.0,33.5,2
+930,Doddathoguru,1104.0,2.0,39.0,2
+931,Doddathoguru,915.0,2.0,32.0,2
+932,Doddathoguru,1595.0,3.0,62.0,3
+933,Doddathoguru,855.0,2.0,32.0,2
+934,Doddathoguru,925.0,2.0,30.0,2
+935,Doddathoguru,1208.0,3.0,45.0,3
+936,Doddathoguru,940.0,2.0,32.9,2
+937,Doddathoguru,1107.0,2.0,44.0,2
+938,Doddathoguru,907.0,2.0,40.0,2
+939,Domlur,1875.0,2.0,150.0,3
+940,Domlur,640.0,1.0,55.0,1
+941,Domlur,1050.0,2.0,85.0,2
+942,Domlur,1800.0,3.0,150.0,3
+943,Domlur,1950.0,3.0,165.0,3
+944,Domlur,780.0,1.0,70.0,1
+945,Domlur,1695.0,3.0,125.0,3
+946,Domlur,1246.0,2.0,95.0,2
+947,Domlur,2100.0,3.0,145.0,3
+948,EPIP Zone,1499.0,5.0,102.0,3
+949,EPIP Zone,2330.0,3.0,162.0,3
+950,EPIP Zone,1330.0,2.0,92.5,2
+951,EPIP Zone,1330.0,2.0,86.98,2
+952,EPIP Zone,1330.0,2.0,93.36,2
+953,EPIP Zone,1500.0,3.0,102.0,3
+954,EPIP Zone,1125.0,2.0,65.0,2
+955,EPIP Zone,1734.0,3.0,125.0,3
+957,EPIP Zone,1343.0,2.0,86.0,2
+958,EPIP Zone,2350.0,4.0,163.0,3
+959,EPIP Zone,1860.0,3.0,130.0,3
+960,EPIP Zone,2210.0,3.0,165.0,3
+961,EPIP Zone,2710.0,3.0,177.0,3
+967,Electronic City,1060.0,2.0,60.0,2
+968,Electronic City,1152.0,2.0,64.5,2
+973,Electronic City,589.0,1.0,27.0,1
+976,Electronic City,1108.0,2.0,63.0,2
+977,Electronic City,1128.0,2.0,65.0,2
+978,Electronic City,1800.0,3.0,95.0,3
+979,Electronic City,630.0,1.0,34.65,1
+980,Electronic City,1128.0,2.0,63.0,2
+981,Electronic City,1599.0,3.0,99.0,3
+985,Electronic City,1128.0,2.0,68.75,2
+986,Electronic City,1342.0,2.0,73.3,2
+987,Electronic City,1360.0,2.0,71.0,3
+990,Electronic City,1691.0,2.0,102.0,3
+991,Electronic City,1128.0,2.0,65.49,2
+993,Electronic City,1070.0,2.0,56.1,2
+995,Electronic City,1128.0,2.0,65.65,2
+999,Electronic City,1360.0,2.0,75.0,3
+1001,Electronic City,1128.0,2.0,64.0,2
+1003,Electronic City,1571.0,3.0,89.0,3
+1005,Electronic City,630.0,1.0,47.0,1
+1007,Electronic City,1374.0,2.0,72.0,3
+1009,Electronic City,1128.0,2.0,65.35,2
+1010,Electronic City,1128.0,2.0,65.0,2
+1014,Electronic City,1563.0,3.0,91.84,3
+1021,Electronic City,1128.0,2.0,68.0,2
+1022,Electronic City,1360.0,2.0,70.5,3
+1023,Electronic City,1571.0,3.0,105.0,3
+1026,Electronic City,1600.0,3.0,104.0,3
+1027,Electronic City,1500.0,2.0,100.0,3
+1030,Electronic City,1152.0,2.0,65.0,2
+1031,Electronic City,1070.0,2.0,60.0,2
+1032,Electronic City,1128.0,2.0,65.5,2
+1034,Electronic City,1152.0,2.0,65.75,2
+1037,Electronic City,1060.0,2.0,58.0,2
+1038,Electronic City,1025.0,2.0,54.1,2
+1042,Electronic City,1500.0,2.0,78.0,3
+1044,Electronic City,1575.0,3.0,90.0,3
+1045,Electronic City,435.0,1.0,19.5,1
+1046,Electronic City,1449.0,3.0,100.0,3
+1049,Electronic City,1575.0,3.0,101.0,3
+1052,Electronic City,1500.0,2.0,78.25,3
+1053,Electronic City,1363.0,2.0,79.0,2
+1055,Electronic City,1108.0,2.0,67.15,2
+1056,Electronic City,1128.0,2.0,65.7,2
+1061,Electronic City,1449.0,3.0,90.0,3
+1062,Electronic City,1070.0,2.0,58.0,2
+1064,Electronic City,1500.0,2.0,75.0,3
+1067,Electronic City,630.0,1.0,47.0,1
+1070,Electronic City,1073.0,2.0,60.0,2
+1071,Electronic City,1500.0,2.0,78.0,3
+1074,Electronic City,1140.0,2.0,70.93,2
+1078,Electronic City,2093.0,4.0,104.0,4
+1079,Electronic City,1025.0,2.0,53.9,2
+1080,Electronic City,940.0,2.0,54.0,2
+1081,Electronic City,435.0,1.0,21.0,1
+1082,Electronic City,1500.0,2.0,77.5,3
+1083,Electronic City,1631.0,3.0,80.0,3
+1086,Electronic City,435.0,1.0,22.0,1
+1091,Electronic City,1128.0,2.0,64.0,2
+1093,Electronic City,530.0,1.0,13.5,1
+1095,Electronic City,1571.0,3.0,83.0,3
+1097,Electronic City,1350.0,3.0,66.0,3
+1098,Electronic City,1652.0,3.0,110.0,3
+1100,Electronic City,1128.0,2.0,65.58,2
+1101,Electronic City,1355.0,2.0,97.6,2
+1102,Electronic City,635.0,1.0,28.0,1
+1103,Electronic City,1128.0,2.0,65.4,2
+1106,Electronic City,1355.0,2.0,72.9,2
+1108,Electronic City,1609.0,3.0,115.0,3
+1114,Electronic City,1108.0,2.0,63.0,2
+1115,Electronic City,630.0,1.0,40.5,1
+1118,Electronic City,605.0,1.0,22.0,1
+1122,Electronic City,1360.0,2.0,70.0,3
+1123,Electronic City,635.0,1.0,28.0,1
+1124,Electronic City,1128.0,2.0,65.45,2
+1130,Electronic City,630.0,1.0,46.0,1
+1131,Electronic City,630.0,1.0,33.7,1
+1135,Electronic City,1258.0,2.0,85.5,2
+1136,Electronic City,1386.0,2.0,85.0,2
+1137,Electronic City,550.0,1.0,27.0,1
+1140,Electronic City,1342.0,2.0,72.0,2
+1141,Electronic City,1275.0,3.0,70.0,3
+1145,Electronic City,1644.0,3.0,92.59,3
+1147,Electronic City,1128.0,2.0,64.8,2
+1149,Electronic City,710.0,1.0,40.42,1
+1151,Electronic City,1275.0,3.0,63.43,3
+1152,Electronic City,1518.0,3.0,75.0,3
+1154,Electronic City,1353.0,2.0,75.0,2
+1155,Electronic City,1128.0,2.0,67.0,2
+1156,Electronic City,1070.0,2.0,57.0,2
+1157,Electronic City,1700.0,3.0,90.0,3
+1160,Electronic City,1070.0,2.0,60.0,2
+1163,Electronic City,1615.0,3.0,97.0,3
+1164,Electronic City,1221.0,2.0,68.0,2
+1167,Electronic City,1342.0,2.0,90.0,2
+1168,Electronic City,1128.0,2.0,63.5,2
+1169,Electronic City,589.0,1.0,29.0,1
+1171,Electronic City,1575.0,3.0,94.5,3
+1173,Electronic City,1025.0,2.0,54.0,2
+1174,Electronic City,1500.0,2.0,70.0,3
+1176,Electronic City,2093.0,4.0,134.0,4
+1178,Electronic City,1355.0,2.0,73.0,2
+1179,Electronic City,1360.0,2.0,64.99,3
+1181,Electronic City Phase II,1056.0,2.0,39.07,2
+1182,Electronic City Phase II,1020.0,2.0,30.6,2
+1183,Electronic City Phase II,1069.0,2.0,45.0,2
+1184,Electronic City Phase II,630.0,1.0,28.35,1
+1186,Electronic City Phase II,1090.0,2.0,28.34,2
+1187,Electronic City Phase II,2225.0,4.0,98.88,4
+1189,Electronic City Phase II,1266.0,2.0,59.0,2
+1190,Electronic City Phase II,1000.0,2.0,28.88,2
+1193,Electronic City Phase II,972.0,2.0,44.0,2
+1194,Electronic City Phase II,1003.0,2.0,40.6,2
+1196,Electronic City Phase II,1395.0,2.0,62.78,3
+1197,Electronic City Phase II,1160.0,2.0,33.5,2
+1198,Electronic City Phase II,1065.0,2.0,30.75,2
+1200,Electronic City Phase II,1000.0,2.0,28.88,2
+1202,Electronic City Phase II,900.0,2.0,32.5,2
+1205,Electronic City Phase II,1418.0,3.0,52.47,3
+1206,Electronic City Phase II,1070.0,2.0,45.0,2
+1208,Electronic City Phase II,1140.0,2.0,33.06,2
+1210,Electronic City Phase II,1160.0,2.0,33.5,2
+1211,Electronic City Phase II,975.0,2.0,45.0,3
+1212,Electronic City Phase II,1116.0,2.0,37.0,2
+1213,Electronic City Phase II,1125.0,2.0,29.25,2
+1214,Electronic City Phase II,1000.0,2.0,28.88,2
+1215,Electronic City Phase II,1000.0,2.0,28.88,2
+1216,Electronic City Phase II,1000.0,2.0,28.88,2
+1217,Electronic City Phase II,1165.0,2.0,30.29,2
+1219,Electronic City Phase II,1065.0,2.0,30.88,2
+1222,Electronic City Phase II,920.0,2.0,26.0,2
+1223,Electronic City Phase II,1140.0,2.0,33.84,2
+1224,Electronic City Phase II,1125.0,2.0,32.49,2
+1227,Electronic City Phase II,1140.0,2.0,32.92,2
+1228,Electronic City Phase II,1116.0,2.0,40.0,2
+1229,Electronic City Phase II,1150.0,3.0,46.0,3
+1230,Electronic City Phase II,1502.0,3.0,50.0,3
+1231,Electronic City Phase II,1020.0,2.0,32.0,2
+1232,Electronic City Phase II,1020.0,2.0,27.43,2
+1233,Electronic City Phase II,1025.0,2.0,26.65,2
+1234,Electronic City Phase II,1020.0,2.0,29.45,2
+1235,Electronic City Phase II,1000.0,2.0,28.88,2
+1237,Electronic City Phase II,1125.0,2.0,32.49,2
+1238,Electronic City Phase II,1200.0,2.0,34.65,2
+1239,Electronic City Phase II,1160.0,2.0,52.2,2
+1240,Electronic City Phase II,1244.0,2.0,55.0,2
+1241,Electronic City Phase II,1160.0,2.0,33.51,2
+1244,Electronic City Phase II,972.0,2.0,40.0,2
+1245,Electronic City Phase II,1160.0,2.0,33.51,2
+1247,Electronic City Phase II,1090.0,2.0,31.48,2
+1248,Electronic City Phase II,1140.0,2.0,32.92,2
+1249,Electronic City Phase II,1160.0,2.0,33.5,2
+1250,Electronic City Phase II,1025.0,2.0,29.6,2
+1252,Electronic City Phase II,1125.0,2.0,32.63,2
+1253,Electronic City Phase II,1140.0,2.0,34.0,2
+1256,Electronic City Phase II,1135.0,2.0,46.0,2
+1257,Electronic City Phase II,1165.0,2.0,33.64,2
+1259,Electronic City Phase II,1336.0,2.0,50.35,3
+1260,Electronic City Phase II,1065.0,2.0,30.76,2
+1261,Electronic City Phase II,1065.0,2.0,30.75,2
+1262,Electronic City Phase II,1140.0,2.0,33.06,2
+1263,Electronic City Phase II,1200.0,2.0,34.65,2
+1266,Electronics City Phase 1,1475.0,3.0,78.29,3
+1267,Electronics City Phase 1,1490.0,3.0,78.8,3
+1268,Electronics City Phase 1,1113.27,2.0,53.0,2
+1269,Electronics City Phase 1,1490.0,3.0,84.0,3
+1270,Electronics City Phase 1,1175.0,2.0,51.47,2
+1271,Electronics City Phase 1,920.0,2.0,33.0,2
+1273,Electronics City Phase 1,1015.0,2.0,56.0,2
+1275,Electronics City Phase 1,1515.0,2.0,80.91,3
+1276,Electronics City Phase 1,1555.0,2.0,82.0,3
+1277,Electronics City Phase 1,1340.0,2.0,75.0,2
+1279,Electronics City Phase 1,1175.0,2.0,57.0,2
+1280,Electronics City Phase 1,755.0,1.0,42.41,1
+1281,Electronics City Phase 1,580.0,1.0,27.0,1
+1282,Electronics City Phase 1,940.0,2.0,49.0,2
+1283,Electronics City Phase 1,1335.0,2.0,67.0,2
+1284,Electronics City Phase 1,1175.0,2.0,69.0,2
+1285,Electronics City Phase 1,1113.12,2.0,55.0,2
+1286,Electronics City Phase 1,635.0,1.0,26.0,1
+1287,Electronics City Phase 1,1190.0,2.0,68.0,2
+1288,Electronics City Phase 1,1085.0,2.0,46.0,2
+1289,Electronics City Phase 1,1450.0,3.0,72.54,3
+1290,Electronics City Phase 1,1175.0,2.0,64.98,2
+1291,Electronics City Phase 1,1200.0,2.0,59.76,2
+1292,Electronics City Phase 1,1145.0,2.0,54.0,2
+1293,Electronics City Phase 1,1125.0,2.0,65.0,2
+1294,Electronics City Phase 1,1550.0,2.0,82.0,3
+1295,Electronics City Phase 1,1175.0,2.0,50.0,2
+1299,Electronics City Phase 1,1314.0,2.0,60.0,2
+1300,Electronics City Phase 1,1170.0,2.0,62.0,2
+1301,Electronics City Phase 1,1450.0,3.0,79.0,3
+1302,Electronics City Phase 1,1080.0,2.0,46.0,2
+1303,Electronics City Phase 1,1205.0,2.0,60.0,2
+1304,Electronics City Phase 1,1305.0,2.0,67.0,2
+1305,Electronics City Phase 1,755.0,1.0,30.12,1
+1306,Electronics City Phase 1,1175.0,2.0,60.0,2
+1307,Frazer Town,1700.0,3.0,180.0,3
+1308,Frazer Town,1870.0,3.0,185.0,3
+1309,Frazer Town,1750.0,3.0,150.0,3
+1311,Frazer Town,3500.0,4.0,330.0,3
+1312,Frazer Town,1550.0,2.0,140.0,2
+1313,Frazer Town,1900.0,4.0,145.0,3
+1314,Frazer Town,2560.0,3.0,265.0,3
+1316,Frazer Town,1315.0,2.0,140.0,2
+1317,Frazer Town,3435.0,2.0,341.0,4
+1318,Frazer Town,5400.0,3.0,400.0,3
+1319,Frazer Town,1870.0,3.0,180.0,3
+1320,Frazer Town,1420.0,2.0,120.0,2
+1321,Gollarapalya Hosahalli,861.0,2.0,34.5,2
+1322,Gollarapalya Hosahalli,1408.0,3.0,62.0,3
+1323,Gollarapalya Hosahalli,861.0,2.0,34.5,2
+1324,Gollarapalya Hosahalli,1318.0,3.0,54.0,3
+1325,Gollarapalya Hosahalli,861.0,2.0,36.5,2
+1326,Gollarapalya Hosahalli,1320.0,3.0,60.0,3
+1327,Gollarapalya Hosahalli,1345.0,3.0,60.0,3
+1328,Gollarapalya Hosahalli,1318.0,3.0,56.0,3
+1329,Gollarapalya Hosahalli,1129.0,2.0,50.0,2
+1330,Gottigere,1618.0,3.0,82.5,3
+1331,Gottigere,1222.0,2.0,63.0,2
+1332,Gottigere,1153.0,2.0,48.5,2
+1333,Gottigere,1460.0,2.0,65.0,3
+1334,Gottigere,1500.0,3.0,70.0,3
+1335,Gottigere,1621.0,3.0,72.0,3
+1336,Gottigere,990.0,2.0,40.0,2
+1337,Gottigere,1235.0,2.0,63.0,2
+1338,Gottigere,1385.0,3.0,64.0,3
+1339,Gottigere,1000.0,2.0,35.0,2
+1340,Gottigere,1010.0,2.0,35.0,2
+1343,Gottigere,945.0,2.0,45.0,2
+1345,Gottigere,1120.0,2.0,50.0,2
+1347,Gottigere,1205.0,2.0,56.58,2
+1348,Gottigere,1613.0,3.0,72.0,3
+1349,Gottigere,1245.0,2.0,59.0,2
+1350,Gottigere,1200.0,2.0,50.0,2
+1351,Green Glen Layout,1670.0,3.0,120.0,3
+1352,Green Glen Layout,1776.42,3.0,105.0,3
+1353,Green Glen Layout,940.0,2.0,56.8,2
+1354,Green Glen Layout,1075.0,2.0,60.0,2
+1355,Green Glen Layout,1715.0,3.0,115.0,3
+1356,Green Glen Layout,1751.0,2.0,115.0,3
+1357,Green Glen Layout,1530.0,3.0,105.0,3
+1358,Green Glen Layout,1752.0,3.0,105.0,3
+1359,Green Glen Layout,1680.0,4.0,95.0,3
+1360,Green Glen Layout,1728.0,3.0,125.0,3
+1361,Green Glen Layout,1645.0,3.0,110.0,3
+1362,Green Glen Layout,1517.0,3.0,100.0,3
+1363,Green Glen Layout,1750.0,3.0,120.0,3
+1364,Green Glen Layout,1751.0,3.0,115.0,3
+1365,Green Glen Layout,1750.0,3.0,105.0,3
+1366,Green Glen Layout,1885.0,3.0,135.0,3
+1367,Green Glen Layout,1715.0,3.0,120.0,3
+1368,Green Glen Layout,1623.29,2.0,105.0,3
+1369,Green Glen Layout,1715.0,3.0,115.0,3
+1370,Green Glen Layout,1715.0,3.0,105.0,3
+1371,Green Glen Layout,1600.0,3.0,105.0,3
+1372,Green Glen Layout,1717.0,3.0,125.0,3
+1373,Green Glen Layout,1715.0,3.0,112.0,3
+1374,Gubbalala,1470.0,2.0,82.0,3
+1375,Gubbalala,1745.0,3.0,125.0,3
+1376,Gubbalala,1745.0,3.0,104.0,3
+1377,Gubbalala,1745.0,3.0,115.0,3
+1378,Gubbalala,1745.0,3.0,110.0,3
+1379,Gubbalala,1205.0,2.0,70.0,2
+1380,Gubbalala,1435.0,2.0,80.0,3
+1381,Gubbalala,1475.0,2.0,80.0,2
+1382,Gubbalala,2000.0,3.0,125.0,3
+1383,Gubbalala,1285.0,2.0,90.0,2
+1384,Gunjur,1140.0,2.0,43.0,2
+1385,Gunjur,1600.0,3.0,75.0,3
+1386,Gunjur,1140.0,2.0,49.11,2
+1387,Gunjur,1195.0,2.0,44.0,2
+1388,Gunjur,1457.0,2.0,60.0,2
+1389,Gunjur,1080.0,2.0,41.0,2
+1392,Gunjur,1175.0,2.0,43.48,2
+1393,Gunjur,1362.0,3.0,62.63,3
+1394,Gunjur,1063.0,2.0,40.0,2
+1395,Gunjur,1235.0,2.0,52.76,2
+1396,Gunjur,1362.0,3.0,62.63,3
+1397,Gunjur,1362.0,3.0,62.63,3
+1398,Gunjur,1457.0,2.0,60.0,2
+1400,HSR Layout,1372.0,2.0,68.0,2
+1401,HSR Layout,1140.0,2.0,46.0,2
+1402,HSR Layout,1372.0,2.0,61.0,2
+1403,HSR Layout,1750.0,3.0,95.0,3
+1404,HSR Layout,1140.0,2.0,46.0,2
+1405,HSR Layout,1372.0,2.0,61.0,2
+1406,HSR Layout,1140.0,2.0,46.0,2
+1407,HSR Layout,1127.0,2.0,68.0,2
+1408,HSR Layout,1145.0,2.0,48.0,2
+1409,HSR Layout,1009.0,2.0,56.0,2
+1410,HSR Layout,1140.0,2.0,46.0,2
+1411,HSR Layout,1126.0,2.0,69.0,2
+1413,HSR Layout,1140.0,2.0,46.0,2
+1414,HSR Layout,1145.0,2.0,46.0,2
+1415,HSR Layout,1142.0,2.0,65.0,2
+1416,HSR Layout,1145.0,2.0,46.0,2
+1417,HSR Layout,1844.0,3.0,95.0,3
+1418,HSR Layout,1203.0,2.0,72.0,2
+1419,HSR Layout,1140.0,2.0,46.0,2
+1420,HSR Layout,1140.0,2.0,46.0,2
+1421,HSR Layout,1145.0,2.0,46.0,2
+1422,HSR Layout,1009.0,2.0,56.0,2
+1423,HSR Layout,1145.0,2.0,46.0,2
+1424,HSR Layout,1100.0,2.0,44.0,2
+1425,HSR Layout,1203.0,2.0,60.0,2
+1426,HSR Layout,1140.0,2.0,46.0,2
+1427,HSR Layout,1844.0,3.0,89.0,3
+1428,HSR Layout,1203.0,2.0,60.0,2
+1429,HSR Layout,1140.0,2.0,46.0,2
+1430,Haralur Road,1240.0,2.0,70.0,2
+1433,Haralur Road,1056.0,2.0,61.0,2
+1435,Haralur Road,1810.0,3.0,100.0,3
+1436,Haralur Road,1194.0,2.0,46.0,2
+1438,Haralur Road,1225.0,2.0,67.38,2
+1439,Haralur Road,1920.0,3.0,115.0,3
+1440,Haralur Road,1875.0,3.0,110.0,3
+1441,Haralur Road,1140.0,2.0,43.0,2
+1442,Haralur Road,2017.0,3.0,125.0,3
+1443,Haralur Road,1140.0,2.0,43.0,2
+1444,Haralur Road,1875.0,3.0,110.0,3
+1445,Haralur Road,1300.0,2.0,73.0,2
+1446,Haralur Road,1225.0,2.0,67.38,2
+1447,Haralur Road,3400.0,5.0,240.0,4
+1448,Haralur Road,1464.0,2.0,56.0,2
+1449,Haralur Road,1230.0,2.0,78.0,2
+1450,Haralur Road,1300.0,2.0,79.0,2
+1451,Haralur Road,1444.0,2.0,80.0,3
+1453,Haralur Road,1225.0,2.0,70.0,2
+1455,Haralur Road,1830.0,3.0,101.0,3
+1456,Haralur Road,1810.0,3.0,126.0,3
+1457,Haralur Road,1464.0,2.0,56.0,2
+1458,Haralur Road,1520.0,2.0,96.0,3
+1459,Haralur Road,1300.0,2.0,75.0,2
+1460,Haralur Road,2017.0,2.0,125.0,3
+1461,Haralur Road,2805.0,5.0,160.0,4
+1463,Haralur Road,1520.0,2.0,90.0,3
+1464,Haralur Road,1985.0,3.0,130.0,3
+1465,Haralur Road,1255.0,2.0,90.0,3
+1466,Haralur Road,1056.0,2.0,60.0,2
+1467,Haralur Road,1140.0,2.0,58.0,2
+1468,Haralur Road,1560.0,3.0,90.0,3
+1469,Haralur Road,1520.0,2.0,85.0,3
+1471,Haralur Road,1520.0,2.0,96.0,3
+1472,Haralur Road,1510.0,3.0,83.05,3
+1473,Haralur Road,1056.0,2.0,65.0,2
+1474,Haralur Road,1810.0,3.0,100.0,3
+1475,Haralur Road,575.0,1.0,38.0,1
+1476,Haralur Road,1140.0,2.0,43.0,2
+1477,Haralur Road,1850.0,3.0,120.0,3
+1479,Haralur Road,1730.0,3.0,95.0,3
+1480,Haralur Road,1225.0,2.0,77.0,2
+1481,Haralur Road,1285.0,2.0,78.0,2
+1482,Haralur Road,1225.0,2.0,67.48,2
+1483,Haralur Road,1225.0,2.0,69.84,2
+1484,Haralur Road,1315.0,2.0,85.0,2
+1485,Haralur Road,1300.0,2.0,75.0,2
+1486,Haralur Road,1140.0,2.0,43.0,2
+1487,Haralur Road,1300.0,2.0,75.0,2
+1488,Haralur Road,1230.0,2.0,67.65,2
+1490,Haralur Road,1255.0,3.0,90.0,3
+1491,Haralur Road,1735.0,3.0,97.0,3
+1492,Haralur Road,1810.0,3.0,97.83,3
+1493,Haralur Road,1200.0,2.0,46.0,2
+1494,Haralur Road,1810.0,3.0,112.0,3
+1495,Harlur,1174.0,2.0,69.0,2
+1496,Harlur,1197.0,2.0,84.0,2
+1497,Harlur,1757.0,3.0,132.0,3
+1498,Harlur,1174.0,2.0,76.0,2
+1499,Harlur,1754.0,3.0,125.0,3
+1500,Harlur,1290.0,2.0,85.0,2
+1501,Harlur,1752.12,3.0,116.0,3
+1502,Harlur,1754.0,3.0,124.0,3
+1503,Harlur,1290.0,2.0,87.0,2
+1504,Harlur,1749.0,3.0,115.0,3
+1505,Harlur,2240.0,5.0,155.0,3
+1507,Harlur,1197.0,2.0,79.0,2
+1508,Harlur,1174.0,2.0,78.0,2
+1509,Harlur,1197.0,2.0,79.0,2
+1510,Harlur,1174.0,2.0,75.0,2
+1511,Harlur,1620.0,3.0,110.0,3
+1514,Harlur,1755.0,3.0,130.0,3
+1515,Harlur,1331.0,2.0,88.0,2
+1516,Harlur,1756.0,3.0,128.0,3
+1517,Harlur,1303.0,2.0,90.0,2
+1518,Harlur,1174.0,2.0,75.0,2
+1519,Harlur,1197.0,2.0,78.0,2
+1520,Harlur,1290.0,2.0,89.9,2
+1521,Harlur,1386.0,2.0,85.0,2
+1522,Harlur,1174.0,2.0,74.0,2
+1523,Harlur,1174.0,2.0,78.0,2
+1524,Harlur,1755.0,3.0,115.0,3
+1525,Harlur,2569.0,4.0,175.0,4
+1526,Harlur,1197.0,2.0,77.0,2
+1527,Harlur,1752.12,3.0,125.0,3
+1528,Harlur,2569.0,5.0,180.0,4
+1529,Harlur,1197.0,2.0,76.0,2
+1530,Harlur,1197.0,2.0,75.0,2
+1531,Harlur,1755.0,3.0,117.0,3
+1532,Harlur,1197.0,2.0,79.9,2
+1533,Harlur,2990.0,4.0,225.0,4
+1535,Hebbal,1349.0,2.0,98.2,2
+1536,Hebbal,2483.0,5.0,212.0,4
+1537,Hebbal,1760.0,2.0,130.0,3
+1538,Hebbal,3450.0,5.0,260.0,3
+1540,Hebbal,1337.0,2.0,82.0,2
+1541,Hebbal,1349.0,2.0,98.0,2
+1545,Hebbal,2790.0,5.0,198.0,4
+1546,Hebbal,2483.0,5.0,215.0,4
+1547,Hebbal,812.0,2.0,55.0,2
+1548,Hebbal,2790.0,4.0,198.0,4
+1549,Hebbal,3067.0,4.0,230.0,4
+1550,Hebbal,3067.0,4.0,230.0,4
+1552,Hebbal,823.0,2.0,50.63,2
+1553,Hebbal,1420.0,2.0,123.0,2
+1555,Hebbal,1420.0,2.0,99.39,2
+1556,Hebbal,4235.0,4.0,365.0,4
+1557,Hebbal,1700.0,3.0,124.0,3
+1558,Hebbal,1420.0,2.0,99.39,2
+1560,Hebbal,1440.0,2.0,115.0,2
+1562,Hebbal,2400.0,4.0,180.0,3
+1564,Hebbal,1420.0,2.0,107.0,2
+1565,Hebbal,1320.0,2.0,92.0,2
+1566,Hebbal,1645.0,3.0,135.0,3
+1568,Hebbal,2483.0,5.0,230.0,4
+1569,Hebbal,2600.0,3.0,195.0,3
+1571,Hebbal,1251.0,2.0,88.73,2
+1572,Hebbal,1645.0,3.0,121.0,3
+1574,Hebbal,2790.0,4.0,198.0,4
+1575,Hebbal,1645.0,3.0,120.0,3
+1576,Hebbal,1255.0,2.0,90.0,3
+1580,Hebbal,1636.0,3.0,119.0,3
+1581,Hebbal,1255.0,2.0,95.0,3
+1582,Hebbal,2790.0,4.0,198.0,4
+1584,Hebbal,1255.0,2.0,95.0,3
+1585,Hebbal,1088.0,2.0,61.45,2
+1586,Hebbal,1349.0,2.0,97.8,2
+1588,Hebbal,1344.0,2.0,108.0,2
+1589,Hebbal,1255.0,2.0,90.0,3
+1591,Hebbal,2790.0,5.0,204.0,4
+1592,Hebbal,1088.0,2.0,62.0,2
+1593,Hebbal,1987.0,4.0,165.0,3
+1594,Hebbal,2790.0,5.0,198.0,4
+1595,Hebbal,1299.0,2.0,100.0,2
+1597,Hebbal,1390.0,2.0,95.0,2
+1598,Hebbal,1333.0,2.0,100.0,2
+1600,Hebbal,2650.0,4.0,199.0,3
+1601,Hebbal,1800.0,3.0,140.0,3
+1602,Hebbal,2470.0,4.0,203.0,4
+1603,Hebbal,1255.0,2.0,95.0,3
+1604,Hebbal,1333.0,2.0,104.0,2
+1606,Hebbal,2600.0,3.0,199.0,3
+1607,Hebbal,1345.0,2.0,97.0,2
+1608,Hebbal,985.0,2.0,62.0,2
+1609,Hebbal,1320.0,2.0,91.0,2
+1610,Hebbal,2388.0,3.0,195.0,3
+1611,Hebbal,2600.0,3.0,195.0,3
+1612,Hebbal,2790.0,5.0,198.0,4
+1615,Hebbal,1420.0,2.0,99.39,2
+1617,Hebbal,3520.0,5.0,320.0,3
+1618,Hebbal,1162.0,2.0,69.0,2
+1619,Hebbal,4235.0,5.0,364.0,4
+1620,Hebbal,1299.0,2.0,97.0,2
+1622,Hebbal,2470.0,5.0,192.0,4
+1626,Hebbal,1920.0,3.0,150.0,3
+1627,Hebbal,2375.0,4.0,189.0,4
+1628,Hebbal,1420.0,2.0,99.26,2
+1629,Hebbal,1252.0,2.0,92.0,2
+1630,Hebbal,2790.0,4.0,198.0,4
+1631,Hebbal,1294.0,2.0,115.0,2
+1632,Hebbal,1740.0,2.0,137.0,3
+1634,Hebbal,1662.0,3.0,155.0,3
+1635,Hebbal,1349.0,2.0,98.0,2
+1636,Hebbal,4000.0,6.0,370.0,4
+1637,Hebbal,1349.0,2.0,96.8,2
+1638,Hebbal Kempapura,1700.0,3.0,155.0,3
+1639,Hebbal Kempapura,1800.0,3.0,175.0,3
+1640,Hebbal Kempapura,3522.0,3.0,380.0,3
+1641,Hebbal Kempapura,1300.0,2.0,102.0,2
+1642,Hebbal Kempapura,1466.0,2.0,140.0,3
+1643,Hebbal Kempapura,1725.0,2.0,165.0,3
+1644,Hebbal Kempapura,3408.0,3.0,260.0,3
+1645,Hebbal Kempapura,1485.0,3.0,132.0,2
+1646,Hebbal Kempapura,1400.0,2.0,108.0,2
+1647,Hebbal Kempapura,1800.0,3.0,150.0,3
+1648,Hebbal Kempapura,1785.0,3.0,165.0,3
+1649,Hebbal Kempapura,3729.0,4.0,384.0,4
+1650,Hebbal Kempapura,1600.0,3.0,170.0,3
+1651,Hebbal Kempapura,1730.0,3.0,175.0,3
+1652,Hegde Nagar,1569.0,3.0,101.0,3
+1653,Hegde Nagar,2026.0,3.0,132.0,3
+1654,Hegde Nagar,1801.0,3.0,115.0,3
+1655,Hegde Nagar,1341.0,2.0,97.0,2
+1656,Hegde Nagar,2112.95,4.0,145.0,3
+1657,Hegde Nagar,1703.0,3.0,113.0,3
+1658,Hegde Nagar,1570.0,3.0,105.0,3
+1659,Hegde Nagar,1801.0,3.0,140.0,3
+1660,Hegde Nagar,1584.01,3.0,103.0,3
+1661,Hegde Nagar,1965.0,4.0,125.0,3
+1662,Hegde Nagar,1847.0,3.0,135.0,3
+1663,Hegde Nagar,1965.0,4.0,132.0,3
+1664,Hegde Nagar,1703.0,3.0,125.0,3
+1665,Hegde Nagar,1847.0,3.0,125.0,3
+1666,Hegde Nagar,2144.6,4.0,145.0,3
+1667,Hegde Nagar,1718.0,3.0,119.0,3
+1668,Hegde Nagar,1847.0,3.0,123.0,3
+1669,Hegde Nagar,2087.01,3.0,115.0,3
+1670,Hegde Nagar,1703.0,3.0,130.0,3
+1671,Hegde Nagar,2087.01,4.0,135.0,3
+1672,Hegde Nagar,1718.0,3.0,130.0,3
+1673,Hegde Nagar,1884.0,4.0,118.0,3
+1674,Hegde Nagar,1930.0,4.0,122.0,3
+1675,Hegde Nagar,1584.01,3.0,104.0,3
+1676,Hegde Nagar,1168.0,2.0,68.0,3
+1677,Hegde Nagar,2162.03,4.0,129.0,3
+1678,Hegde Nagar,2087.01,4.0,160.0,3
+1679,Hegde Nagar,1348.0,2.0,80.5,3
+1680,Hennur,1075.0,2.0,52.0,2
+1681,Hennur,1255.0,2.0,52.32,2
+1682,Hennur,1225.0,2.0,57.0,2
+1683,Hennur,1255.0,2.0,57.5,2
+1684,Hennur,1259.0,2.0,57.0,2
+1685,Hennur,1255.0,2.0,53.5,2
+1686,Hennur,1231.0,2.0,48.0,2
+1687,Hennur,1040.0,2.0,42.12,2
+1688,Hennur,1041.0,2.0,40.6,2
+1689,Hennur,1231.0,2.0,50.0,2
+1690,Hennur,1255.0,2.0,53.5,2
+1691,Hennur,1255.0,2.0,57.5,2
+1692,Hennur,1020.0,2.0,48.0,2
+1693,Hennur,1255.0,2.0,52.32,2
+1694,Hennur,1295.0,2.0,64.0,2
+1695,Hennur,1345.0,2.0,69.0,3
+1696,Hennur,1255.0,2.0,58.0,2
+1697,Hennur,1255.0,2.0,52.32,2
+1698,Hennur,1255.0,2.0,52.35,2
+1700,Hennur,1255.0,2.0,53.57,2
+1701,Hennur,1255.0,2.0,56.5,2
+1702,Hennur,1295.0,2.0,62.0,2
+1703,Hennur Road,2089.0,3.0,140.0,3
+1704,Hennur Road,1385.0,2.0,83.09,2
+1705,Hennur Road,1904.0,3.0,120.0,3
+1707,Hennur Road,1561.0,3.0,95.0,3
+1709,Hennur Road,2060.0,3.0,149.0,3
+1710,Hennur Road,1482.0,2.0,92.0,3
+1711,Hennur Road,1232.0,2.0,89.0,2
+1713,Hennur Road,1482.0,2.0,87.0,3
+1714,Hennur Road,1891.0,3.0,139.0,3
+1715,Hennur Road,1232.0,2.0,69.61,2
+1716,Hennur Road,987.0,2.0,49.0,2
+1718,Hennur Road,2160.0,3.0,160.0,3
+1720,Hennur Road,1385.0,2.0,83.09,2
+1722,Hennur Road,2350.0,3.0,174.0,3
+1723,Hennur Road,1586.0,3.0,93.94,3
+1724,Hennur Road,1290.0,2.0,94.5,3
+1725,Hennur Road,1445.0,3.0,86.56,3
+1726,Hennur Road,1482.0,2.0,97.0,3
+1727,Hennur Road,1182.0,2.0,82.5,2
+1729,Hennur Road,1036.0,2.0,59.46,2
+1731,Hennur Road,1232.0,2.0,69.61,2
+1733,Hennur Road,2320.0,3.0,170.0,3
+1734,Hennur Road,1936.0,3.0,118.0,3
+1735,Hennur Road,1480.0,2.0,65.0,2
+1736,Hennur Road,1590.0,3.0,96.5,3
+1737,Hennur Road,1445.0,2.0,105.0,3
+1738,Hennur Road,1036.0,2.0,59.45,2
+1739,Hennur Road,1832.0,3.0,125.0,3
+1740,Hennur Road,1359.0,2.0,104.0,2
+1741,Hennur Road,1341.0,2.0,75.76,2
+1742,Hennur Road,1040.0,2.0,50.0,2
+1744,Hennur Road,1949.0,3.0,133.0,3
+1745,Hennur Road,1232.0,2.0,89.0,2
+1746,Hennur Road,1250.0,2.0,77.88,3
+1747,Hennur Road,2502.0,4.0,180.0,4
+1748,Hennur Road,1831.0,3.0,110.0,3
+1749,Hennur Road,1232.0,2.0,87.0,2
+1750,Hennur Road,1232.0,2.0,74.0,2
+1751,Hennur Road,1232.0,2.0,66.0,2
+1752,Hennur Road,1341.0,2.0,95.0,2
+1753,Hennur Road,1232.0,2.0,88.0,2
+1754,Hennur Road,2365.0,4.0,175.0,3
+1755,Hennur Road,1310.0,2.0,66.0,2
+1756,Hennur Road,1015.0,2.0,50.0,2
+1758,Hennur Road,2264.0,3.0,168.0,3
+1759,Hennur Road,2002.0,3.0,120.0,3
+1760,Hennur Road,1232.0,2.0,69.6,2
+1761,Hennur Road,1195.0,2.0,73.0,2
+1762,Hennur Road,1061.0,2.0,54.92,2
+1764,Hennur Road,2041.0,3.0,128.0,3
+1765,Hennur Road,1232.0,2.0,87.0,2
+1766,Hennur Road,1066.0,2.0,52.23,2
+1767,Hennur Road,973.0,2.0,56.0,2
+1768,Hennur Road,1255.0,2.0,84.0,2
+1769,Hennur Road,1232.0,2.0,83.0,2
+1770,Hennur Road,1832.0,3.0,116.0,3
+1771,Hennur Road,1445.0,2.0,86.69,3
+1775,Hennur Road,1450.0,3.0,88.6,3
+1776,Hennur Road,1155.0,2.0,69.18,2
+1777,Hennur Road,1053.0,2.0,53.0,2
+1778,Hennur Road,1904.0,3.0,129.0,3
+1779,Hennur Road,1981.0,3.0,134.0,3
+1780,Hennur Road,1155.0,2.0,69.18,2
+1781,Hennur Road,1590.0,3.0,105.0,3
+1782,Hennur Road,2041.0,3.0,138.0,3
+1783,Hennur Road,1100.0,2.0,78.0,3
+1784,Hennur Road,1232.0,2.0,69.61,2
+1785,Hennur Road,1460.0,2.0,80.3,2
+1786,Hennur Road,1933.0,3.0,140.0,3
+1787,Hennur Road,1030.0,2.0,46.5,2
+1788,Hennur Road,1232.0,2.0,69.61,2
+1790,Hennur Road,1445.0,2.0,89.56,3
+1791,Hennur Road,973.0,2.0,50.74,2
+1793,Hennur Road,1305.0,2.0,77.0,3
+1795,Hennur Road,1165.0,2.0,67.0,2
+1796,Hennur Road,980.0,2.0,51.0,2
+1797,Hennur Road,1232.0,2.0,80.0,2
+1798,Hennur Road,950.0,2.0,55.0,2
+1802,Hennur Road,1165.0,2.0,52.0,2
+1803,Hennur Road,1450.0,2.0,80.0,2
+1804,Hennur Road,1155.0,2.0,69.18,2
+1805,Hennur Road,1936.0,3.0,131.0,3
+1806,Hoodi,985.0,2.0,67.0,2
+1809,Hoodi,1425.0,2.0,80.0,2
+1810,Hoodi,1420.0,2.0,75.0,2
+1811,Hoodi,1639.0,3.0,110.0,3
+1813,Hoodi,1639.0,3.0,98.32,3
+1815,Hoodi,1026.0,2.0,60.87,2
+1816,Hoodi,1400.0,2.0,78.0,2
+1817,Hoodi,1196.0,2.0,71.74,2
+1819,Hoodi,1500.0,2.0,84.0,2
+1820,Hoodi,1055.0,2.0,57.63,2
+1821,Hoodi,1925.0,2.0,114.0,3
+1822,Hoodi,1400.0,2.0,82.0,2
+1824,Hoodi,706.0,1.0,48.24,1
+1825,Hoodi,1257.0,2.0,69.0,2
+1826,Hoodi,1132.0,2.0,67.9,2
+1829,Hoodi,1257.0,2.0,71.03,2
+1830,Hoodi,1305.0,2.0,75.0,2
+1832,Hoodi,1108.0,2.0,74.23,2
+1833,Hoodi,1257.0,2.0,68.5,2
+1834,Hoodi,1000.0,2.0,48.0,2
+1835,Hoodi,1063.0,2.0,61.17,2
+1836,Hoodi,1259.0,2.0,69.45,2
+1838,Hoodi,1715.0,2.0,100.0,3
+1839,Hoodi,1447.0,3.0,76.0,2
+1840,Hoodi,2144.0,3.0,140.0,3
+1841,Hoodi,1108.0,2.0,66.46,2
+1843,Hoodi,1837.0,3.0,110.0,3
+1845,Horamavu Agara,1106.0,2.0,43.09,2
+1846,Horamavu Agara,1107.83,2.0,41.51,2
+1847,Horamavu Agara,1145.0,2.0,41.21,2
+1848,Horamavu Agara,1000.0,2.0,46.0,2
+1849,Horamavu Agara,1150.0,2.0,42.0,2
+1851,Horamavu Agara,1080.0,2.0,38.0,2
+1852,Horamavu Agara,994.0,2.0,42.28,2
+1853,Horamavu Agara,1107.83,2.0,41.51,2
+1854,Horamavu Agara,1090.0,2.0,46.0,2
+1855,Horamavu Agara,1557.0,3.0,70.0,3
+1856,Hormavu,1500.0,2.0,78.0,2
+1857,Hormavu,1150.0,2.0,55.0,2
+1858,Hormavu,715.0,1.0,46.0,1
+1859,Hormavu,1180.0,2.0,50.0,2
+1860,Hormavu,1175.0,2.0,52.0,2
+1863,Hormavu,1153.0,2.0,65.0,2
+1864,Hormavu,1150.0,2.0,53.11,2
+1865,Hormavu,1123.0,2.0,56.0,2
+1867,Hormavu,1018.0,2.0,50.8,2
+1869,Hormavu,1143.0,2.0,53.0,2
+1870,Hormavu,1000.0,2.0,50.0,2
+1871,Hormavu,1200.0,2.0,68.0,2
+1872,Hormavu,1200.0,2.0,68.0,2
+1874,Hormavu,1250.0,2.0,60.0,2
+1876,Hormavu,1400.0,2.0,75.0,2
+1878,Hormavu,1200.0,2.0,73.0,2
+1879,Hormavu,1250.0,2.0,65.0,2
+1881,Hormavu,1075.0,2.0,53.7,2
+1882,Hormavu,1075.0,2.0,53.7,2
+1883,Hormavu,2282.0,4.0,115.0,4
+1884,Hormavu,1206.0,2.0,55.0,2
+1885,Hormavu,1310.0,2.0,67.0,2
+1886,Hormavu,1310.0,2.0,60.0,2
+1887,Hormavu,1210.0,2.0,69.0,2
+1889,Hosa Road,1161.0,2.0,55.15,2
+1891,Hosa Road,1161.0,2.0,55.15,2
+1892,Hosa Road,1430.0,2.0,97.52,2
+1893,Hosa Road,1365.0,2.0,92.0,2
+1895,Hosa Road,1332.0,2.0,86.12,3
+1896,Hosa Road,615.0,1.0,28.29,1
+1897,Hosa Road,1318.0,2.0,85.28,3
+1898,Hosa Road,1513.0,3.0,103.0,3
+1899,Hosa Road,1133.0,2.0,52.0,2
+1900,Hosa Road,1161.0,2.0,55.15,2
+1901,Hosa Road,1532.0,3.0,98.13,3
+1902,Hosa Road,1680.0,3.0,101.0,3
+1903,Hosa Road,1533.0,3.0,98.18,3
+1904,Hosa Road,1040.0,2.0,68.59,2
+1905,Hosa Road,1040.0,2.0,61.0,2
+1907,Hosa Road,1311.0,2.0,84.86,3
+1908,Hosa Road,1512.0,3.0,103.0,3
+1910,Hosa Road,1364.0,2.0,64.79,2
+1911,Hosa Road,1016.0,2.0,45.0,2
+1913,Hosa Road,1360.0,2.0,77.61,2
+1914,Hosa Road,1170.0,2.0,65.0,2
+1915,Hosa Road,1161.0,2.0,55.15,2
+1916,Hosa Road,1538.0,3.0,107.0,3
+1917,Hosa Road,1470.0,2.0,84.22,3
+1918,Hosa Road,1513.0,3.0,103.0,3
+1919,Hosa Road,625.0,1.0,43.68,1
+1920,Hosa Road,1161.0,2.0,48.75,2
+1921,Hosa Road,1893.0,3.0,130.0,3
+1923,Hosa Road,615.0,1.0,43.08,1
+1924,Hosa Road,1016.0,2.0,39.95,2
+1925,Hosakerehalli,2378.0,3.0,262.0,3
+1926,Hosakerehalli,2376.0,3.0,203.0,3
+1927,Hosakerehalli,3205.0,5.0,380.0,4
+1929,Hosakerehalli,3024.0,5.0,350.0,4
+1930,Hosakerehalli,1304.0,2.0,100.0,2
+1931,Hosakerehalli,2480.0,3.0,245.0,3
+1932,Hosakerehalli,2480.0,4.0,260.0,3
+1934,Hosakerehalli,3033.0,4.0,326.0,4
+1935,Hosakerehalli,2480.0,4.0,265.0,3
+1936,Hosakerehalli,2376.0,3.0,240.0,3
+1937,Hoskote,1250.0,3.0,50.0,3
+1938,Hoskote,1225.0,3.0,40.0,3
+1939,Hoskote,1740.0,3.0,60.0,3
+1940,Hoskote,1170.0,2.0,45.0,2
+1942,Hoskote,1095.0,2.0,33.6,2
+1944,Hoskote,1065.0,2.0,31.5,2
+1945,Hoskote,1395.0,2.0,63.0,3
+1946,Hoskote,1065.0,2.0,28.5,2
+1947,Hoskote,945.0,2.0,35.0,2
+1948,Hoskote,1065.0,2.0,33.75,2
+1949,Hoskote,509.0,1.0,23.0,1
+1950,Hosur Road,1656.0,2.0,120.0,2
+1951,Hosur Road,1194.0,2.0,69.0,2
+1953,Hosur Road,1510.0,2.0,105.0,3
+1955,Hosur Road,1508.0,2.0,110.0,3
+1956,Hosur Road,460.0,1.0,21.0,1
+1958,Hosur Road,950.0,2.0,60.0,2
+1959,Hosur Road,1194.0,2.0,71.64,2
+1960,Hosur Road,1766.0,3.0,130.0,3
+1961,Hosur Road,1689.0,3.0,103.0,3
+1962,Hosur Road,1250.0,2.0,55.0,2
+1963,Hosur Road,1689.0,3.0,103.0,3
+1965,Hosur Road,2000.0,4.0,130.0,4
+1966,Hosur Road,1250.0,2.0,65.0,2
+1967,Hosur Road,1689.0,3.0,103.0,3
+1969,Hosur Road,1223.0,2.0,93.0,2
+1970,Hosur Road,1919.0,3.0,117.0,3
+1971,Hulimavu,1125.0,2.0,50.0,2
+1972,Hulimavu,1242.0,2.0,51.0,2
+1973,Hulimavu,1100.0,2.0,71.5,2
+1974,Hulimavu,688.0,1.0,50.0,1
+1975,Hulimavu,1255.0,2.0,73.0,2
+1976,Hulimavu,1058.0,2.0,48.0,2
+1977,Hulimavu,1375.0,2.0,80.0,2
+1978,Hulimavu,1248.0,2.0,69.0,2
+1979,Hulimavu,1818.0,3.0,135.0,3
+1980,Hulimavu,1225.0,2.0,55.0,2
+1981,Hulimavu,1255.0,2.0,74.0,2
+1982,Hulimavu,1255.0,2.0,69.0,2
+1983,Hulimavu,1255.0,2.0,66.0,2
+1984,Hulimavu,3035.0,5.0,220.0,3
+1985,Hulimavu,1127.0,2.0,65.0,2
+1986,Hulimavu,1200.0,2.0,50.0,2
+1988,Hulimavu,1430.0,2.0,90.0,3
+1989,Hulimavu,1000.0,2.0,45.0,2
+1992,Hulimavu,1276.0,2.0,76.0,2
+1993,Hulimavu,1021.0,2.0,76.0,2
+1995,Hulimavu,1231.0,2.0,84.5,2
+1996,Iblur Village,3235.0,3.0,235.0,3
+1997,Iblur Village,3596.0,5.0,290.0,4
+1998,Iblur Village,3596.0,5.0,282.0,4
+2000,Iblur Village,2100.0,4.0,145.0,3
+2001,Iblur Village,1920.0,3.0,150.0,3
+2002,Iblur Village,1920.0,3.0,150.0,3
+2003,Iblur Village,2000.0,4.0,138.0,3
+2005,Iblur Village,3596.0,5.0,279.0,4
+2006,Iblur Village,2666.0,4.0,200.0,3
+2007,Iblur Village,5384.0,5.0,420.0,5
+2008,Iblur Village,3596.0,5.0,297.0,4
+2009,Iblur Village,5515.0,6.0,425.0,5
+2010,Iblur Village,3596.0,4.0,268.0,4
+2012,Indira Nagar,1128.0,2.0,105.0,2
+2013,Indira Nagar,2800.0,3.0,330.0,3
+2015,Indira Nagar,1210.0,2.0,102.0,2
+2016,Indira Nagar,1224.0,2.0,105.0,2
+2017,Indira Nagar,1145.0,2.0,100.0,2
+2018,Indira Nagar,1470.0,2.0,170.0,2
+2019,Indira Nagar,1475.0,2.0,171.0,2
+2021,Indira Nagar,1149.0,2.0,130.0,2
+2023,JP Nagar,1850.0,3.0,150.0,3
+2024,JP Nagar,1100.0,2.0,70.0,2
+2025,JP Nagar,940.0,2.0,49.0,2
+2027,JP Nagar,1078.0,2.0,45.0,2
+2028,JP Nagar,1050.0,1.0,44.0,1
+2029,JP Nagar,1200.0,2.0,62.0,2
+2030,JP Nagar,1300.0,2.0,90.87,2
+2031,JP Nagar,1300.0,2.0,109.0,2
+2032,JP Nagar,750.0,1.0,52.5,1
+2033,JP Nagar,1200.0,2.0,78.0,2
+2034,JP Nagar,1100.0,2.0,45.0,2
+2036,JP Nagar,820.0,2.0,45.0,2
+2037,JP Nagar,1750.0,3.0,123.0,3
+2040,JP Nagar,745.0,1.0,34.27,1
+2041,JP Nagar,1150.0,2.0,90.0,2
+2042,JP Nagar,1960.0,3.0,138.0,3
+2044,JP Nagar,1250.0,2.0,60.0,2
+2045,JP Nagar,2400.0,3.0,196.0,3
+2046,JP Nagar,1300.0,2.0,91.65,2
+2047,JP Nagar,1250.0,2.0,93.0,2
+2048,JP Nagar,1500.0,2.0,108.0,3
+2049,JP Nagar,1520.0,3.0,125.0,3
+2050,JP Nagar,1405.0,2.0,99.0,2
+2051,JP Nagar,1157.0,2.0,73.0,2
+2053,Jakkur,1417.0,2.0,75.0,2
+2054,Jakkur,1590.0,2.0,125.0,3
+2055,Jakkur,1710.0,3.0,107.0,3
+2056,Jakkur,3467.86,6.0,249.0,4
+2057,Jakkur,1865.0,3.0,124.0,3
+2058,Jakkur,1760.0,3.0,139.0,3
+2059,Jakkur,1290.0,2.0,100.0,2
+2060,Jakkur,1452.19,2.0,100.0,2
+2061,Jakkur,1798.0,3.0,120.0,3
+2062,Jakkur,1300.0,2.0,85.0,2
+2063,Jakkur,1950.0,3.0,131.0,3
+2065,Jakkur,1230.0,2.0,76.0,2
+2066,Jakkur,1290.0,2.0,80.0,2
+2067,Jakkur,1760.0,3.0,110.0,3
+2069,Jakkur,1483.0,2.0,98.0,2
+2072,Jakkur,1650.0,3.0,111.0,3
+2073,Jakkur,2423.0,4.0,160.0,3
+2074,Jakkur,1125.0,2.0,65.0,2
+2075,Jakkur,1230.0,2.0,79.0,2
+2076,Jakkur,1202.0,2.0,79.0,2
+2077,Jakkur,1858.0,3.0,123.0,3
+2079,Jakkur,1785.0,3.0,130.0,3
+2080,Jakkur,1080.0,2.0,60.0,2
+2081,Jakkur,1816.0,3.0,119.0,3
+2082,Jakkur,1424.0,2.0,80.0,2
+2083,Jakkur,1290.0,2.0,85.0,2
+2084,Jakkur,1290.0,2.0,80.04,2
+2085,Jakkur,1282.0,2.0,72.0,2
+2087,Jakkur,1660.0,3.0,104.0,3
+2088,Jakkur,1291.0,2.0,75.0,2
+2089,Jakkur,1473.0,2.0,85.0,2
+2090,Jakkur,1660.0,3.0,104.0,3
+2091,Jakkur,1950.0,3.0,131.0,3
+2092,Jakkur,1432.0,2.0,85.0,2
+2093,Jakkur,1710.0,3.0,110.0,3
+2095,Jalahalli,2250.0,3.0,160.0,3
+2096,Jalahalli,1694.0,2.0,125.0,2
+2097,Jalahalli,1400.0,1.0,80.0,2
+2098,Jalahalli,1045.0,2.0,76.77,2
+2099,Jalahalli,2113.0,3.0,155.0,3
+2100,Jalahalli,1932.0,4.0,135.0,3
+2101,Jalahalli,1045.0,2.0,58.0,2
+2102,Jalahalli,2384.0,4.0,165.0,3
+2103,Jalahalli,790.0,2.0,49.5,2
+2106,Jalahalli,615.0,1.0,46.0,1
+2107,Jalahalli,905.0,2.0,55.0,2
+2108,Jalahalli,615.0,1.0,46.0,1
+2109,Jalahalli,1470.0,2.0,102.0,3
+2110,Jalahalli,1244.0,2.0,88.0,2
+2111,Jalahalli,1407.0,2.0,98.49,2
+2112,Jalahalli,1200.0,2.0,66.0,1
+2114,Jalahalli,1045.0,2.0,76.77,2
+2116,Jalahalli,2086.0,3.0,160.0,3
+2118,Jalahalli,1313.0,2.0,68.0,2
+2122,Jigani,918.0,2.0,52.0,2
+2123,Jigani,918.0,2.0,48.0,2
+2125,Jigani,914.0,2.0,47.0,2
+2126,Jigani,927.0,2.0,55.0,2
+2127,Jigani,920.0,2.0,46.0,2
+2128,Jigani,918.0,2.0,45.0,2
+2129,Jigani,933.0,2.0,43.0,2
+2130,Jigani,918.0,2.0,55.0,2
+2131,Jigani,2400.0,3.0,149.0,3
+2132,Jigani,937.0,2.0,44.0,2
+2134,Jigani,923.0,2.0,50.0,2
+2136,Jigani,1221.0,3.0,72.0,3
+2137,Jigani,918.0,2.0,49.0,2
+2139,Jigani,914.0,2.0,49.0,2
+2140,Jigani,918.0,2.0,50.0,2
+2141,Jigani,1200.0,3.0,65.0,3
+2142,Jigani,914.0,2.0,55.0,2
+2146,Jigani,1221.0,3.0,75.0,3
+2147,Jigani,1252.0,3.0,70.0,3
+2150,Jigani,1221.0,3.0,70.0,3
+2152,Jigani,943.0,2.0,48.0,2
+2153,Jigani,918.0,2.0,56.0,2
+2156,Jigani,943.0,2.0,49.5,2
+2157,KR Puram,930.0,2.0,39.0,2
+2158,KR Puram,1155.0,2.0,42.74,2
+2159,KR Puram,1225.0,2.0,46.55,2
+2160,KR Puram,1100.0,2.0,47.0,2
+2161,KR Puram,1015.0,2.0,43.0,2
+2162,KR Puram,1142.0,2.0,51.0,2
+2163,KR Puram,1021.0,2.0,48.0,2
+2164,KR Puram,1035.0,2.0,40.5,2
+2165,KR Puram,1290.0,2.0,49.02,2
+2166,KR Puram,1100.0,2.0,43.0,2
+2167,KR Puram,950.0,2.0,40.0,2
+2168,KR Puram,1156.0,2.0,72.0,2
+2170,KR Puram,750.0,2.0,40.0,2
+2171,KR Puram,1000.0,2.0,44.5,2
+2172,KR Puram,1140.0,2.0,43.32,2
+2173,KR Puram,1200.0,2.0,42.0,2
+2175,KR Puram,1040.0,2.0,50.0,2
+2176,KR Puram,1120.0,2.0,36.0,2
+2177,KR Puram,1150.0,2.0,42.0,2
+2178,KR Puram,1050.0,2.0,55.0,2
+2179,KR Puram,1085.0,2.0,46.5,2
+2180,KR Puram,1700.0,3.0,105.0,3
+2181,KR Puram,1200.0,2.0,72.0,2
+2182,KR Puram,1100.0,2.0,45.0,2
+2183,KR Puram,1035.0,2.0,40.0,2
+2184,KR Puram,1116.0,2.0,45.0,2
+2185,KR Puram,1300.0,2.0,57.0,3
+2186,KR Puram,866.28,2.0,36.38,2
+2187,KR Puram,1096.0,2.0,43.0,2
+2188,KR Puram,1204.0,2.0,58.0,2
+2189,KR Puram,1205.0,2.0,45.79,2
+2190,KR Puram,1827.0,3.0,97.0,3
+2192,KR Puram,1200.0,2.0,75.0,2
+2193,KR Puram,1245.0,2.0,60.0,2
+2194,Kadugodi,1260.0,2.0,54.0,3
+2195,Kadugodi,1762.0,3.0,91.45,3
+2196,Kadugodi,1580.0,2.0,65.0,3
+2197,Kadugodi,1762.0,3.0,110.0,3
+2198,Kadugodi,1314.0,2.0,68.2,2
+2199,Kadugodi,1100.0,2.0,45.0,2
+2200,Kadugodi,1711.0,3.0,75.0,3
+2201,Kadugodi,1314.0,2.0,78.0,2
+2202,Kadugodi,1351.0,2.0,78.0,3
+2203,Kadugodi,1010.0,2.0,50.0,2
+2205,Kadugodi,1762.0,3.0,109.0,3
+2206,Kadugodi,1314.0,2.0,80.0,2
+2207,Kaggadasapura,1275.0,2.0,52.0,2
+2208,Kaggadasapura,2150.0,4.0,100.0,4
+2209,Kaggadasapura,1150.0,2.0,42.0,2
+2210,Kaggadasapura,1110.0,2.0,53.0,2
+2211,Kaggadasapura,1060.0,2.0,48.0,2
+2213,Kaggadasapura,1050.0,2.0,48.0,2
+2214,Kaggadasapura,1132.0,2.0,42.0,2
+2215,Kaggadasapura,1325.0,2.0,50.0,2
+2216,Kaggadasapura,1200.0,2.0,53.0,2
+2217,Kaggadasapura,1035.0,2.0,45.5,2
+2219,Kaggadasapura,1805.0,2.0,75.0,3
+2220,Kaggadasapura,1240.0,2.0,45.0,2
+2221,Kaggadasapura,1560.0,2.0,72.0,3
+2222,Kaggadasapura,1240.0,2.0,58.58,2
+2223,Kaggadasapura,1000.0,2.0,43.0,2
+2224,Kaggadasapura,1225.0,2.0,48.0,2
+2225,Kaggadasapura,960.0,2.0,45.0,2
+2226,Kaggadasapura,775.0,2.0,29.5,2
+2228,Kaggadasapura,1654.0,3.0,70.0,3
+2229,Kaggadasapura,1106.0,2.0,40.0,2
+2230,Kaggadasapura,1485.0,2.0,70.0,3
+2231,Kaggadasapura,1175.0,2.0,50.0,2
+2233,Kaggadasapura,1150.0,2.0,45.0,2
+2235,Kaggalipura,700.0,1.0,38.0,1
+2237,Kaggalipura,700.0,1.0,36.0,1
+2238,Kaggalipura,950.0,2.0,48.0,2
+2239,Kaggalipura,1000.0,2.0,60.0,2
+2240,Kaggalipura,950.0,2.0,50.0,2
+2241,Kaggalipura,950.0,2.0,47.0,2
+2242,Kaggalipura,1150.0,2.0,62.0,3
+2243,Kaggalipura,700.0,1.0,35.0,1
+2246,Kaggalipura,950.0,2.0,45.0,2
+2247,Kaggalipura,950.0,2.0,60.0,2
+2248,Kalena Agrahara,1804.0,3.0,120.0,3
+2250,Kalena Agrahara,1325.0,2.0,76.0,2
+2251,Kalena Agrahara,1450.0,2.0,85.0,3
+2252,Kalena Agrahara,1765.0,3.0,125.0,3
+2253,Kalena Agrahara,980.0,2.0,40.0,2
+2254,Kalena Agrahara,1187.0,2.0,52.0,2
+2256,Kalena Agrahara,610.0,1.0,39.0,1
+2257,Kalena Agrahara,1040.0,2.0,45.0,2
+2258,Kalena Agrahara,1450.0,3.0,100.0,3
+2260,Kalena Agrahara,800.0,2.0,40.0,2
+2261,Kalena Agrahara,1222.0,2.0,48.0,2
+2262,Kalena Agrahara,900.0,2.0,40.0,2
+2263,Kalena Agrahara,1837.0,2.0,95.0,3
+2264,Kalena Agrahara,1180.0,2.0,85.0,2
+2265,Kalena Agrahara,1510.0,3.0,78.0,3
+2266,Kalena Agrahara,1354.0,2.0,70.0,2
+2267,Kalena Agrahara,1200.0,3.0,70.0,2
+2268,Kalyan nagar,1375.0,3.0,75.0,3
+2269,Kalyan nagar,820.0,2.0,39.0,2
+2270,Kalyan nagar,1640.0,3.0,88.0,3
+2271,Kalyan nagar,1800.0,3.0,85.0,3
+2272,Kalyan nagar,1080.0,2.0,73.0,2
+2273,Kalyan nagar,2422.0,3.0,150.0,4
+2274,Kalyan nagar,1198.0,2.0,65.0,2
+2275,Kalyan nagar,1190.0,2.0,60.0,2
+2276,Kalyan nagar,1100.0,2.0,70.0,2
+2277,Kambipura,883.0,2.0,45.0,2
+2278,Kambipura,1082.0,2.0,56.0,3
+2279,Kambipura,883.0,2.0,45.0,2
+2280,Kambipura,883.0,2.0,39.0,2
+2281,Kambipura,883.0,2.0,45.0,2
+2282,Kambipura,883.0,2.0,39.0,2
+2283,Kambipura,1082.0,2.0,55.0,3
+2285,Kambipura,883.0,2.0,37.0,2
+2286,Kambipura,883.0,2.0,37.0,2
+2289,Kambipura,883.0,2.0,39.0,2
+2290,Kambipura,883.0,2.0,39.0,2
+2291,Kambipura,883.0,2.0,45.0,2
+2292,Kambipura,883.0,2.0,39.0,2
+2293,Kambipura,1082.0,2.0,55.0,3
+2294,Kammasandra,1595.0,3.0,65.0,3
+2295,Kammasandra,810.0,2.0,24.5,2
+2296,Kammasandra,674.0,2.0,29.0,2
+2297,Kammasandra,1156.0,2.0,32.0,2
+2298,Kammasandra,870.0,2.0,24.0,2
+2299,Kammasandra,990.0,2.0,31.5,2
+2301,Kammasandra,1030.0,1.0,25.75,2
+2303,Kammasandra,1015.0,2.0,37.0,2
+2305,Kammasandra,1415.0,2.0,60.0,2
+2306,Kammasandra,1057.0,2.0,35.0,2
+2307,Kammasandra,1500.0,3.0,65.0,3
+2308,Kammasandra,985.0,2.0,40.5,2
+2309,Kammasandra,940.0,2.0,35.0,2
+2311,Kammasandra,610.0,1.0,18.5,1
+2312,Kanakapura,711.0,1.0,36.0,1
+2313,Kanakapura,711.0,1.0,38.0,1
+2316,Kanakapura,1295.0,2.0,64.0,2
+2317,Kanakapura,1151.0,2.0,59.0,2
+2318,Kanakapura,1110.0,2.0,38.85,2
+2319,Kanakapura,1090.0,2.0,38.15,2
+2320,Kanakapura,1283.0,2.0,68.0,2
+2322,Kanakapura,1120.0,2.0,39.2,2
+2324,Kanakapura,938.0,1.0,50.0,1
+2325,Kanakapura,1090.0,2.0,38.15,2
+2326,Kanakapura,1489.0,2.0,70.0,3
+2327,Kanakapura,1477.0,2.0,69.5,3
+2329,Kanakpura Road,950.0,2.0,57.0,2
+2331,Kanakpura Road,525.0,1.0,26.0,1
+2334,Kanakpura Road,525.0,1.0,27.25,1
+2335,Kanakpura Road,1100.0,2.0,58.0,3
+2336,Kanakpura Road,525.0,1.0,30.0,1
+2338,Kanakpura Road,1339.0,2.0,75.0,2
+2339,Kanakpura Road,1100.0,3.0,58.0,3
+2340,Kanakpura Road,525.0,1.0,26.0,1
+2342,Kanakpura Road,1843.0,3.0,95.84,3
+2343,Kanakpura Road,1290.0,2.0,74.0,2
+2344,Kanakpura Road,1665.0,3.0,86.58,3
+2345,Kanakpura Road,1542.0,2.0,85.0,3
+2351,Kanakpura Road,1495.0,2.0,90.0,2
+2354,Kanakpura Road,3500.0,6.0,225.0,4
+2355,Kanakpura Road,1420.0,2.0,75.0,3
+2361,Kanakpura Road,1843.0,3.0,95.84,3
+2363,Kanakpura Road,1366.0,3.0,76.85,2
+2364,Kanakpura Road,525.0,1.0,25.0,1
+2369,Kanakpura Road,525.0,1.0,30.0,1
+2371,Kanakpura Road,1051.0,2.0,56.74,2
+2372,Kanakpura Road,525.0,1.0,30.0,1
+2376,Kanakpura Road,1300.0,3.0,69.0,3
+2377,Kanakpura Road,700.0,2.0,40.0,2
+2378,Kanakpura Road,2775.0,3.0,165.0,4
+2379,Kanakpura Road,1900.0,3.0,99.0,3
+2380,Kanakpura Road,1290.0,2.0,80.0,2
+2385,Kanakpura Road,1366.0,2.0,83.0,2
+2386,Kanakpura Road,700.0,2.0,40.0,2
+2388,Kanakpura Road,1339.0,2.0,71.5,2
+2390,Kanakpura Road,670.0,1.0,35.0,1
+2397,Kanakpura Road,525.0,1.0,30.0,1
+2400,Kanakpura Road,1498.0,3.0,95.0,3
+2401,Kanakpura Road,1665.0,3.0,86.91,3
+2402,Kanakpura Road,1665.0,3.0,86.58,3
+2403,Kanakpura Road,712.0,1.0,38.44,1
+2406,Kanakpura Road,1507.0,2.0,95.0,3
+2408,Kanakpura Road,1339.0,2.0,85.0,2
+2409,Kanakpura Road,525.0,1.0,27.0,1
+2410,Kanakpura Road,525.0,1.0,27.5,1
+2411,Kanakpura Road,525.0,1.0,26.25,1
+2413,Kanakpura Road,525.0,1.0,26.0,1
+2414,Kanakpura Road,1050.0,2.0,59.0,3
+2415,Kanakpura Road,1600.0,3.0,90.0,3
+2419,Kanakpura Road,1100.0,3.0,56.57,3
+2421,Kanakpura Road,1843.0,3.0,96.2,3
+2424,Kanakpura Road,1240.0,2.0,65.0,2
+2428,Kanakpura Road,700.0,2.0,41.0,2
+2432,Kanakpura Road,700.0,1.0,41.0,2
+2433,Kanakpura Road,1100.0,3.0,58.0,3
+2434,Kanakpura Road,700.0,2.0,40.0,2
+2437,Kanakpura Road,525.0,1.0,26.01,1
+2440,Kanakpura Road,1322.0,2.0,70.0,2
+2441,Kanakpura Road,1698.0,2.0,105.0,2
+2442,Kanakpura Road,1300.0,3.0,69.0,3
+2443,Kanakpura Road,1300.0,3.0,69.0,3
+2445,Kanakpura Road,1167.0,2.0,63.0,2
+2449,Kanakpura Road,1300.0,3.0,69.0,3
+2452,Kanakpura Road,1430.0,2.0,78.0,2
+2456,Kanakpura Road,1100.0,3.0,58.0,3
+2461,Kanakpura Road,2000.0,3.0,105.0,3
+2463,Kanakpura Road,1843.0,3.0,95.0,3
+2467,Kanakpura Road,850.0,1.0,37.32,1
+2469,Kanakpura Road,525.0,1.0,30.0,1
+2470,Kanakpura Road,1938.0,3.0,105.0,3
+2471,Kanakpura Road,1843.0,3.0,96.2,3
+2472,Kanakpura Road,525.0,1.0,26.0,1
+2481,Kannamangala,957.0,2.0,58.0,2
+2482,Kannamangala,957.0,2.0,56.0,2
+2483,Kannamangala,1536.0,3.0,89.0,3
+2484,Kannamangala,2400.0,4.0,130.0,4
+2485,Kannamangala,1574.0,3.0,93.34,3
+2486,Kannamangala,957.0,2.0,52.5,2
+2487,Kannamangala,1536.0,3.0,104.0,3
+2488,Kannamangala,957.0,2.0,54.5,2
+2489,Kannamangala,957.0,2.0,55.0,2
+2490,Kannamangala,957.0,2.0,56.0,2
+2491,Karuna Nagar,2500.0,3.0,180.0,3
+2492,Karuna Nagar,2500.0,3.0,190.0,3
+2493,Karuna Nagar,1962.0,3.0,175.0,3
+2494,Karuna Nagar,1057.0,2.0,65.0,2
+2495,Karuna Nagar,1354.0,2.0,98.0,3
+2496,Karuna Nagar,1945.0,3.0,115.0,3
+2497,Karuna Nagar,1960.0,3.0,165.0,3
+2498,Kasavanhalli,1060.0,2.0,58.06,2
+2499,Kasavanhalli,1563.05,3.0,105.0,3
+2502,Kasavanhalli,1349.0,2.0,78.0,2
+2503,Kasavanhalli,1121.0,2.0,78.0,2
+2504,Kasavanhalli,1200.0,2.0,78.0,2
+2506,Kasavanhalli,1476.0,3.0,89.0,3
+2507,Kasavanhalli,1719.0,3.0,116.0,3
+2508,Kasavanhalli,1476.0,3.0,95.0,3
+2509,Kasavanhalli,1090.0,2.0,59.8,2
+2511,Kasavanhalli,770.0,1.0,43.82,1
+2512,Kasavanhalli,1147.0,2.0,60.0,2
+2513,Kasavanhalli,1495.0,2.0,83.0,2
+2515,Kasavanhalli,1375.0,2.0,78.0,2
+2516,Kasavanhalli,1476.0,3.0,105.0,3
+2517,Kasavanhalli,1158.0,2.0,67.0,2
+2518,Kasavanhalli,1214.0,2.0,67.0,2
+2519,Kasavanhalli,1575.0,2.0,85.0,2
+2520,Kasavanhalli,1100.0,2.0,68.0,2
+2521,Kasavanhalli,1715.0,3.0,112.0,3
+2522,Kasavanhalli,1100.0,2.0,65.0,2
+2524,Kasavanhalli,1585.0,2.0,90.0,2
+2525,Kasavanhalli,1245.0,2.0,80.0,2
+2526,Kasavanhalli,1747.0,3.0,110.0,3
+2527,Kasavanhalli,1377.0,2.0,80.0,2
+2528,Kasavanhalli,1121.0,2.0,75.0,2
+2529,Kenchenahalli,1015.0,2.0,58.0,2
+2530,Kenchenahalli,1150.0,2.0,58.0,2
+2531,Kenchenahalli,1280.0,2.0,69.0,3
+2532,Kenchenahalli,1410.0,2.0,73.0,3
+2533,Kenchenahalli,870.0,1.0,45.0,2
+2534,Kenchenahalli,1150.0,2.0,60.0,2
+2535,Kenchenahalli,700.0,1.0,35.0,1
+2536,Kenchenahalli,1060.0,2.0,52.0,2
+2537,Kenchenahalli,1150.0,2.0,57.0,2
+2539,Kengeri,750.0,2.0,38.0,2
+2540,Kengeri,726.0,2.0,31.0,2
+2541,Kengeri,1025.0,2.0,57.0,2
+2542,Kengeri,1255.0,2.0,50.0,2
+2543,Kengeri,750.0,2.0,36.0,2
+2544,Kengeri,726.0,2.0,35.0,2
+2545,Kengeri,416.0,1.0,19.5,1
+2546,Kengeri,900.0,2.0,45.0,2
+2547,Kengeri,787.0,2.0,31.0,2
+2548,Kengeri,540.0,1.0,22.5,1
+2549,Kengeri,750.0,2.0,35.5,2
+2551,Kengeri,1230.0,2.0,45.0,2
+2553,Kengeri,750.0,2.0,36.5,2
+2554,Kengeri,416.0,1.0,18.0,1
+2555,Kengeri,1220.0,2.0,63.0,2
+2556,Kengeri,1192.0,2.0,53.5,2
+2557,Kengeri,750.0,2.0,40.0,2
+2558,Kengeri,416.0,1.0,17.19,1
+2559,Kengeri Satellite Town,890.0,2.0,35.0,2
+2560,Kengeri Satellite Town,1415.0,2.0,66.0,3
+2561,Kengeri Satellite Town,1050.0,2.0,43.0,2
+2562,Kengeri Satellite Town,635.0,1.0,22.0,2
+2563,Kengeri Satellite Town,818.0,2.0,26.0,2
+2564,Kengeri Satellite Town,795.0,2.0,32.0,2
+2565,Kengeri Satellite Town,920.0,2.0,39.0,2
+2566,Kengeri Satellite Town,985.0,2.0,42.0,2
+2567,Kengeri Satellite Town,1120.0,2.0,49.0,2
+2569,Kengeri Satellite Town,1110.0,2.0,43.0,2
+2570,Kengeri Satellite Town,1170.0,2.0,50.0,2
+2571,Kengeri Satellite Town,800.0,2.0,32.0,2
+2572,Kereguddadahalli,800.0,2.0,28.0,2
+2573,Kereguddadahalli,904.0,2.0,30.0,2
+2575,Kereguddadahalli,1000.0,2.0,30.0,2
+2576,Kereguddadahalli,1240.0,3.0,41.0,3
+2577,Kereguddadahalli,600.0,1.0,19.5,1
+2578,Kereguddadahalli,1080.0,2.0,32.0,2
+2579,Kereguddadahalli,1000.0,2.0,34.0,2
+2581,Kereguddadahalli,1280.0,3.0,42.0,3
+2582,Kereguddadahalli,1015.0,2.0,35.0,2
+2583,Kodichikkanahalli,995.0,2.0,41.0,2
+2584,Kodichikkanahalli,1495.0,2.0,75.0,3
+2585,Kodichikkanahalli,1125.0,2.0,52.0,2
+2586,Kodichikkanahalli,1150.0,2.0,48.0,2
+2587,Kodichikkanahalli,1620.0,2.0,85.0,3
+2589,Kodichikkanahalli,450.0,1.0,18.0,1
+2590,Kodichikkanahalli,1181.0,2.0,57.0,2
+2592,Kodichikkanahalli,976.0,2.0,50.0,2
+2593,Kodichikkanahalli,1299.0,2.0,58.0,2
+2594,Kodihalli,3252.0,5.0,335.0,4
+2595,Kodihalli,2700.0,4.0,270.0,3
+2596,Kodihalli,2392.0,4.0,260.0,3
+2597,Kodihalli,2408.0,4.0,260.0,3
+2598,Kodihalli,2500.0,4.0,260.0,3
+2599,Kodihalli,3260.0,5.0,388.0,4
+2600,Kodihalli,3197.0,5.0,335.0,4
+2601,Koramangala,1320.0,2.0,165.0,2
+2602,Koramangala,1253.0,2.0,102.0,2
+2603,Koramangala,1580.0,3.0,160.0,3
+2604,Koramangala,3500.0,5.0,425.0,4
+2605,Koramangala,1005.0,1.0,110.0,2
+2607,Koramangala,1300.0,2.0,110.0,2
+2608,Koramangala,1325.0,2.0,119.0,2
+2609,Koramangala,1260.0,2.0,100.0,2
+2610,Koramangala,1900.0,2.0,200.0,2
+2612,Koramangala,1320.0,2.0,150.0,2
+2613,Koramangala,1320.0,2.0,110.0,2
+2616,Koramangala,1744.0,3.0,200.0,3
+2617,Koramangala,1180.0,2.0,128.0,2
+2618,Koramangala,1320.0,2.0,160.0,2
+2619,Koramangala,1370.0,2.0,125.0,2
+2620,Koramangala,1100.0,2.0,85.0,2
+2622,Koramangala,1744.0,4.0,210.0,3
+2623,Koramangala,1320.0,2.0,160.0,2
+2624,Koramangala,1350.0,2.0,103.0,2
+2626,Koramangala,1320.0,2.0,160.0,2
+2627,Koramangala,1710.0,3.0,210.0,3
+2628,Koramangala,1600.0,3.0,170.0,3
+2629,Koramangala,1260.0,2.0,100.0,2
+2631,Kothanur,2400.0,2.0,150.0,3
+2632,Kothanur,1847.0,3.0,105.0,3
+2633,Kothanur,1847.0,3.0,110.0,3
+2634,Kothanur,1790.0,3.0,105.0,3
+2635,Kothanur,1790.0,3.0,97.0,3
+2636,Kothanur,1786.0,2.0,106.0,3
+2637,Kothanur,1787.0,3.0,107.0,3
+2638,Kothanur,1400.0,2.0,70.0,2
+2639,Kothanur,1787.0,3.0,120.0,3
+2640,Kothanur,1790.0,3.0,105.0,3
+2641,Kothanur,1790.0,3.0,120.0,3
+2642,Kudlu,1152.0,2.0,53.5,2
+2643,Kudlu,1092.0,2.0,44.0,2
+2644,Kudlu,1027.0,2.0,43.0,2
+2645,Kudlu,1092.0,2.0,44.0,2
+2646,Kudlu,1143.0,2.0,55.0,2
+2647,Kudlu,1024.0,2.0,44.0,2
+2649,Kudlu,1600.0,3.0,79.0,3
+2650,Kudlu,1027.0,2.0,42.0,2
+2651,Kudlu,1084.0,2.0,53.0,2
+2652,Kudlu,1300.0,2.0,56.0,2
+2653,Kudlu,1027.0,2.0,44.0,2
+2654,Kudlu,1027.0,2.0,44.0,2
+2655,Kudlu,720.0,1.0,33.0,1
+2656,Kudlu,1162.0,2.0,52.0,2
+2657,Kudlu Gate,1535.0,3.0,83.0,3
+2658,Kudlu Gate,1535.0,3.0,85.0,3
+2659,Kudlu Gate,1535.0,3.0,78.0,3
+2660,Kudlu Gate,1535.0,3.0,86.0,3
+2661,Kudlu Gate,1564.0,2.0,92.0,3
+2662,Kudlu Gate,1535.0,3.0,86.0,3
+2663,Kudlu Gate,1532.0,3.0,83.0,3
+2664,Kudlu Gate,1656.0,3.0,80.0,3
+2665,Kudlu Gate,812.0,2.0,38.25,2
+2666,Kudlu Gate,1535.0,3.0,85.0,3
+2667,Kudlu Gate,1850.0,3.0,120.0,3
+2668,Kudlu Gate,1164.0,2.0,75.0,2
+2669,Kudlu Gate,1850.0,3.0,110.0,3
+2671,Kundalahalli,735.0,2.0,57.99,2
+2672,Kundalahalli,1047.0,2.0,82.0,2
+2681,Kundalahalli,1047.0,2.0,84.0,2
+2682,Kundalahalli,1047.0,2.0,83.0,2
+2683,Kundalahalli,1047.0,2.0,82.62,2
+2684,Kundalahalli,1047.0,2.0,91.0,2
+2685,Kundalahalli,1724.0,3.0,146.0,3
+2687,Kundalahalli,1047.0,2.0,89.0,2
+2689,Kundalahalli,1047.0,2.0,72.0,2
+2691,Kundalahalli,1724.0,3.0,146.0,3
+2692,Kundalahalli,1047.0,2.0,91.0,2
+2696,Kundalahalli,1724.0,3.0,140.0,3
+2697,Lakshminarayana Pura,1185.0,2.0,75.0,2
+2698,Lakshminarayana Pura,1600.0,2.0,108.0,3
+2699,Lakshminarayana Pura,1180.0,2.0,75.0,2
+2700,Lakshminarayana Pura,1179.0,2.0,75.0,2
+2701,Lakshminarayana Pura,1149.0,2.0,75.0,2
+2702,Lakshminarayana Pura,1336.0,2.0,100.0,2
+2703,Lakshminarayana Pura,1175.0,2.0,75.0,2
+2704,Lakshminarayana Pura,1190.0,2.0,75.0,2
+2705,Lakshminarayana Pura,1200.0,2.0,75.0,2
+2706,Lakshminarayana Pura,1165.0,2.0,75.0,2
+2707,Lakshminarayana Pura,1145.0,2.0,75.0,2
+2708,Lakshminarayana Pura,1500.0,3.0,104.0,3
+2709,Lakshminarayana Pura,1169.0,2.0,75.0,2
+2710,Lakshminarayana Pura,1200.0,2.0,75.0,2
+2711,Lakshminarayana Pura,1172.0,2.0,75.0,2
+2712,Lakshminarayana Pura,1180.0,2.0,75.0,2
+2713,Lakshminarayana Pura,1200.0,2.0,83.0,2
+2714,Lakshminarayana Pura,1200.0,2.0,80.0,2
+2715,Lakshminarayana Pura,1195.0,2.0,75.0,2
+2716,Lakshminarayana Pura,1200.0,2.0,80.0,2
+2717,Lingadheeranahalli,1521.0,3.0,95.0,3
+2718,Lingadheeranahalli,1511.0,3.0,95.0,3
+2719,Lingadheeranahalli,1683.0,3.0,109.0,3
+2720,Lingadheeranahalli,1519.0,3.0,93.0,3
+2721,Lingadheeranahalli,1521.0,3.0,94.99,3
+2722,Lingadheeranahalli,1682.0,3.0,120.0,3
+2723,Lingadheeranahalli,1521.0,3.0,94.71,3
+2724,Lingadheeranahalli,1893.0,3.0,130.0,3
+2725,Lingadheeranahalli,1705.0,3.0,110.0,3
+2726,Lingadheeranahalli,2245.0,4.0,154.0,4
+2727,Lingadheeranahalli,1682.0,3.0,113.0,3
+2728,Lingadheeranahalli,1682.0,3.0,114.0,3
+2729,Lingadheeranahalli,1506.0,3.0,95.0,3
+2730,Lingadheeranahalli,1683.0,3.0,110.0,3
+2731,Lingadheeranahalli,1684.0,3.0,120.0,3
+2732,Lingadheeranahalli,2236.0,4.0,153.0,4
+2733,Lingadheeranahalli,1894.0,4.0,114.0,3
+2734,Lingadheeranahalli,2240.0,4.0,160.0,4
+2735,Magadi Road,1116.0,2.0,50.0,2
+2737,Magadi Road,884.0,2.0,41.1,2
+2738,Magadi Road,1005.0,2.0,55.78,2
+2740,Magadi Road,1345.0,2.0,55.0,2
+2742,Magadi Road,1116.0,2.0,51.89,2
+2743,Magadi Road,1052.0,2.0,60.0,3
+2744,Magadi Road,1318.0,2.0,68.0,3
+2745,Magadi Road,884.0,2.0,48.0,2
+2746,Mahadevpura,1434.0,2.0,67.39,3
+2747,Mahadevpura,1146.0,2.0,53.8,2
+2749,Mahadevpura,1400.0,2.0,65.8,3
+2750,Mahadevpura,1137.0,2.0,53.4,2
+2751,Mahadevpura,1152.0,2.0,54.0,2
+2752,Mahadevpura,1212.0,2.0,56.9,2
+2755,Mahadevpura,1236.0,2.0,58.0,2
+2756,Mahadevpura,1236.0,2.0,58.0,2
+2757,Malleshwaram,705.0,1.0,67.0,1
+2758,Malleshwaram,2500.0,5.0,325.0,4
+2759,Malleshwaram,686.0,1.0,62.5,1
+2760,Malleshwaram,2475.0,4.0,332.0,3
+2761,Malleshwaram,2475.0,4.0,320.0,3
+2762,Malleshwaram,900.0,2.0,95.0,2
+2763,Malleshwaram,1420.0,2.0,158.0,2
+2764,Malleshwaram,2000.0,3.0,250.0,3
+2765,Malleshwaram,2215.0,3.0,275.0,3
+2766,Malleshwaram,2475.0,4.0,300.0,3
+2767,Malleshwaram,1290.0,2.0,120.0,2
+2768,Malleshwaram,2475.0,4.0,326.0,3
+2769,Malleshwaram,2476.0,3.0,337.0,3
+2770,Malleshwaram,2475.0,4.0,337.0,3
+2771,Malleshwaram,2215.0,3.0,275.0,3
+2772,Malleshwaram,2200.0,3.0,275.0,3
+2773,Malleshwaram,2475.0,4.0,326.0,3
+2774,Malleshwaram,2475.0,4.0,340.0,3
+2775,Malleshwaram,2475.0,4.0,300.0,3
+2777,Marathahalli,1200.0,2.0,60.0,2
+2778,Marathahalli,1230.0,2.0,80.0,2
+2779,Marathahalli,3800.0,4.0,250.0,4
+2780,Marathahalli,1215.0,2.0,67.0,2
+2781,Marathahalli,2181.0,3.0,152.0,4
+2783,Marathahalli,1146.0,2.0,70.0,2
+2784,Marathahalli,1469.0,3.0,89.0,3
+2787,Marathahalli,1583.0,3.0,105.0,3
+2788,Marathahalli,1900.0,3.0,123.0,3
+2790,Marathahalli,1365.0,2.0,73.0,2
+2795,Marathahalli,1325.0,1.0,92.0,2
+2797,Marathahalli,1350.0,2.0,86.0,2
+2799,Marathahalli,607.0,1.0,35.0,1
+2800,Marathahalli,1583.0,3.0,109.0,3
+2802,Marathahalli,1350.0,2.0,89.0,2
+2803,Marathahalli,1020.0,2.0,57.0,2
+2804,Marathahalli,1600.0,3.0,88.0,2
+2806,Marathahalli,1358.0,2.0,81.0,2
+2807,Marathahalli,1205.0,2.0,75.0,2
+2808,Marathahalli,1200.0,2.0,67.0,2
+2809,Marathahalli,1050.0,2.0,65.0,2
+2812,Marathahalli,881.0,2.0,48.06,2
+2815,Marathahalli,1680.0,3.0,105.0,3
+2816,Marathahalli,700.0,1.0,38.0,1
+2817,Marathahalli,1469.0,3.0,89.0,3
+2818,Marathahalli,1690.0,3.0,116.0,3
+2819,Marathahalli,1065.0,2.0,55.0,2
+2822,Marathahalli,1730.0,3.0,115.0,3
+2823,Marathahalli,1250.0,2.0,68.0,2
+2824,Marathahalli,1350.0,2.0,90.0,2
+2825,Marathahalli,2500.0,5.0,175.0,4
+2827,Marathahalli,3400.0,4.0,235.0,4
+2828,Marathahalli,3800.0,4.0,235.0,4
+2829,Marathahalli,3951.0,4.0,230.0,4
+2830,Marathahalli,1270.0,2.0,73.0,2
+2832,Marathahalli,1144.0,2.0,65.0,2
+2836,Marathahalli,1270.0,2.0,80.0,2
+2837,Marathahalli,1146.0,2.0,69.0,2
+2838,Marsur,1800.0,4.0,145.0,4
+2839,Marsur,1200.0,3.0,90.0,3
+2840,Marsur,1200.0,3.0,120.0,3
+2841,Munnekollal,1102.0,2.0,53.67,2
+2842,Munnekollal,1390.0,3.0,68.0,3
+2843,Munnekollal,950.0,2.0,46.5,2
+2844,Munnekollal,1560.0,3.0,75.0,3
+2845,Munnekollal,1750.0,3.0,86.5,3
+2846,Munnekollal,1385.0,2.0,66.5,3
+2847,Munnekollal,1080.0,2.0,45.0,2
+2848,Munnekollal,1540.0,2.0,70.0,3
+2849,Munnekollal,1200.0,2.0,57.9,3
+2850,Munnekollal,1030.0,2.0,50.36,2
+2851,Mysore Road,1175.0,2.0,73.5,2
+2853,Mysore Road,1200.0,2.0,85.0,2
+2854,Mysore Road,1060.0,2.0,62.0,2
+2855,Mysore Road,980.0,2.0,45.47,2
+2856,Mysore Road,1512.0,2.0,110.0,3
+2857,Mysore Road,1070.0,2.0,49.65,2
+2858,Mysore Road,900.0,2.0,65.0,2
+2859,Mysore Road,883.0,2.0,50.0,2
+2860,Mysore Road,1237.0,2.0,73.0,2
+2861,Mysore Road,883.0,2.0,45.0,2
+2862,Mysore Road,940.0,2.0,43.61,2
+2864,Mysore Road,1568.0,2.0,100.0,3
+2866,Mysore Road,1175.0,2.0,70.5,2
+2868,Nagarbhavi,884.0,2.0,36.0,1
+2869,Nagarbhavi,1350.0,2.0,54.6,3
+2870,Nagarbhavi,1223.0,2.0,60.0,2
+2871,Nagarbhavi,956.0,2.0,49.0,2
+2872,Nagarbhavi,1560.0,3.0,66.0,3
+2873,Nagarbhavi,1515.0,2.0,79.0,3
+2874,Nagarbhavi,1146.0,2.0,50.0,2
+2875,Nagarbhavi,1190.0,2.0,63.0,2
+2876,Nagarbhavi,1635.0,3.0,85.0,3
+2877,Nagavarapalya,1392.0,2.0,99.0,2
+2878,Nagavarapalya,705.0,1.0,52.5,1
+2879,Nagavarapalya,1300.0,3.0,80.0,3
+2880,Nagavarapalya,705.0,1.0,57.0,1
+2881,Nagavarapalya,705.0,1.0,55.0,1
+2882,Nagavarapalya,705.0,1.0,57.0,1
+2883,Nagavarapalya,1335.0,2.0,110.0,2
+2884,Neeladri Nagar,1053.0,2.0,45.0,2
+2885,Neeladri Nagar,1363.0,2.0,68.0,2
+2886,Neeladri Nagar,2556.0,3.0,133.0,3
+2887,Neeladri Nagar,674.0,1.0,21.0,1
+2888,Neeladri Nagar,527.0,1.0,26.0,1
+2889,Neeladri Nagar,1167.0,2.0,38.0,3
+2890,Neeladri Nagar,640.0,1.0,20.5,1
+2891,Neeladri Nagar,1105.0,2.0,30.0,2
+2892,Neeladri Nagar,1100.0,2.0,30.0,2
+2893,Neeladri Nagar,2111.0,3.0,103.0,3
+2894,Old Airport Road,2690.0,4.0,191.0,4
+2895,Old Airport Road,2690.0,4.0,199.0,4
+2896,Old Airport Road,2690.0,4.0,191.0,4
+2897,Old Airport Road,2658.0,5.0,187.0,4
+2898,Old Airport Road,2774.0,4.0,208.0,4
+2899,Old Airport Road,2774.0,4.0,208.0,4
+2900,Old Airport Road,2690.0,4.0,201.0,4
+2901,Old Airport Road,2732.0,4.0,194.0,4
+2902,Old Airport Road,2658.0,5.0,189.0,4
+2903,Old Airport Road,2774.0,4.0,197.0,4
+2904,Old Airport Road,2774.0,4.0,197.0,4
+2905,Old Airport Road,2732.0,4.0,204.0,4
+2906,Old Airport Road,2774.0,4.0,208.0,4
+2907,Old Airport Road,1184.0,2.0,78.0,2
+2908,Old Airport Road,1055.0,2.0,75.0,2
+2909,Old Madras Road,1425.0,2.0,94.0,3
+2912,Old Madras Road,935.0,2.0,45.0,2
+2913,Old Madras Road,1720.0,3.0,100.0,3
+2914,Old Madras Road,1200.0,2.0,72.0,2
+2915,Old Madras Road,1225.0,2.0,53.55,2
+2916,Old Madras Road,1100.0,2.0,70.0,2
+2917,Old Madras Road,2760.0,5.0,157.0,3
+2918,Old Madras Road,1171.0,2.0,75.0,2
+2919,Old Madras Road,935.0,2.0,45.0,2
+2920,Old Madras Road,4500.0,7.0,294.0,5
+2922,Old Madras Road,1065.0,2.0,47.86,2
+2923,Old Madras Road,2010.0,3.0,125.0,4
+2925,Old Madras Road,1480.0,2.0,84.0,3
+2926,Old Madras Road,2990.0,5.0,210.0,3
+2927,Old Madras Road,1210.0,2.0,74.0,2
+2928,Old Madras Road,1171.0,2.0,72.0,2
+2930,Old Madras Road,1480.0,3.0,95.0,3
+2932,Old Madras Road,1210.0,2.0,80.0,2
+2933,Old Madras Road,1859.0,3.0,121.0,3
+2934,Old Madras Road,2990.0,5.0,173.0,3
+2936,Old Madras Road,2300.0,3.0,142.0,3
+2938,Old Madras Road,1210.0,2.0,80.0,2
+2939,Old Madras Road,1210.0,2.0,77.0,2
+2940,Old Madras Road,1330.0,2.0,74.0,2
+2941,Old Madras Road,1720.0,3.0,106.0,3
+2942,Old Madras Road,2640.0,5.0,150.0,3
+2943,Old Madras Road,2990.0,3.0,170.0,3
+2945,Old Madras Road,1171.0,2.0,73.0,2
+2946,Old Madras Road,1630.0,3.0,110.0,3
+2947,Old Madras Road,1165.0,2.0,52.0,2
+2948,Old Madras Road,2640.0,2.0,170.0,2
+2949,Old Madras Road,1165.0,2.0,51.42,2
+2950,Padmanabhanagar,1100.0,2.0,65.0,2
+2951,Padmanabhanagar,1531.0,2.0,75.0,3
+2952,Padmanabhanagar,1400.0,3.0,65.0,3
+2953,Padmanabhanagar,1200.0,2.0,60.0,2
+2954,Padmanabhanagar,1067.0,2.0,52.0,2
+2955,Padmanabhanagar,1250.0,2.0,70.0,3
+2956,Padmanabhanagar,1360.0,3.0,75.0,3
+2957,Padmanabhanagar,2051.0,3.0,170.0,3
+2958,Padmanabhanagar,1150.0,2.0,50.0,2
+2959,Panathur,1359.0,2.0,87.0,2
+2960,Panathur,1438.0,2.0,100.0,2
+2961,Panathur,1688.0,3.0,118.0,3
+2962,Panathur,1198.0,2.0,77.0,2
+2963,Panathur,1180.0,2.0,70.0,2
+2964,Panathur,1546.0,3.0,99.0,3
+2965,Panathur,1195.0,2.0,84.0,2
+2967,Panathur,1109.0,2.0,63.0,2
+2968,Panathur,1199.0,2.0,85.0,2
+2969,Panathur,1255.0,2.0,79.0,2
+2970,Panathur,1198.0,2.0,82.0,2
+2971,Panathur,1235.0,2.0,65.0,2
+2972,Panathur,1199.0,2.0,85.0,2
+2973,Panathur,1199.0,2.0,85.0,2
+2974,Panathur,1713.0,3.0,120.0,3
+2976,Panathur,1398.0,2.0,97.0,2
+2977,Panathur,1230.0,2.0,80.0,2
+2978,Panathur,980.0,2.0,57.0,2
+2979,Panathur,1075.0,2.0,60.0,2
+2980,Panathur,1343.0,2.0,76.0,2
+2981,Parappana Agrahara,1194.0,2.0,47.0,2
+2982,Parappana Agrahara,1194.0,2.0,47.0,2
+2983,Parappana Agrahara,1194.0,2.0,47.0,2
+2984,Parappana Agrahara,1194.0,2.0,47.0,2
+2985,Parappana Agrahara,1194.0,2.0,47.0,2
+2986,Parappana Agrahara,1194.0,2.0,47.0,2
+2987,Parappana Agrahara,1194.0,2.0,47.0,2
+2988,Pattandur Agrahara,1550.0,2.0,80.0,3
+2989,Pattandur Agrahara,1025.0,2.0,44.5,2
+2990,Pattandur Agrahara,1247.0,2.0,59.8,2
+2991,Pattandur Agrahara,900.0,2.0,42.0,2
+2992,Pattandur Agrahara,1302.0,2.0,66.0,2
+2993,Pattandur Agrahara,1550.0,2.0,80.0,3
+2994,Pattandur Agrahara,1247.0,2.0,62.35,2
+2995,Pattandur Agrahara,1350.0,2.0,68.0,2
+2999,Rachenahalli,1050.0,2.0,52.5,2
+3001,Rachenahalli,440.0,1.0,28.0,1
+3002,Rachenahalli,440.0,1.0,28.0,1
+3003,Rachenahalli,1113.0,2.0,55.0,2
+3009,Rachenahalli,690.0,1.0,39.8,1
+3010,Rachenahalli,985.0,2.0,49.97,2
+3013,Rachenahalli,2710.0,3.0,170.0,3
+3014,Rachenahalli,985.0,2.0,49.97,2
+3015,Rachenahalli,1856.0,3.0,106.0,3
+3016,Rachenahalli,985.0,2.0,50.17,2
+3017,Rachenahalli,2600.0,3.0,160.0,3
+3018,Rachenahalli,1756.0,3.0,110.0,3
+3021,Rachenahalli,985.0,2.0,50.17,2
+3022,Raja Rajeshwari Nagar,1540.0,3.0,60.0,3
+3024,Raja Rajeshwari Nagar,1295.0,2.0,43.9,2
+3025,Raja Rajeshwari Nagar,1145.0,2.0,45.79,2
+3026,Raja Rajeshwari Nagar,1419.0,2.0,48.1,2
+3027,Raja Rajeshwari Nagar,1295.0,2.0,55.47,2
+3028,Raja Rajeshwari Nagar,1133.0,2.0,49.07,2
+3029,Raja Rajeshwari Nagar,1090.0,2.0,42.0,2
+3030,Raja Rajeshwari Nagar,1141.0,2.0,38.55,2
+3031,Raja Rajeshwari Nagar,1140.0,2.0,49.39,2
+3032,Raja Rajeshwari Nagar,1303.0,2.0,55.79,2
+3033,Raja Rajeshwari Nagar,1143.0,2.0,38.65,2
+3034,Raja Rajeshwari Nagar,1610.0,3.0,74.0,3
+3036,Raja Rajeshwari Nagar,1128.0,2.0,38.24,2
+3037,Raja Rajeshwari Nagar,1157.0,2.0,53.8,2
+3039,Raja Rajeshwari Nagar,1530.0,3.0,61.2,3
+3040,Raja Rajeshwari Nagar,1030.0,2.0,50.0,2
+3041,Raja Rajeshwari Nagar,1144.0,2.0,38.55,2
+3042,Raja Rajeshwari Nagar,1196.0,2.0,51.51,2
+3043,Raja Rajeshwari Nagar,1306.0,2.0,55.91,2
+3044,Raja Rajeshwari Nagar,1608.0,3.0,67.98,3
+3046,Raja Rajeshwari Nagar,1151.0,2.0,39.02,2
+3047,Raja Rajeshwari Nagar,1570.0,2.0,65.0,3
+3049,Raja Rajeshwari Nagar,1196.0,2.0,51.15,2
+3050,Raja Rajeshwari Nagar,1419.0,2.0,48.0,2
+3051,Raja Rajeshwari Nagar,1560.0,2.0,62.4,3
+3052,Raja Rajeshwari Nagar,648.0,1.0,31.75,1
+3053,Raja Rajeshwari Nagar,1140.0,2.0,38.55,2
+3054,Raja Rajeshwari Nagar,1090.0,2.0,43.59,2
+3056,Raja Rajeshwari Nagar,1023.0,2.0,42.0,2
+3057,Raja Rajeshwari Nagar,1070.0,2.0,50.0,2
+3058,Raja Rajeshwari Nagar,1510.0,2.0,59.0,3
+3059,Raja Rajeshwari Nagar,1128.0,2.0,48.79,2
+3060,Raja Rajeshwari Nagar,1267.0,2.0,42.85,2
+3061,Raja Rajeshwari Nagar,1120.0,2.0,37.95,2
+3062,Raja Rajeshwari Nagar,1240.0,2.0,53.27,2
+3063,Raja Rajeshwari Nagar,1165.0,2.0,45.0,2
+3064,Raja Rajeshwari Nagar,1120.0,2.0,37.97,2
+3065,Raja Rajeshwari Nagar,1140.0,2.0,38.65,2
+3066,Raja Rajeshwari Nagar,1303.0,2.0,44.17,2
+3068,Raja Rajeshwari Nagar,1185.0,2.0,40.17,2
+3069,Raja Rajeshwari Nagar,1140.0,2.0,49.27,2
+3071,Raja Rajeshwari Nagar,1095.0,2.0,38.33,2
+3072,Raja Rajeshwari Nagar,1303.0,2.0,55.79,2
+3073,Raja Rajeshwari Nagar,1133.0,2.0,38.41,2
+3074,Raja Rajeshwari Nagar,1151.0,2.0,49.0,2
+3075,Raja Rajeshwari Nagar,1267.0,2.0,54.35,2
+3077,Raja Rajeshwari Nagar,1100.0,2.0,50.0,2
+3078,Raja Rajeshwari Nagar,1185.0,2.0,40.17,2
+3079,Raja Rajeshwari Nagar,1751.0,3.0,72.0,3
+3080,Raja Rajeshwari Nagar,1306.0,2.0,44.17,2
+3081,Raja Rajeshwari Nagar,1196.0,2.0,40.44,2
+3082,Raja Rajeshwari Nagar,1128.0,2.0,40.0,2
+3083,Raja Rajeshwari Nagar,1151.0,2.0,39.0,2
+3084,Raja Rajeshwari Nagar,1375.0,2.0,54.99,3
+3085,Raja Rajeshwari Nagar,1060.0,2.0,48.0,2
+3086,Raja Rajeshwari Nagar,1128.0,2.0,48.79,2
+3087,Raja Rajeshwari Nagar,1170.0,2.0,50.0,2
+3088,Raja Rajeshwari Nagar,1185.0,2.0,51.15,2
+3089,Raja Rajeshwari Nagar,1255.0,2.0,53.87,2
+3090,Raja Rajeshwari Nagar,1419.0,2.0,60.42,2
+3091,Raja Rajeshwari Nagar,1693.0,3.0,71.38,3
+3092,Raja Rajeshwari Nagar,1196.0,2.0,40.54,2
+3093,Raja Rajeshwari Nagar,1196.0,2.0,40.54,2
+3096,Raja Rajeshwari Nagar,1133.0,2.0,38.37,2
+3097,Raja Rajeshwari Nagar,1140.0,2.0,48.7,2
+3098,Raja Rajeshwari Nagar,1140.0,2.0,38.65,2
+3099,Raja Rajeshwari Nagar,1140.0,2.0,38.55,2
+3100,Raja Rajeshwari Nagar,1295.0,2.0,55.47,2
+3101,Raja Rajeshwari Nagar,1133.0,2.0,40.0,2
+3105,Raja Rajeshwari Nagar,1185.0,2.0,51.15,2
+3106,Raja Rajeshwari Nagar,1295.0,2.0,43.9,2
+3107,Raja Rajeshwari Nagar,1196.0,2.0,40.54,2
+3108,Raja Rajeshwari Nagar,1240.0,2.0,42.04,2
+3109,Raja Rajeshwari Nagar,1530.0,3.0,64.0,3
+3110,Raja Rajeshwari Nagar,1587.0,3.0,73.8,3
+3112,Raja Rajeshwari Nagar,1295.0,2.0,55.47,2
+3113,Raja Rajeshwari Nagar,945.0,2.0,45.0,2
+3114,Raja Rajeshwari Nagar,1303.0,2.0,55.78,2
+3115,Raja Rajeshwari Nagar,1419.0,2.0,48.1,2
+3116,Raja Rajeshwari Nagar,1270.0,2.0,62.0,2
+3117,Raja Rajeshwari Nagar,1260.0,2.0,62.0,3
+3118,Raja Rajeshwari Nagar,1196.0,2.0,40.54,2
+3119,Raja Rajeshwari Nagar,1580.0,2.0,66.85,3
+3120,Raja Rajeshwari Nagar,1196.0,2.0,40.54,2
+3121,Raja Rajeshwari Nagar,1206.0,2.0,40.7,2
+3122,Raja Rajeshwari Nagar,1485.0,2.0,63.0,3
+3123,Raja Rajeshwari Nagar,1335.0,2.0,56.0,3
+3125,Raja Rajeshwari Nagar,1255.0,2.0,42.54,2
+3126,Raja Rajeshwari Nagar,1530.0,3.0,64.86,3
+3127,Raja Rajeshwari Nagar,1140.0,2.0,44.0,2
+3128,Raja Rajeshwari Nagar,1140.0,2.0,39.0,2
+3129,Raja Rajeshwari Nagar,1187.0,2.0,40.14,2
+3130,Rajaji Nagar,1640.0,3.0,229.0,3
+3132,Rajaji Nagar,3516.0,4.0,540.0,4
+3133,Rajaji Nagar,1640.0,3.0,223.0,3
+3134,Rajaji Nagar,3526.0,4.0,558.0,4
+3135,Rajaji Nagar,2849.0,5.0,300.0,5
+3136,Rajaji Nagar,1800.0,3.0,260.0,3
+3137,Rajaji Nagar,1640.0,3.0,241.0,3
+3138,Rajaji Nagar,1370.0,2.0,170.0,2
+3139,Rajaji Nagar,2409.0,3.0,360.0,3
+3140,Rajaji Nagar,3436.0,6.0,500.0,4
+3141,Rajaji Nagar,1440.0,2.0,170.0,2
+3142,Rajaji Nagar,1440.0,2.0,185.0,2
+3143,Rajaji Nagar,1640.0,3.0,230.0,3
+3144,Rajaji Nagar,1800.0,2.0,250.0,3
+3145,Rajaji Nagar,1640.0,3.0,220.0,3
+3146,Rajaji Nagar,2500.0,3.0,350.0,3
+3149,Rajaji Nagar,2559.0,3.0,403.0,3
+3150,Rajaji Nagar,1763.0,3.0,262.0,2
+3151,Rajaji Nagar,1640.0,3.0,220.0,3
+3152,Rajaji Nagar,1800.0,3.0,240.0,3
+3153,Rajaji Nagar,1268.0,2.0,127.0,2
+3154,Rajaji Nagar,2450.0,3.0,330.0,3
+3155,Rajaji Nagar,1640.0,3.0,251.0,3
+3156,Rajaji Nagar,2367.0,4.0,340.0,3
+3157,Rajaji Nagar,1720.0,3.0,224.0,3
+3158,Rajaji Nagar,2500.0,3.0,340.0,3
+3159,Rajaji Nagar,2390.0,3.0,372.0,3
+3160,Rajaji Nagar,1763.0,3.0,240.0,2
+3161,Rajaji Nagar,2367.0,3.0,320.0,3
+3162,Rajaji Nagar,1440.0,2.0,165.0,2
+3163,Rajaji Nagar,1640.0,3.0,245.0,3
+3164,Rajiv Nagar,1690.0,3.0,125.0,3
+3165,Rajiv Nagar,1263.0,2.0,93.32,2
+3166,Rajiv Nagar,2340.0,4.0,148.0,4
+3167,Rajiv Nagar,2340.0,5.0,129.0,4
+3168,Rajiv Nagar,1330.0,2.0,93.0,2
+3169,Rajiv Nagar,2340.0,5.0,129.0,4
+3170,Rajiv Nagar,2340.0,4.0,145.0,4
+3171,Rajiv Nagar,2330.0,5.0,175.0,4
+3172,Rajiv Nagar,2340.0,5.0,160.0,4
+3173,Ramagondanahalli,1151.0,2.0,48.77,2
+3174,Ramagondanahalli,1251.0,2.0,47.0,2
+3175,Ramagondanahalli,1235.0,2.0,52.04,2
+3176,Ramagondanahalli,1610.0,2.0,111.0,3
+3178,Ramagondanahalli,1235.0,2.0,46.8,2
+3179,Ramagondanahalli,1215.0,2.0,51.26,2
+3180,Ramagondanahalli,2257.0,4.0,157.0,3
+3181,Ramagondanahalli,1251.0,2.0,47.4,2
+3182,Ramagondanahalli,1610.0,2.0,115.0,3
+3183,Ramagondanahalli,920.0,2.0,65.0,2
+3184,Ramagondanahalli,1215.0,2.0,45.5,2
+3185,Ramagondanahalli,1253.0,2.0,52.66,2
+3186,Ramagondanahalli,1295.0,2.0,95.0,2
+3187,Ramagondanahalli,1151.0,2.0,50.5,2
+3188,Ramagondanahalli,1235.0,2.0,49.3,2
+3189,Ramagondanahalli,2257.0,3.0,159.0,3
+3190,Ramagondanahalli,1295.0,2.0,95.0,2
+3192,Ramagondanahalli,1910.0,3.0,142.0,3
+3193,Ramagondanahalli,1215.0,2.0,46.1,2
+3195,Ramagondanahalli,1251.0,2.0,50.0,2
+3196,Ramagondanahalli,1610.0,2.0,115.0,3
+3197,Ramagondanahalli,1151.0,2.0,43.6,2
+3199,Ramagondanahalli,1251.0,2.0,53.0,2
+3200,Ramagondanahalli,1910.0,3.0,150.0,3
+3203,Ramagondanahalli,1251.0,2.0,46.0,2
+3205,Ramagondanahalli,1151.0,2.0,46.0,2
+3206,Ramagondanahalli,1610.0,2.0,112.0,3
+3207,Ramagondanahalli,1610.0,2.0,115.0,3
+3208,Ramagondanahalli,2787.0,5.0,220.0,4
+3210,Ramagondanahalli,1125.0,2.0,75.0,2
+3211,Ramagondanahalli,1151.0,2.0,42.5,2
+3212,Ramagondanahalli,2257.0,3.0,155.0,3
+3213,Ramagondanahalli,1500.0,3.0,100.0,3
+3214,Ramagondanahalli,1910.0,3.0,131.0,3
+3215,Ramamurthy Nagar,1040.0,2.0,50.0,2
+3216,Ramamurthy Nagar,1185.0,2.0,45.5,2
+3217,Ramamurthy Nagar,1170.0,2.0,46.8,2
+3218,Ramamurthy Nagar,1200.0,2.0,48.0,2
+3222,Ramamurthy Nagar,1125.0,2.0,47.0,2
+3223,Ramamurthy Nagar,1200.0,2.0,46.0,2
+3224,Ramamurthy Nagar,1200.0,2.0,57.9,2
+3225,Ramamurthy Nagar,1305.0,3.0,60.0,3
+3226,Ramamurthy Nagar,1170.0,2.0,44.0,2
+3227,Ramamurthy Nagar,1050.0,2.0,51.66,2
+3228,Ramamurthy Nagar,1101.0,2.0,50.0,2
+3229,Ramamurthy Nagar,935.0,2.0,39.0,2
+3230,Ramamurthy Nagar,960.0,2.0,35.0,2
+3231,Sahakara Nagar,2830.0,3.0,195.0,4
+3232,Sahakara Nagar,1500.0,2.0,95.0,3
+3233,Sahakara Nagar,1270.0,2.0,69.85,2
+3234,Sahakara Nagar,960.0,2.0,56.0,2
+3235,Sahakara Nagar,1048.0,2.0,50.0,2
+3236,Sahakara Nagar,1000.0,2.0,60.0,2
+3237,Sahakara Nagar,1370.0,2.0,90.0,3
+3238,Sahakara Nagar,1180.0,2.0,72.0,2
+3239,Sahakara Nagar,1270.0,2.0,96.0,2
+3240,Sahakara Nagar,1201.0,2.0,80.0,2
+3241,Sahakara Nagar,1291.0,2.0,72.3,2
+3242,Sarjapur,2250.0,3.0,148.0,3
+3243,Sarjapur,1600.0,3.0,75.0,3
+3244,Sarjapur,1128.0,2.0,60.0,2
+3245,Sarjapur,1185.0,2.0,47.0,2
+3246,Sarjapur,1020.0,2.0,35.0,2
+3247,Sarjapur,950.0,2.0,32.5,2
+3248,Sarjapur,1285.0,2.0,68.0,3
+3249,Sarjapur,3190.0,3.0,160.0,4
+3250,Sarjapur,1215.0,2.0,40.0,2
+3252,Sarjapur,1200.0,3.0,78.0,3
+3253,Sarjapur,1000.0,2.0,30.0,2
+3254,Sarjapur,1157.0,2.0,40.0,2
+3255,Sarjapur,625.0,1.0,19.0,1
+3256,Sarjapur,940.0,2.0,25.38,2
+3257,Sarjapur,1404.0,2.0,53.35,3
+3258,Sarjapur,1364.0,2.0,56.0,3
+3259,Sarjapur,1124.0,2.0,30.35,2
+3260,Sarjapur,1044.0,2.0,32.0,2
+3261,Sarjapur,650.0,1.0,19.87,1
+3263,Sarjapur,1044.0,2.0,34.0,2
+3264,Sarjapur,1200.0,3.0,76.13,3
+3265,Sarjapur,1200.0,2.0,62.0,2
+3266,Sarjapur,900.0,2.0,27.98,2
+3269,Sarjapur,920.0,2.0,33.0,2
+3271,Sarjapur,1333.0,3.0,50.0,3
+3272,Sarjapur,1044.0,2.0,36.0,2
+3273,Sarjapur,950.0,2.0,35.0,2
+3274,Sarjapur,2172.0,3.0,100.0,3
+3275,Sarjapur,633.0,1.0,17.09,1
+3276,Sarjapur,1500.0,5.0,95.0,3
+3277,Sarjapur,2400.0,3.0,140.0,4
+3278,Sarjapur,1095.0,2.0,45.0,2
+3279,Sarjapur  Road,2497.0,3.0,140.0,3
+3281,Sarjapur  Road,1787.0,3.0,125.0,3
+3286,Sarjapur  Road,1195.0,2.0,70.0,2
+3287,Sarjapur  Road,1550.0,3.0,100.0,3
+3288,Sarjapur  Road,2100.0,3.0,125.0,3
+3289,Sarjapur  Road,1691.0,3.0,113.0,3
+3290,Sarjapur  Road,1278.0,2.0,95.0,2
+3292,Sarjapur  Road,1984.0,4.0,146.0,3
+3296,Sarjapur  Road,1700.0,3.0,110.0,3
+3297,Sarjapur  Road,1157.0,2.0,75.0,3
+3298,Sarjapur  Road,1282.0,2.0,72.0,2
+3299,Sarjapur  Road,4111.0,4.0,310.0,4
+3300,Sarjapur  Road,3900.0,4.0,300.0,4
+3302,Sarjapur  Road,1050.0,2.0,62.0,2
+3303,Sarjapur  Road,1700.0,3.0,135.0,3
+3304,Sarjapur  Road,1691.0,3.0,119.0,3
+3305,Sarjapur  Road,1846.0,3.0,140.0,3
+3308,Sarjapur  Road,1845.0,4.0,110.0,3
+3309,Sarjapur  Road,1233.0,2.0,77.65,2
+3311,Sarjapur  Road,3750.0,6.0,290.0,4
+3313,Sarjapur  Road,1680.0,3.0,112.0,3
+3314,Sarjapur  Road,1255.0,2.0,92.0,2
+3315,Sarjapur  Road,1311.0,2.0,78.0,2
+3316,Sarjapur  Road,1157.0,2.0,75.0,3
+3317,Sarjapur  Road,1145.0,2.0,75.0,2
+3320,Sarjapur  Road,2180.0,3.0,170.0,3
+3322,Sarjapur  Road,1750.0,3.0,110.0,3
+3325,Sarjapur  Road,1200.0,3.0,70.0,3
+3326,Sarjapur  Road,2600.0,3.0,200.0,3
+3327,Sarjapur  Road,685.0,1.0,40.0,1
+3329,Sarjapur  Road,1241.0,2.0,82.0,2
+3332,Sarjapur  Road,1280.0,2.0,76.0,2
+3334,Sarjapur  Road,1308.0,2.0,83.0,2
+3335,Sarjapur  Road,1592.0,3.0,91.0,3
+3336,Sarjapur  Road,1150.0,2.0,77.0,2
+3337,Sarjapur  Road,1965.0,3.0,120.0,3
+3338,Sarjapur  Road,2275.0,4.0,180.0,3
+3341,Sarjapur  Road,1200.0,2.0,93.0,2
+3344,Sarjapur  Road,1525.0,2.0,87.0,3
+3347,Sarjapur  Road,715.0,1.0,29.0,1
+3348,Sarjapur  Road,1230.0,2.0,94.5,2
+3349,Sarjapur  Road,1750.0,3.0,99.0,3
+3351,Sarjapur  Road,1500.0,3.0,88.0,3
+3353,Sarjapur  Road,1846.0,3.0,145.0,3
+3354,Sarjapur  Road,1846.0,3.0,155.0,3
+3355,Sarjapur  Road,1067.0,2.0,60.0,2
+3359,Sarjapur  Road,2556.0,3.0,169.0,3
+3360,Sarjapur  Road,1278.0,2.0,90.0,2
+3362,Sarjapur  Road,1305.0,2.0,99.0,2
+3365,Sarjapur  Road,1455.0,2.0,98.0,3
+3366,Sarjapur  Road,1850.0,3.0,140.0,3
+3367,Sarjapur  Road,950.0,1.0,39.9,1
+3368,Sarjapur  Road,1826.0,3.0,130.0,3
+3369,Sarjapur  Road,1660.0,2.0,116.0,3
+3370,Sarjapur  Road,1700.0,3.0,108.0,3
+3373,Sarjapur  Road,539.0,1.0,45.0,1
+3374,Sarjapur  Road,1200.0,2.0,75.0,2
+3375,Sarjapur  Road,2145.0,3.0,180.0,3
+3379,Sarjapur  Road,1877.0,4.0,150.0,3
+3380,Sarjapur  Road,1229.0,2.0,70.0,2
+3381,Sarjapur  Road,1711.0,3.0,110.0,3
+3382,Sarjapur  Road,1050.0,2.0,63.5,2
+3383,Sarjapur  Road,1350.0,2.0,102.0,2
+3385,Sarjapur  Road,1457.0,3.0,85.0,3
+3386,Sarjapur  Road,1685.0,3.0,135.0,3
+3388,Sarjapur  Road,1200.0,3.0,70.0,3
+3394,Sarjapur  Road,1320.0,2.0,100.0,2
+3395,Sarjapur  Road,1984.0,4.0,145.0,3
+3397,Sarjapur  Road,1550.0,2.0,89.0,3
+3398,Sarjapur  Road,2425.0,5.0,201.0,4
+3399,Sarjapur  Road,1691.0,3.0,113.0,3
+3400,Sarjapur  Road,2070.0,4.0,160.0,3
+3401,Sarjapur  Road,1435.0,3.0,90.0,3
+3403,Sarjapur  Road,1693.0,3.0,125.0,3
+3404,Sarjapur  Road,1826.0,3.0,125.0,3
+3405,Sarjapur  Road,1660.0,3.0,116.0,3
+3409,Sarjapur  Road,2900.0,4.0,240.0,4
+3410,Sarjapur  Road,1157.0,2.0,74.0,3
+3411,Sarjapur  Road,1700.0,3.0,118.0,3
+3412,Sarjapur  Road,1691.0,3.0,120.0,3
+3414,Sarjapur  Road,1308.0,2.0,75.0,2
+3415,Sarjapur  Road,1580.0,3.0,125.0,3
+3418,Sarjapur  Road,1826.0,3.0,130.0,3
+3419,Sarjapur  Road,1550.0,2.0,98.0,3
+3422,Sarjapur  Road,984.0,2.0,59.0,2
+3423,Sarjapur  Road,1489.0,3.0,88.0,3
+3424,Sarjapur  Road,702.0,1.0,52.0,1
+3425,Sarjapur  Road,1242.0,2.0,75.0,2
+3426,Sarjapur  Road,2275.0,4.0,185.0,3
+3427,Sarjapur  Road,2100.0,3.0,135.0,3
+3429,Sarjapur  Road,1862.0,4.0,110.0,3
+3430,Sarjapur  Road,2275.0,4.0,175.0,3
+3431,Sarjapur  Road,1314.0,2.0,110.0,2
+3432,Sarjapur  Road,1787.0,3.0,116.0,3
+3437,Sarjapur  Road,1691.0,3.0,100.0,3
+3438,Sarjapur  Road,1350.0,2.0,85.0,2
+3439,Sarjapur  Road,1157.0,2.0,72.0,3
+3440,Sarjapur  Road,1019.0,2.0,62.0,2
+3441,Sarjapur  Road,691.0,1.0,31.1,1
+3445,Sarjapur  Road,1881.0,3.0,145.0,3
+3446,Sarjapur  Road,2275.0,4.0,182.0,3
+3449,Sarjapur  Road,1881.0,3.0,145.0,3
+3451,Sarjapur  Road,2880.0,3.0,211.0,4
+3454,Sarjapur  Road,3930.0,5.0,330.0,4
+3455,Sarjapur  Road,1691.0,3.0,119.0,3
+3456,Sarjapur  Road,1335.0,2.0,95.0,2
+3459,Sarjapur  Road,3420.0,4.0,225.0,4
+3460,Sarjapur  Road,1510.0,2.0,110.0,3
+3461,Sarjapur  Road,1242.0,2.0,78.0,2
+3463,Sarjapur  Road,1129.0,2.0,69.0,2
+3464,Sarjapur  Road,1850.0,3.0,140.0,3
+3465,Sarjapur  Road,1879.0,3.0,155.0,3
+3466,Sarjapur  Road,1157.0,2.0,75.0,3
+3467,Sarjapur  Road,2425.0,5.0,175.0,4
+3469,Sarjapur  Road,2289.0,3.0,178.0,3
+3471,Sarjapur  Road,2100.0,3.0,130.0,3
+3472,Sarjapur  Road,702.0,1.0,35.8,1
+3473,Sarjapur  Road,1320.0,2.0,110.0,2
+3474,Sarjapur  Road,1800.0,3.0,128.0,3
+3475,Sarjapur  Road,2275.0,4.0,187.0,3
+3480,Sarjapur  Road,1157.0,2.0,69.0,3
+3481,Sarjapur  Road,1026.0,2.0,60.8,2
+3483,Sarjapur  Road,1600.0,3.0,120.0,3
+3486,Sarjapur  Road,475.0,1.0,26.0,1
+3489,Sarjapur  Road,1857.0,4.0,155.0,3
+3490,Sarjapur  Road,1660.0,2.0,116.0,3
+3493,Sarjapur  Road,2089.0,3.0,148.0,3
+3494,Sarjapur  Road,1290.0,2.0,88.0,2
+3495,Sarjapur  Road,1371.0,2.0,86.0,2
+3496,Sarjapur  Road,2140.0,3.0,139.0,3
+3499,Sarjapur  Road,2180.0,4.0,180.0,3
+3500,Sarjapur  Road,1691.0,3.0,119.0,3
+3501,Sarjapur  Road,2206.0,4.0,180.0,3
+3502,Sarjapur  Road,1691.0,3.0,100.0,3
+3503,Sarjapur  Road,1367.0,2.0,80.0,2
+3505,Sarjapur  Road,1984.0,4.0,148.0,3
+3509,Sarjapur  Road,2425.0,5.0,195.0,4
+3510,Seegehalli,1525.0,3.0,65.0,3
+3511,Seegehalli,1830.0,4.0,82.0,3
+3512,Seegehalli,4000.0,3.0,235.0,3
+3514,Seegehalli,1553.0,3.0,68.0,3
+3515,Seegehalli,1639.0,3.0,120.0,3
+3516,Seegehalli,3000.0,4.0,235.0,3
+3517,Seegehalli,1683.0,3.0,80.0,3
+3518,Seegehalli,1176.0,2.0,50.0,2
+3519,Seegehalli,3000.0,4.0,240.0,3
+3520,Somasundara Palya,1255.0,2.0,67.0,2
+3521,Somasundara Palya,1448.0,2.0,68.0,2
+3522,Somasundara Palya,1178.0,2.0,73.0,2
+3523,Somasundara Palya,1260.0,2.0,60.0,2
+3524,Somasundara Palya,1174.0,2.0,74.0,2
+3525,Somasundara Palya,1033.0,2.0,48.0,2
+3526,Somasundara Palya,1185.0,2.0,70.0,2
+3527,Somasundara Palya,1200.0,2.0,75.0,2
+3528,Somasundara Palya,2400.0,3.0,140.0,4
+3529,Somasundara Palya,1186.0,2.0,72.0,2
+3530,Somasundara Palya,1186.0,2.0,76.0,2
+3531,Somasundara Palya,1185.0,2.0,75.0,2
+3532,Sonnenahalli,1415.0,2.0,55.0,3
+3533,Sonnenahalli,896.0,2.0,43.75,2
+3534,Sonnenahalli,1100.0,2.0,44.0,2
+3535,Sonnenahalli,1011.0,2.0,50.53,2
+3536,Sonnenahalli,1484.0,3.0,74.18,3
+3537,Sonnenahalli,1610.0,3.0,80.48,3
+3538,Sonnenahalli,1415.0,2.0,65.0,3
+3539,Sonnenahalli,1268.0,2.0,58.0,2
+3540,Sonnenahalli,1268.0,2.0,56.0,2
+3541,Sonnenahalli,605.0,1.0,30.24,1
+3542,Sonnenahalli,1484.0,3.0,75.0,3
+3543,Subramanyapura,929.0,2.0,50.17,2
+3544,Subramanyapura,975.0,2.0,58.0,2
+3545,Subramanyapura,985.0,2.0,58.0,2
+3547,Subramanyapura,1313.0,2.0,73.0,2
+3548,Subramanyapura,1313.0,2.0,66.5,2
+3550,Subramanyapura,929.0,2.0,48.0,2
+3551,Subramanyapura,950.0,2.0,55.0,2
+3552,Subramanyapura,929.0,2.0,56.0,2
+3554,Subramanyapura,1260.0,2.0,76.0,3
+3555,Subramanyapura,960.0,2.0,55.0,2
+3556,Subramanyapura,1260.0,2.0,73.0,3
+3559,Subramanyapura,929.0,2.0,49.0,2
+3560,Subramanyapura,1260.0,2.0,75.0,3
+3562,Subramanyapura,929.0,1.0,51.0,2
+3563,Subramanyapura,1880.0,3.0,110.0,3
+3564,Talaghattapura,1868.0,3.0,131.0,3
+3565,Talaghattapura,2254.0,3.0,170.0,3
+3566,Talaghattapura,1868.0,3.0,121.0,3
+3567,Talaghattapura,1868.0,3.0,135.0,3
+3568,Talaghattapura,1856.0,3.0,135.0,3
+3569,Talaghattapura,1868.0,3.0,120.0,3
+3570,Talaghattapura,2254.0,3.0,170.0,3
+3571,Talaghattapura,2254.0,3.0,170.0,3
+3572,Talaghattapura,1804.0,3.0,115.0,3
+3573,Talaghattapura,1856.0,3.0,135.0,3
+3574,Talaghattapura,2254.0,3.0,153.0,3
+3575,Talaghattapura,2106.0,3.0,148.0,3
+3576,Talaghattapura,1856.0,3.0,135.0,3
+3577,Talaghattapura,2273.0,3.0,159.0,3
+3578,Talaghattapura,2099.0,3.0,147.0,3
+3579,Talaghattapura,2273.0,3.0,145.0,3
+3580,Talaghattapura,1804.0,3.0,127.0,3
+3581,Talaghattapura,2265.0,3.0,159.0,3
+3582,Talaghattapura,2099.0,3.0,134.0,3
+3583,Thanisandra,510.0,1.0,25.25,1
+3584,Thanisandra,1296.0,2.0,80.0,2
+3585,Thanisandra,2050.0,3.0,145.0,3
+3586,Thanisandra,2144.0,3.0,145.0,3
+3587,Thanisandra,445.0,1.0,28.0,1
+3588,Thanisandra,1296.0,2.0,83.0,2
+3589,Thanisandra,2144.0,3.0,135.0,3
+3591,Thanisandra,1093.0,2.0,70.0,2
+3592,Thanisandra,1265.0,2.0,79.0,3
+3593,Thanisandra,1265.0,2.0,85.0,2
+3594,Thanisandra,510.0,1.0,25.25,1
+3595,Thanisandra,1564.0,3.0,101.0,3
+3597,Thanisandra,1847.0,3.0,123.0,3
+3599,Thanisandra,1697.0,3.0,114.0,3
+3600,Thanisandra,1573.0,3.0,95.0,3
+3601,Thanisandra,1917.0,3.0,122.0,3
+3602,Thanisandra,693.0,1.0,34.3,1
+3603,Thanisandra,1098.0,2.0,68.0,2
+3604,Thanisandra,760.0,1.0,50.3,1
+3609,Thanisandra,1697.0,3.0,115.0,3
+3610,Thanisandra,923.0,1.0,60.84,1
+3612,Thanisandra,923.0,1.0,45.69,1
+3614,Thanisandra,3216.0,4.0,226.0,4
+3617,Thanisandra,1874.0,4.0,130.0,3
+3618,Thanisandra,1698.0,3.0,102.0,3
+3619,Thanisandra,1411.0,3.0,93.04,3
+3620,Thanisandra,1996.0,3.0,135.0,3
+3621,Thanisandra,1801.0,3.0,115.0,3
+3622,Thanisandra,1265.0,2.0,82.0,2
+3623,Thanisandra,1917.0,4.0,113.0,3
+3624,Thanisandra,662.0,1.0,42.0,1
+3625,Thanisandra,1948.0,3.0,130.0,3
+3627,Thanisandra,965.0,2.0,67.0,2
+3628,Thanisandra,1098.0,2.0,74.0,2
+3630,Thanisandra,1564.0,3.0,104.0,3
+3634,Thanisandra,2127.0,3.0,135.0,3
+3635,Thanisandra,1276.0,2.0,75.0,2
+3636,Thanisandra,693.0,1.0,34.3,1
+3639,Thanisandra,934.0,2.0,55.0,2
+3640,Thanisandra,1056.0,2.0,68.0,2
+3641,Thanisandra,1595.0,3.0,110.0,3
+3642,Thanisandra,1411.0,3.0,93.15,3
+3643,Thanisandra,1093.0,2.0,68.1,2
+3645,Thanisandra,1093.0,2.0,72.0,2
+3647,Thanisandra,1698.0,3.0,107.0,3
+3648,Thanisandra,1564.0,3.0,105.0,3
+3649,Thanisandra,1265.0,2.0,83.0,2
+3651,Thanisandra,1546.0,3.0,95.0,3
+3652,Thanisandra,1697.0,3.0,110.0,3
+3653,Thanisandra,1492.0,3.0,88.0,3
+3654,Thanisandra,2072.0,3.0,122.0,3
+3655,Thanisandra,1880.0,3.0,120.0,3
+3656,Thanisandra,760.0,1.0,50.0,1
+3658,Thanisandra,1800.0,4.0,125.0,3
+3659,Thanisandra,933.0,2.0,58.0,1
+3661,Thanisandra,1996.0,4.0,123.0,3
+3662,Thanisandra,1183.0,2.0,77.25,2
+3663,Thanisandra,1491.0,3.0,88.0,3
+3664,Thanisandra,662.0,1.0,29.0,1
+3666,Thanisandra,1564.0,3.0,100.0,3
+3667,Thanisandra,663.0,1.0,46.1,1
+3668,Thanisandra,662.0,1.0,45.0,1
+3669,Thanisandra,1573.0,3.0,98.0,3
+3670,Thanisandra,1262.0,2.0,83.0,3
+3671,Thanisandra,1056.0,2.0,65.0,2
+3672,Thanisandra,1702.0,3.0,115.0,3
+3674,Thanisandra,1935.0,4.0,122.0,3
+3675,Thanisandra,933.0,2.0,55.0,2
+3676,Thanisandra,1183.0,2.0,77.3,2
+3677,Thanisandra,662.0,1.0,38.0,1
+3679,Thanisandra,1595.0,3.0,105.0,3
+3681,Thanisandra,580.0,1.0,27.5,1
+3682,Thanisandra,2087.0,4.0,139.0,3
+3684,Thanisandra,1098.0,2.0,71.0,2
+3685,Thanisandra,1411.0,3.0,93.25,3
+3688,Thanisandra,1732.0,3.0,112.0,3
+3689,Thanisandra,933.0,2.0,66.0,2
+3690,Thanisandra,933.0,1.0,61.0,1
+3691,Thanisandra,1702.0,3.0,107.0,3
+3692,Thanisandra,2030.0,4.0,125.0,3
+3694,Thanisandra,663.0,1.0,46.0,1
+3695,Thanisandra,1702.0,3.0,120.0,3
+3696,Thanisandra,1948.0,4.0,129.0,4
+3698,Thanisandra,1056.0,2.0,70.0,2
+3699,Thanisandra,1595.0,3.0,96.0,3
+3702,Thanisandra,1245.0,2.0,83.05,2
+3703,Thanisandra,2695.0,4.0,188.0,4
+3704,Thanisandra,1261.0,2.0,80.0,3
+3705,Thanisandra,1884.0,4.0,117.0,3
+3707,Thanisandra,1930.0,4.0,122.0,3
+3709,Thanisandra,1930.0,4.0,120.0,3
+3710,Thanisandra,760.0,1.0,50.4,1
+3711,Thanisandra,663.0,1.0,32.82,1
+3712,Thanisandra,1801.0,3.0,115.0,3
+3713,Thanisandra,1806.0,6.0,116.0,3
+3715,Thanisandra,1305.0,2.0,90.0,2
+3716,Thanisandra,1965.0,4.0,125.0,3
+3717,Thanisandra,1573.0,3.0,100.0,3
+3719,Thanisandra,1917.0,4.0,130.0,4
+3721,Thigalarapalya,3122.0,6.0,230.0,4
+3723,Thigalarapalya,1297.0,2.0,103.0,2
+3724,Thigalarapalya,3122.0,6.0,235.0,4
+3725,Thigalarapalya,3122.0,6.0,245.0,4
+3727,Thigalarapalya,1418.0,2.0,101.0,2
+3728,Thigalarapalya,1418.0,2.0,104.0,2
+3730,Thigalarapalya,3122.0,5.0,225.0,4
+3731,Thigalarapalya,2912.0,6.0,210.0,4
+3732,Thigalarapalya,2072.0,4.0,159.0,3
+3735,Thigalarapalya,1418.0,2.0,104.0,2
+3736,Thigalarapalya,3122.0,6.0,237.0,4
+3737,Thigalarapalya,1418.0,2.0,105.0,2
+3738,Thigalarapalya,1418.0,2.0,104.0,2
+3741,Thigalarapalya,2072.0,4.0,155.0,3
+3743,Thigalarapalya,1418.0,2.0,105.0,2
+3744,Thigalarapalya,2072.0,4.0,160.0,3
+3748,Thigalarapalya,2072.0,4.0,160.0,3
+3749,Thigalarapalya,2072.0,4.0,155.0,3
+3750,Thigalarapalya,3122.0,6.0,235.0,4
+3753,Thigalarapalya,2072.0,4.0,157.0,3
+3754,Thigalarapalya,3362.0,5.0,249.0,4
+3755,Thigalarapalya,3122.0,6.0,245.0,4
+3760,Thigalarapalya,1400.0,2.0,105.0,2
+3763,Thubarahalli,1128.0,2.0,75.0,2
+3764,Thubarahalli,1185.0,2.0,65.0,2
+3765,Thubarahalli,975.0,2.0,55.0,2
+3766,Thubarahalli,1330.0,2.0,75.0,2
+3767,Thubarahalli,1085.0,2.0,70.0,2
+3768,Thubarahalli,1216.0,2.0,80.0,2
+3769,Thubarahalli,1200.0,2.0,80.0,2
+3770,Thubarahalli,1200.0,2.0,79.55,2
+3772,Thubarahalli,2625.0,3.0,175.0,3
+3773,Thubarahalli,1584.0,3.0,101.0,3
+3777,Tumkur Road,1354.0,3.0,90.0,3
+3778,Tumkur Road,1240.0,2.0,84.0,3
+3779,Tumkur Road,1239.0,2.0,82.0,2
+3780,Tumkur Road,1246.0,2.0,82.0,2
+3781,Tumkur Road,1500.0,3.0,100.0,3
+3783,Tumkur Road,1416.0,3.0,94.0,3
+3784,Tumkur Road,1027.0,2.0,60.0,2
+3785,Tumkur Road,1027.0,2.0,68.62,2
+3786,Tumkur Road,1459.0,2.0,95.0,3
+3787,Tumkur Road,992.0,2.0,60.0,2
+3789,Tumkur Road,1441.0,2.0,95.0,3
+3790,Tumkur Road,1240.0,2.0,83.0,3
+3791,Tumkur Road,1027.0,2.0,67.0,2
+3793,Tumkur Road,992.0,2.0,70.0,2
+3795,Uttarahalli,1020.0,2.0,45.0,2
+3796,Uttarahalli,1101.0,2.0,45.0,2
+3797,Uttarahalli,1330.0,2.0,56.0,3
+3798,Uttarahalli,1008.0,2.0,45.0,2
+3799,Uttarahalli,1150.0,2.0,49.0,2
+3800,Uttarahalli,1330.0,2.0,56.0,3
+3803,Uttarahalli,1045.0,2.0,45.0,2
+3804,Uttarahalli,850.0,2.0,37.93,2
+3806,Uttarahalli,1345.0,2.0,57.0,3
+3808,Uttarahalli,1279.0,2.0,48.0,2
+3810,Uttarahalli,1425.0,2.0,64.0,3
+3811,Uttarahalli,1155.0,2.0,40.42,2
+3812,Uttarahalli,1300.0,2.0,55.0,3
+3814,Uttarahalli,1215.0,2.0,52.85,3
+3815,Uttarahalli,1325.0,2.0,53.0,2
+3816,Uttarahalli,1300.0,2.0,60.0,3
+3817,Uttarahalli,850.0,2.0,35.0,2
+3818,Uttarahalli,1390.0,2.0,61.16,3
+3819,Uttarahalli,1090.0,2.0,45.0,2
+3820,Uttarahalli,1123.0,2.0,48.0,2
+3821,Uttarahalli,1329.0,2.0,56.0,3
+3824,Uttarahalli,1125.0,2.0,47.0,2
+3825,Uttarahalli,1180.0,2.0,41.3,2
+3827,Uttarahalli,1160.0,2.0,45.0,2
+3828,Uttarahalli,1330.0,2.0,57.0,3
+3829,Uttarahalli,1125.0,2.0,48.0,2
+3830,Uttarahalli,1160.0,2.0,40.6,2
+3831,Uttarahalli,1075.0,2.0,46.76,2
+3832,Uttarahalli,1155.0,2.0,40.6,2
+3834,Uttarahalli,1180.0,2.0,41.3,2
+3835,Uttarahalli,1002.0,2.0,40.08,2
+3836,Uttarahalli,1002.0,2.0,40.08,2
+3838,Uttarahalli,1155.0,2.0,40.43,2
+3839,Uttarahalli,1125.0,2.0,47.65,2
+3840,Uttarahalli,1300.0,2.0,55.0,2
+3841,Uttarahalli,1025.0,2.0,35.88,2
+3842,Uttarahalli,980.0,2.0,45.0,2
+3843,Uttarahalli,1125.0,2.0,47.0,2
+3844,Uttarahalli,1525.0,2.0,62.82,3
+3847,Uttarahalli,900.0,2.0,35.0,2
+3848,Uttarahalli,1065.0,2.0,42.6,2
+3850,Uttarahalli,1125.0,2.0,47.0,2
+3851,Uttarahalli,1270.0,2.0,55.25,3
+3852,Uttarahalli,1270.0,2.0,55.25,3
+3854,Uttarahalli,1330.0,2.0,58.0,3
+3856,Uttarahalli,1125.0,2.0,48.0,2
+3857,Uttarahalli,1345.0,2.0,57.0,3
+3858,Uttarahalli,1345.0,2.0,57.0,3
+3859,Uttarahalli,1037.0,2.0,36.0,2
+3861,Uttarahalli,1000.0,2.0,39.5,2
+3862,Uttarahalli,1308.0,2.0,53.0,3
+3863,Uttarahalli,1160.0,2.0,40.58,2
+3865,Uttarahalli,1000.0,2.0,35.0,2
+3866,Uttarahalli,1330.0,2.0,57.0,3
+3867,Uttarahalli,1125.0,2.0,47.0,2
+3868,Uttarahalli,1165.0,1.0,42.09,2
+3869,Uttarahalli,1290.0,2.0,56.12,3
+3870,Uttarahalli,1328.0,2.0,56.0,3
+3871,Uttarahalli,1290.0,2.0,56.12,3
+3873,Uttarahalli,1075.0,2.0,46.76,2
+3874,Uttarahalli,1345.0,2.0,57.0,3
+3875,Varthur,1160.0,2.0,44.0,2
+3876,Varthur,1091.0,2.0,34.9,2
+3877,Varthur,1535.0,3.0,65.99,3
+3878,Varthur,1024.0,2.0,42.0,2
+3879,Varthur,1125.0,2.0,40.0,2
+3880,Varthur,1112.0,2.0,40.0,2
+3881,Varthur,1055.0,2.0,45.35,2
+3882,Varthur,977.0,2.0,36.0,2
+3884,Varthur,1111.0,2.0,41.88,2
+3885,Varthur,1140.0,2.0,55.5,2
+3886,Varthur,1140.0,2.0,39.9,2
+3887,Varthur,1090.0,2.0,48.0,2
+3888,Varthur,1450.0,3.0,71.0,3
+3889,Varthur,1210.0,2.0,60.0,2
+3890,Varthur,1070.0,2.0,46.0,2
+3891,Varthur,965.0,2.0,34.0,2
+3892,Varthur,1120.0,2.0,44.24,2
+3893,Varthur,1085.0,2.0,45.0,2
+3895,Varthur,1155.0,2.0,60.0,2
+3896,Varthur,1155.0,2.0,39.0,2
+3897,Varthur,1180.0,2.0,55.0,2
+3899,Varthur,1738.0,2.0,57.35,2
+3900,Varthur,1045.0,2.0,40.65,2
+3901,Varthur,1155.0,2.0,39.0,2
+3902,Varthur,1615.0,3.0,69.43,3
+3903,Varthur,1210.0,2.0,64.15,2
+3905,Varthur,1105.0,2.0,38.0,2
+3906,Varthur,1760.0,2.0,85.0,2
+3907,Varthur,1210.0,2.0,54.0,2
+3908,Varthur,1112.0,2.0,40.0,2
+3910,Varthur,1665.0,3.0,71.58,3
+3911,Vijayanagar,1704.0,3.0,110.0,3
+3912,Vijayanagar,1933.0,3.0,129.0,3
+3913,Vijayanagar,1450.0,3.0,100.0,3
+3914,Vijayanagar,1826.0,3.0,121.0,3
+3915,Vijayanagar,1739.0,3.0,116.0,3
+3916,Vijayanagar,1490.0,3.0,100.0,3
+3917,Vijayanagar,1180.0,2.0,65.0,2
+3918,Vijayanagar,606.0,1.0,34.78,1
+3919,Vijayanagar,1520.0,2.0,103.0,3
+3920,Vijayanagar,1749.0,3.0,117.0,3
+3921,Vijayanagar,606.0,1.0,40.0,1
+3922,Vijayanagar,1300.0,2.0,75.0,3
+3923,Vijayanagar,2047.0,3.0,136.0,3
+3924,Vijayanagar,1178.0,2.0,82.0,2
+3925,Vijayanagar,1019.0,2.0,58.0,2
+3926,Vijayanagar,1375.0,2.0,75.0,3
+3927,Vittasandra,1404.0,2.0,71.0,2
+3928,Vittasandra,1246.0,2.0,67.0,2
+3929,Vittasandra,1404.0,2.0,69.3,2
+3930,Vittasandra,1246.0,2.0,67.3,2
+3931,Vittasandra,1246.0,2.0,64.5,2
+3932,Vittasandra,1246.0,2.0,64.5,2
+3933,Vittasandra,1246.0,2.0,68.0,2
+3935,Vittasandra,1404.0,2.0,75.0,2
+3936,Vittasandra,1246.0,2.0,65.0,2
+3937,Vittasandra,1404.0,2.0,68.8,2
+3938,Vittasandra,1246.0,2.0,62.3,2
+3941,Vittasandra,1404.0,2.0,70.0,2
+3942,Vittasandra,1404.0,2.0,75.0,2
+3944,Vittasandra,1246.0,2.0,67.0,2
+3947,Vittasandra,1246.0,2.0,67.5,2
+3948,Vittasandra,1246.0,2.0,67.5,2
+3949,Vittasandra,1404.0,2.0,70.0,2
+3950,Vittasandra,1404.0,2.0,67.5,2
+3951,Vittasandra,1246.0,2.0,67.4,2
+3953,Whitefield,1459.0,2.0,94.82,2
+3959,Whitefield,1910.0,3.0,161.0,3
+3960,Whitefield,3252.0,4.0,230.0,4
+3963,Whitefield,1150.0,2.0,70.0,2
+3964,Whitefield,4144.0,4.0,315.0,4
+3965,Whitefield,1720.0,3.0,100.0,3
+3967,Whitefield,1640.0,4.0,91.0,3
+3970,Whitefield,2280.0,4.0,126.0,3
+3973,Whitefield,2225.0,2.0,125.0,3
+3975,Whitefield,2268.0,3.0,163.0,4
+3977,Whitefield,2400.0,4.0,200.0,4
+3979,Whitefield,1360.0,2.0,95.0,2
+3981,Whitefield,1697.0,3.0,94.79,3
+3982,Whitefield,5000.0,4.0,400.0,4
+3983,Whitefield,3000.0,5.0,250.0,4
+3984,Whitefield,1700.0,3.0,115.0,3
+3990,Whitefield,1500.0,3.0,130.0,3
+3993,Whitefield,1405.0,2.0,78.0,3
+3994,Whitefield,2225.0,3.0,115.0,3
+3995,Whitefield,1272.0,2.0,95.05,2
+4000,Whitefield,1626.0,3.0,89.0,3
+4001,Whitefield,1585.0,3.0,88.0,3
+4002,Whitefield,1280.0,2.0,85.0,2
+4003,Whitefield,1420.0,2.0,136.0,2
+4004,Whitefield,1697.0,3.0,108.0,3
+4006,Whitefield,3606.0,4.0,312.0,4
+4007,Whitefield,1485.0,2.0,90.0,2
+4008,Whitefield,950.0,1.0,50.0,1
+4009,Whitefield,825.0,1.0,45.0,1
+4012,Whitefield,1635.0,2.0,85.0,3
+4013,Whitefield,1216.0,2.0,79.0,2
+4016,Whitefield,920.0,2.0,63.0,2
+4017,Whitefield,1170.0,2.0,71.0,2
+4018,Whitefield,1118.0,2.0,75.0,2
+4019,Whitefield,1562.0,3.0,103.0,3
+4021,Whitefield,2321.0,4.0,128.0,3
+4022,Whitefield,1320.0,2.0,95.0,2
+4024,Whitefield,3010.0,3.0,200.0,3
+4025,Whitefield,1346.0,2.0,96.17,2
+4027,Whitefield,2500.0,4.0,155.0,4
+4028,Whitefield,2268.0,3.0,146.0,4
+4030,Whitefield,3537.0,5.0,210.0,4
+4032,Whitefield,1697.0,3.0,115.0,3
+4038,Whitefield,1545.0,3.0,79.0,3
+4042,Whitefield,1132.0,2.0,79.28,2
+4044,Whitefield,2830.0,5.0,160.0,4
+4047,Whitefield,3004.0,4.0,285.0,4
+4050,Whitefield,750.0,2.0,52.7,2
+4055,Whitefield,3445.0,5.0,270.0,4
+4056,Whitefield,1700.0,3.0,140.0,3
+4059,Whitefield,1150.0,2.0,90.0,2
+4061,Whitefield,1700.0,3.0,95.0,3
+4062,Whitefield,4960.0,4.0,400.0,4
+4064,Whitefield,2700.0,5.0,175.0,3
+4065,Whitefield,1216.0,2.0,84.0,2
+4066,Whitefield,2882.0,5.0,204.0,4
+4067,Whitefield,1840.0,3.0,140.0,3
+4068,Whitefield,1778.0,3.0,122.0,3
+4070,Whitefield,650.0,1.0,25.0,1
+4071,Whitefield,2155.0,3.0,125.0,4
+4072,Whitefield,905.0,1.0,52.0,1
+4075,Whitefield,1216.0,2.0,75.0,2
+4077,Whitefield,1255.0,2.0,77.0,2
+4082,Whitefield,1745.0,3.0,100.0,3
+4084,Whitefield,825.0,1.0,44.9,1
+4088,Whitefield,1870.0,3.0,138.0,3
+4091,Whitefield,1655.0,3.0,113.0,3
+4092,Whitefield,530.0,1.0,29.44,1
+4094,Whitefield,905.0,1.0,50.0,1
+4095,Whitefield,1600.0,3.0,82.0,3
+4097,Whitefield,905.0,1.0,52.0,1
+4100,Whitefield,1216.0,2.0,83.0,2
+4105,Whitefield,1216.0,2.0,75.0,2
+4106,Whitefield,4000.0,4.0,380.0,4
+4112,Whitefield,750.0,1.0,51.0,1
+4114,Whitefield,1173.0,2.0,77.0,2
+4119,Whitefield,2173.0,3.0,128.0,3
+4121,Whitefield,905.0,1.0,62.0,1
+4122,Whitefield,1870.0,3.0,138.0,3
+4123,Whitefield,1320.0,2.0,99.26,2
+4124,Whitefield,2901.0,4.0,190.0,3
+4125,Whitefield,1485.0,2.0,96.51,2
+4126,Whitefield,1755.0,3.0,101.0,3
+4128,Whitefield,2225.0,3.0,149.0,3
+4129,Whitefield,1250.0,2.0,82.0,2
+4131,Whitefield,1173.0,2.0,78.2,2
+4132,Whitefield,1740.0,4.0,130.0,3
+4133,Whitefield,1216.0,2.0,75.0,2
+4135,Whitefield,1655.0,3.0,120.0,3
+4136,Whitefield,4003.0,6.0,300.0,4
+4139,Whitefield,2023.0,4.0,130.0,3
+4140,Whitefield,2134.0,4.0,118.0,3
+4142,Whitefield,905.0,1.0,60.0,1
+4149,Whitefield,2830.0,5.0,190.0,4
+4150,Whitefield,1295.0,2.0,78.5,2
+4151,Whitefield,840.0,1.0,57.6,1
+4154,Whitefield,1850.0,3.0,150.0,3
+4156,Whitefield,1216.0,2.0,75.0,2
+4157,Whitefield,1356.0,2.0,94.84,2
+4158,Whitefield,1338.0,2.0,103.0,2
+4161,Whitefield,3450.0,4.0,208.0,3
+4164,Whitefield,1267.0,2.0,90.33,2
+4165,Whitefield,1836.0,3.0,125.0,3
+4166,Whitefield,3596.0,3.0,200.0,3
+4169,Whitefield,1216.0,2.0,82.0,2
+4171,Whitefield,1564.0,3.0,103.0,3
+4172,Whitefield,1585.0,3.0,84.0,3
+4173,Whitefield,1216.0,2.0,75.0,2
+4175,Whitefield,1704.0,3.0,120.0,3
+4178,Whitefield,1570.0,3.0,88.0,3
+4179,Whitefield,1216.0,2.0,84.03,2
+4182,Whitefield,2025.0,4.0,115.0,3
+4183,Whitefield,1346.0,2.0,100.0,3
+4186,Whitefield,2990.0,3.0,198.0,4
+4188,Whitefield,1720.0,3.0,98.97,3
+4189,Whitefield,1600.0,3.0,95.0,3
+4190,Whitefield,1655.0,3.0,108.0,3
+4191,Whitefield,1740.0,3.0,95.0,3
+4193,Whitefield,1350.0,2.0,88.0,2
+4195,Whitefield,1216.0,2.0,80.0,2
+4196,Whitefield,2900.0,4.0,225.0,4
+4197,Whitefield,1340.0,2.0,101.0,2
+4199,Whitefield,1626.0,3.0,85.0,3
+4203,Whitefield,1270.0,2.0,65.0,3
+4206,Whitefield,3150.0,3.0,290.0,3
+4211,Whitefield,3940.0,5.0,265.0,4
+4214,Whitefield,1180.0,2.0,77.0,2
+4215,Whitefield,2140.0,3.0,139.0,3
+4220,Whitefield,1431.0,3.0,85.0,3
+4221,Whitefield,524.0,1.0,29.0,1
+4222,Whitefield,2135.0,3.0,149.0,4
+4224,Whitefield,3075.0,2.0,188.0,4
+4225,Whitefield,1760.0,3.0,160.0,3
+4226,Whitefield,1655.0,3.0,110.0,3
+4227,Whitefield,840.0,1.0,57.0,1
+4228,Whitefield,1725.0,3.0,106.0,3
+4231,Whitefield,1639.0,3.0,107.0,3
+4232,Whitefield,3565.0,4.0,218.0,4
+4233,Whitefield,3410.0,5.0,253.0,4
+4236,Whitefield,1250.0,2.0,85.0,2
+4238,Whitefield,1820.0,3.0,140.0,3
+4239,Whitefield,3453.0,4.0,247.0,4
+4242,Whitefield,2280.0,4.0,125.0,3
+4243,Whitefield,2882.0,5.0,200.0,4
+4248,Whitefield,1270.0,2.0,94.0,2
+4249,Whitefield,1220.0,2.0,89.0,2
+4256,Whitefield,5400.0,5.0,475.0,4
+4257,Whitefield,1396.0,3.0,74.0,3
+4263,Whitefield,1615.0,3.0,96.9,3
+4271,Whitefield,1216.0,2.0,75.0,2
+4273,Whitefield,2321.0,4.0,157.0,3
+4274,Whitefield,1224.0,2.0,75.0,2
+4275,Whitefield,1655.0,3.0,113.0,3
+4279,Whitefield,1270.0,2.0,110.0,2
+4280,Whitefield,1660.0,3.0,110.0,3
+4281,Whitefield,1270.0,2.0,105.0,2
+4283,Whitefield,1173.0,2.0,78.2,2
+4284,Whitefield,1457.0,2.0,105.0,3
+4285,Whitefield,1720.0,3.0,128.0,3
+4288,Whitefield,1564.0,3.0,103.0,3
+4291,Whitefield,1639.0,3.0,107.0,3
+4292,Whitefield,1760.0,3.0,139.0,3
+4293,Whitefield,613.0,1.0,48.0,1
+4294,Whitefield,1730.0,3.0,125.0,3
+4296,Whitefield,877.0,1.0,59.0,1
+4299,Yelahanka,1326.0,2.0,78.0,2
+4300,Yelahanka,3050.0,5.0,213.0,5
+4305,Yelahanka,1705.0,3.0,95.0,3
+4306,Yelahanka,1234.0,2.0,80.0,2
+4307,Yelahanka,1315.0,2.0,85.0,2
+4308,Yelahanka,1170.0,2.0,62.5,2
+4309,Yelahanka,697.0,1.0,45.0,1
+4311,Yelahanka,2195.0,4.0,127.0,3
+4312,Yelahanka,1614.0,3.0,95.0,3
+4314,Yelahanka,628.0,1.0,24.0,1
+4316,Yelahanka,654.0,1.0,38.4,1
+4322,Yelahanka,1825.0,3.0,105.0,3
+4323,Yelahanka,1603.0,3.0,96.0,3
+4324,Yelahanka,1304.0,2.0,79.0,2
+4329,Yelahanka,1327.0,2.0,85.0,2
+4332,Yelahanka,1566.0,3.0,97.0,3
+4333,Yelahanka,1270.0,2.0,78.0,2
+4334,Yelahanka,1400.0,2.0,80.54,3
+4336,Yelahanka,1322.0,2.0,86.0,2
+4338,Yelahanka,2675.0,4.0,140.0,4
+4339,Yelahanka,654.0,1.0,37.0,1
+4340,Yelahanka,1465.0,3.0,80.01,3
+4348,Yelahanka,2145.0,3.0,125.0,3
+4350,Yelahanka,1322.0,2.0,75.0,2
+4352,Yelahanka,602.0,1.0,26.0,1
+4353,Yelahanka,1100.0,2.0,60.0,2
+4354,Yelahanka,1614.0,2.0,100.0,3
+4355,Yelahanka,1890.0,3.0,108.0,3
+4356,Yelahanka,1556.0,3.0,86.0,3
+4357,Yelahanka,1610.0,4.0,85.0,3
+4362,Yelahanka,1859.0,3.0,108.0,3
+4364,Yelahanka,1322.0,2.0,80.0,2
+4366,Yelahanka,2600.0,4.0,175.0,4
+4367,Yelahanka,1305.0,2.0,78.0,2
+4369,Yelahanka,1315.0,2.0,75.0,2
+4371,Yelahanka,1614.0,3.0,95.0,3
+4372,Yelahanka,1650.0,3.0,105.0,3
+4377,Yelahanka,1620.0,3.0,90.0,3
+4378,Yelahanka,654.0,1.0,36.25,1
+4379,Yelahanka,1614.0,3.0,93.0,3
+4380,Yelahanka,694.0,1.0,30.84,1
+4381,Yelahanka,1115.0,2.0,60.0,2
+4382,Yelahanka,2317.0,4.0,140.0,3
+4383,Yelahanka,1653.0,3.0,93.0,3
+4384,Yelahanka,654.0,1.0,38.0,1
+4385,Yelahanka,1445.0,2.0,82.0,2
+4387,Yelahanka,602.0,1.0,38.0,1
+4388,Yelahanka,697.0,1.0,35.0,1
+4390,Yelahanka,682.0,1.0,36.23,1
+4392,Yelahanka,1560.0,2.0,98.0,3
+4393,Yelahanka,1780.0,3.0,107.0,3
+4394,Yelahanka,1342.0,2.0,75.0,3
+4395,Yelahanka,1823.0,3.0,103.0,3
+4396,Yelahanka,1792.0,3.0,104.0,3
+4397,Yelahanka,1304.0,2.0,69.97,2
+4400,Yelahanka,1300.0,2.0,69.23,2
+4401,Yelahanka,1705.0,3.0,91.0,3
+4403,Yelahanka,1835.0,3.0,108.0,3
+4405,Yelahanka,1890.0,3.0,109.0,3
+4406,Yelahanka,700.0,1.0,38.0,1
+4407,Yelahanka,1491.0,3.0,85.0,3
+4408,Yelahanka,1330.0,2.0,93.65,2
+4412,Yelahanka,1600.0,3.0,100.0,3
+4416,Yelahanka,1350.0,2.0,85.0,3
+4417,Yelahanka,1633.0,3.0,110.0,3
+4418,Yelahanka,1355.0,2.0,75.0,3
+4422,Yelahanka,1175.0,2.0,67.77,2
+4423,Yelahanka,602.0,1.0,33.0,1
+4424,Yelahanka,1315.0,2.0,77.0,2
+4427,Yelahanka,567.0,1.0,25.0,1
+4428,Yelahanka,602.0,2.0,30.0,1
+4430,Yelahanka,1234.0,2.0,80.0,2
+4433,Yelahanka,1267.0,3.0,78.0,2
+4434,Yelahanka,1360.0,2.0,78.19,2
+4435,Yelahanka New Town,650.0,1.0,33.0,1
+4436,Yelahanka New Town,500.0,1.0,20.0,1
+4437,Yelahanka New Town,1700.0,3.0,90.0,3
+4438,Yelahanka New Town,350.0,1.0,13.5,1
+4439,Yelahanka New Town,1541.0,3.0,80.0,3
+4440,Yelahanka New Town,1385.0,2.0,65.0,2
+4441,Yelahanka New Town,500.0,2.0,24.0,1
+4442,Yelahanka New Town,450.0,1.0,16.0,1
+4443,Yelahanka New Town,1599.0,3.0,80.0,3
+4444,Yelahanka New Town,960.0,2.0,50.0,2
+4445,Yelahanka New Town,1209.0,2.0,65.0,3
+4446,Yelahanka New Town,1400.0,2.0,80.0,3
+4447,Yelahanka New Town,500.0,1.0,18.0,1
+4448,Yelahanka New Town,488.0,1.0,20.0,1
+4450,Yelahanka New Town,1426.0,2.0,61.5,3
+4451,Yelahanka New Town,1290.0,2.0,70.0,2
+4453,Yeshwanthpur,1693.0,3.0,108.0,3
+4454,Yeshwanthpur,667.0,1.0,36.85,1
+4455,Yeshwanthpur,1950.0,4.0,130.0,4
+4457,Yeshwanthpur,665.0,1.0,36.85,1
+4458,Yeshwanthpur,1161.0,2.0,64.08,2
+4461,Yeshwanthpur,671.0,1.0,36.85,1
+4462,Yeshwanthpur,668.0,1.0,36.85,1
+4463,Yeshwanthpur,1185.0,2.0,75.84,2
+4464,Yeshwanthpur,1400.0,2.0,100.0,2
+4467,Yeshwanthpur,673.0,1.0,36.85,1
+4470,Yeshwanthpur,669.0,1.0,36.85,1
+4473,Yeshwanthpur,670.0,1.0,36.85,1
+4475,Yeshwanthpur,1240.0,2.0,80.0,2
+4476,Yeshwanthpur,1713.0,3.0,110.0,3
+4477,Yeshwanthpur,1144.0,2.0,67.0,2
+4479,Yeshwanthpur,666.0,1.0,36.8,1
+4481,Yeshwanthpur,1165.0,2.0,85.0,2
+4482,Yeshwanthpur,1163.0,2.0,64.08,2
+4485,Yeshwanthpur,994.0,2.0,54.67,1
+4486,Yeshwanthpur,1500.0,3.0,100.0,3
+4488,Yeshwanthpur,1164.0,2.0,64.08,2
+4490,Yeshwanthpur,674.0,1.0,36.85,1
+4492,Yeshwanthpur,672.0,1.0,36.85,1
+4493,Yeshwanthpur,1162.0,2.0,64.08,2
+4495,Yeshwanthpur,1692.0,3.0,108.0,3
+4498,Yeshwanthpur,1160.0,2.0,64.08,2
+4500,Yeshwanthpur,1855.0,3.0,135.0,3
+4501,other,600.0,1.0,38.0,1
+4503,other,845.0,2.0,55.0,2
+4504,other,2511.0,3.0,205.0,3
+4505,other,1660.0,2.0,105.0,3
+4506,other,1000.0,2.0,70.0,2
+4509,other,1413.0,2.0,75.0,3
+4511,other,1870.0,3.0,110.0,3
+4512,other,1260.0,2.0,85.05,3
+4514,other,1904.0,3.0,150.0,3
+4515,other,2000.0,3.0,175.0,3
+4516,other,1425.0,2.0,75.0,3
+4519,other,1580.0,3.0,100.0,3
+4520,other,1148.0,2.0,60.0,2
+4522,other,1644.0,3.0,84.0,3
+4523,other,1285.0,2.0,72.5,2
+4524,other,4050.0,3.0,280.0,3
+4525,other,2420.0,3.0,185.0,3
+4526,other,3045.0,3.0,170.0,3
+4528,other,4111.0,4.0,250.0,4
+4531,other,2000.0,4.0,120.0,4
+4533,other,1665.0,3.0,95.0,3
+4534,other,1560.0,3.0,115.0,3
+4537,other,1645.0,3.0,95.0,3
+4538,other,1192.0,2.0,74.0,2
+4540,other,1800.0,3.0,150.0,3
+4542,other,1308.0,2.0,89.04,2
+4546,other,1760.0,3.0,88.0,3
+4550,other,5000.0,9.0,360.0,11
+4554,other,1753.0,3.0,120.0,3
+4555,other,1000.0,2.0,53.0,2
+4556,other,1353.0,2.0,110.0,2
+4559,other,5000.0,9.0,210.0,9
+4560,other,1325.0,2.0,90.0,3
+4561,other,1056.0,2.0,80.0,2
+4566,other,1630.0,3.0,85.0,3
+4567,other,2791.0,3.0,223.0,3
+4568,other,834.0,1.0,60.0,1
+4569,other,1374.0,2.0,95.0,2
+4570,other,1375.0,3.0,70.0,3
+4571,other,469.0,1.0,25.0,1
+4573,other,750.0,1.0,40.0,1
+4575,other,1875.0,3.0,165.0,3
+4576,other,2300.0,3.0,120.0,3
+4578,other,1750.0,3.0,120.0,3
+4579,other,1500.0,2.0,87.0,3
+4585,other,1200.0,2.0,62.5,2
+4588,other,1468.0,2.0,140.0,2
+4591,other,1105.0,2.0,58.0,2
+4594,other,1566.0,3.0,83.3,3
+4595,other,1665.0,3.0,86.58,3
+4596,other,1976.0,3.0,184.0,3
+4598,other,1200.0,3.0,95.0,3
+4599,other,1180.0,2.0,69.0,2
+4601,other,1282.0,2.0,87.0,2
+4602,other,1350.0,2.0,80.0,2
+4603,other,650.0,2.0,42.0,2
+4605,other,1141.0,2.0,62.0,2
+4610,other,1464.0,2.0,105.0,3
+4612,other,1480.0,3.0,90.0,3
+4614,other,1500.0,3.0,115.0,3
+4615,other,1824.0,3.0,125.0,3
+4619,other,1865.0,3.0,145.0,3
+4620,other,1039.0,2.0,80.0,2
+4622,other,6000.0,5.0,400.0,4
+4626,other,1475.0,2.0,120.0,3
+4629,other,14000.0,3.0,800.0,4
+4633,other,1960.0,3.0,160.0,3
+4636,other,1050.0,2.0,67.0,2
+4637,other,1596.0,3.0,105.0,3
+4644,other,1150.0,2.0,72.2,2
+4647,other,1535.0,3.0,95.0,3
+4649,other,1440.0,2.0,98.0,2
+4650,other,1100.0,2.0,60.0,2
+4651,other,1080.0,2.0,80.0,2
+4653,other,1756.0,3.0,100.0,3
+4654,other,1532.0,3.0,92.0,3
+4655,other,1650.0,3.0,110.0,3
+4656,other,1200.0,2.0,66.0,2
+4660,other,1400.0,2.0,73.0,3
+4661,other,1373.0,3.0,72.0,3
+4663,other,1390.0,3.0,120.0,3
+4666,other,1600.0,3.0,80.0,3
+4669,other,1269.72,2.0,68.0,2
+4670,other,1168.0,3.0,70.0,3
+4673,other,1515.0,3.0,93.93,3
+4675,other,2070.0,3.0,162.0,3
+4677,other,1645.0,3.0,100.0,3
+4678,other,595.0,1.0,42.0,1
+4681,other,1170.0,2.0,86.0,2
+4682,other,2800.0,2.0,200.0,3
+4685,other,2028.0,4.0,162.0,4
+4687,other,1670.0,3.0,91.86,3
+4689,other,1250.0,2.0,80.0,3
+4690,other,1296.0,2.0,75.0,2
+4691,other,800.0,2.0,50.0,2
+4695,other,1020.0,2.0,58.0,2
+4696,other,1614.0,3.0,110.0,3
+4697,other,3012.0,6.0,250.0,4
+4698,other,1450.0,2.0,135.0,3
+4699,other,1188.0,2.0,73.0,2
+4701,other,1150.0,2.0,63.0,2
+4702,other,2479.13,3.0,215.0,3
+4712,other,1685.0,2.0,110.0,3
+4713,other,1700.0,3.0,130.0,3
+4715,other,500.0,1.0,20.0,1
+4716,other,1765.0,3.0,105.0,3
+4717,other,1265.0,2.0,70.0,2
+4718,other,2045.0,4.0,154.0,3
+4719,other,925.0,2.0,51.0,2
+4720,other,1415.0,2.0,110.0,2
+4722,other,1840.0,3.0,155.0,3
+4723,other,1109.0,2.0,60.0,2
+4724,other,1533.0,3.0,115.0,3
+4725,other,1352.0,2.0,87.5,2
+4726,other,1560.0,3.0,85.0,3
+4727,other,3012.0,6.0,268.0,4
+4728,other,1375.0,2.0,85.0,3
+4732,other,1775.0,3.0,110.0,3
+4733,other,1500.0,3.0,88.0,3
+4735,other,1140.0,2.0,76.0,2
+4736,other,1000.0,1.0,55.0,2
+4737,other,1934.0,3.0,150.0,3
+4741,other,1850.0,3.0,168.0,3
+4744,other,1100.0,2.0,60.0,2
+4745,other,1760.0,3.0,145.0,3
+4747,other,1942.0,3.0,102.0,3
+4748,other,1000.0,2.0,53.0,2
+4750,other,1533.0,3.0,85.0,3
+4752,other,605.0,1.0,29.0,1
+4753,other,1452.55,2.0,110.0,2
+4754,other,1170.0,2.0,105.0,2
+4755,other,1352.0,2.0,85.0,2
+4756,other,1550.0,2.0,90.0,3
+4757,other,1405.0,2.0,77.0,3
+4758,other,1945.0,3.0,120.0,3
+4761,other,1030.0,2.0,61.0,2
+4763,other,1520.0,3.0,80.0,3
+4765,other,2072.0,3.0,108.0,3
+4766,other,1210.0,2.0,72.0,2
+4767,other,11338.0,9.0,1000.0,6
+4768,other,1170.0,2.0,68.0,2
+4772,other,1370.0,2.0,75.0,3
+4776,other,1900.0,3.0,160.0,3
+4778,other,4500.0,5.0,250.0,7
+4786,other,1300.0,2.0,80.0,2
+4787,other,2167.0,3.0,170.0,3
+4788,other,1165.0,2.0,75.0,2
+4791,other,1043.0,2.0,55.0,2
+4793,other,1180.0,2.0,100.0,2
+4797,other,1460.0,3.0,88.0,3
+4798,other,1685.0,3.0,95.0,3
+4799,other,4000.0,5.0,280.0,4
+4808,other,794.0,1.0,60.0,1
+4809,other,2800.0,3.0,250.0,3
+4811,other,4051.0,4.0,345.0,4
+4813,other,1308.0,2.0,92.66,2
+4814,other,1991.0,3.0,160.0,3
+4815,other,1325.0,2.0,70.0,2
+4823,other,1672.0,3.0,150.0,3
+4824,other,1468.0,3.0,130.0,2
+4827,other,1350.0,2.0,68.0,3
+4829,other,1200.0,2.0,90.0,2
+4830,other,1460.0,2.0,73.0,3
+4832,other,1125.0,2.0,75.0,2
+4833,other,1596.0,3.0,95.0,3
+4834,other,1639.0,3.0,123.0,3
+4837,other,925.0,2.0,63.0,2
+4838,other,1570.0,3.0,115.0,3
+4839,other,1665.0,3.0,86.91,3
+4840,other,1350.0,2.0,87.01,3
+4842,other,1340.0,3.0,77.0,3
+4847,other,596.0,1.0,42.0,1
+4848,other,1200.0,4.0,110.0,4
+4849,other,1405.0,2.0,70.0,3
+4850,other,1750.0,3.0,149.0,3
+4852,other,985.0,2.0,63.0,2
+4853,other,1490.0,2.0,88.0,3
+4856,other,4428.0,4.0,255.0,4
+4858,other,794.0,1.0,65.0,1
+4862,other,1374.0,2.0,70.0,3
+4864,other,1500.0,2.0,97.0,3
+4868,other,2400.0,2.0,160.0,2
+4870,other,1302.0,2.0,69.1,2
+4873,other,1390.0,2.0,80.0,3
+4875,other,1350.0,2.0,80.99,3
+4876,other,1500.0,3.0,87.0,3
+4877,other,1839.0,3.0,165.0,3
+4882,other,1559.0,3.0,127.0,3
+4884,other,1750.0,3.0,150.0,3
+4885,other,1896.0,3.0,125.0,4
+4886,other,1605.0,2.0,85.0,3
+4887,other,1140.0,2.0,65.0,2
+4889,other,1255.0,2.0,80.0,2
+4890,other,1904.0,3.0,155.0,3
+4891,other,2135.0,3.0,160.0,3
+4892,other,1000.0,2.0,58.0,2
+4894,other,1325.0,2.0,70.0,2
+4896,other,2776.0,4.0,195.0,3
+4897,other,1185.0,2.0,85.0,2
+4898,other,1265.0,2.0,82.0,3
+4899,other,2000.0,3.0,160.0,3
+4900,other,1352.0,2.0,75.0,2
+4901,other,1300.0,2.0,70.0,3
+4903,other,1532.0,3.0,115.0,3
+4904,other,3100.0,3.0,250.0,3
+4905,other,1827.0,3.0,100.0,3
+4906,other,1210.0,2.0,75.0,2
+4907,other,1500.0,3.0,95.0,3
+4909,other,1180.0,2.0,63.0,2
+4910,other,2270.0,3.0,180.0,3
+4912,other,1400.0,2.0,78.0,2
+4913,other,1155.0,2.0,60.0,3
+4915,other,1645.0,3.0,95.0,3
+4919,other,1097.0,2.0,65.0,2
+4923,other,4104.0,4.0,360.0,4
+4925,other,1505.0,2.0,90.0,2
+4926,other,1810.0,4.0,148.0,3
+4927,other,1530.0,2.0,97.0,3
+4931,other,1400.0,2.0,80.0,2
+4932,other,745.0,2.0,50.0,2
+4934,other,833.0,1.0,49.0,1
+4935,other,1220.0,2.0,68.0,2
+4936,other,1545.0,3.0,85.0,3
+4939,other,1428.0,2.0,80.0,3
+4943,other,1655.0,3.0,155.0,3
+4944,other,1200.0,2.0,75.0,2
+4950,other,1730.0,3.0,140.0,3
+4952,other,1758.0,3.0,95.0,3
+4953,other,1342.0,3.0,92.0,3
+4956,other,1645.0,3.0,87.5,3
+4958,other,2600.0,3.0,140.0,3
+4962,other,1235.0,2.0,65.0,2
+4963,other,1300.0,3.0,77.99,3
+4967,other,1590.0,3.0,120.0,3
+4970,other,1560.0,2.0,145.0,2
+4971,other,1340.0,2.0,77.0,2
+4974,other,1665.0,3.0,105.0,3
+4976,other,2370.0,4.0,195.0,3
+4978,other,1065.0,2.0,58.0,2
+4979,other,1342.0,2.0,115.0,2
+4982,other,1200.0,3.0,72.0,3
+4984,other,1388.0,3.0,69.99,3
+4986,other,1170.0,2.0,86.0,2
+4987,other,4830.0,5.0,390.0,4
+4991,other,2065.0,3.0,130.0,3
+4993,other,3080.0,2.0,285.0,4
+4995,other,1100.0,2.0,85.0,2
+4996,other,1559.0,3.0,120.0,3
+4997,other,1550.0,2.0,79.0,3
+5002,other,1508.0,3.0,75.0,3
+5003,other,1110.0,2.0,58.0,2
+5005,other,1265.0,2.0,78.0,2
+5008,other,1495.0,2.0,75.0,3
+5009,other,1450.0,2.0,81.0,3
+5010,other,1143.0,2.0,62.0,2
+5013,other,600.0,1.0,43.0,1
+5016,other,1477.0,2.0,80.0,3
+5017,other,1793.0,3.0,98.0,3
+5020,other,3563.0,6.0,310.0,4
+5021,other,3300.0,5.0,318.0,4
+5022,other,2250.0,3.0,113.0,3
+5023,other,985.0,2.0,55.0,2
+5027,other,1350.0,2.0,68.0,3
+5028,other,1310.0,2.0,68.0,3
+5030,other,1760.0,3.0,160.0,3
+5032,other,1100.0,2.0,78.0,2
+5035,other,1475.0,3.0,78.0,3
+5036,other,1255.0,2.0,120.0,2
+5040,other,1233.0,2.0,100.0,2
+5047,other,1652.5,3.0,90.0,3
+5048,other,2159.0,3.0,110.0,3
+5049,other,1680.0,3.0,135.0,3
+5056,other,1760.0,2.0,116.0,3
+5058,other,1670.0,3.0,160.0,3
+5059,other,1410.0,2.0,75.0,2
+5060,other,900.0,2.0,50.0,2
+5066,other,1350.0,3.0,78.3,3
+5067,other,1560.0,3.0,125.0,3
+5068,other,550.0,1.0,23.0,1
+5069,other,1783.0,3.0,125.0,3
+5070,other,1570.0,3.0,78.0,3
+5071,other,1750.0,3.0,150.0,3
+5075,other,827.0,2.0,45.0,2
+5078,other,1458.0,3.0,79.0,3
+5081,other,2200.0,4.0,160.0,3
+5084,other,1656.0,3.0,90.0,3
+5085,other,1900.0,3.0,155.0,3
+5086,other,1100.0,2.0,61.0,2
+5087,other,1942.0,3.0,155.0,3
+5088,other,1515.0,3.0,90.0,3
+5089,other,935.0,2.0,51.5,2
+5094,other,583.0,1.0,26.9,1
+5097,other,1717.0,3.0,99.0,3
+5100,other,1190.0,2.0,70.0,2
+5101,other,1594.0,3.0,99.0,3
+5102,other,1250.0,2.0,68.0,2
+5105,other,2070.0,3.0,135.0,3
+5111,other,1500.0,2.0,130.0,2
+5113,other,1504.0,2.0,100.0,3
+5118,other,1490.0,2.0,115.0,3
+5120,other,1740.0,3.0,120.0,3
+5121,other,1020.0,2.0,60.0,2
+5122,other,550.0,1.0,16.0,1
+5125,other,3664.0,3.0,325.0,3
+5126,other,1520.0,3.0,111.0,3
+5128,other,1250.0,2.0,90.0,2
+5130,other,907.0,1.0,38.0,1
+5131,other,1230.0,2.0,70.0,2
+5132,other,1600.0,3.0,95.0,3
+5133,other,3463.0,6.0,310.0,4
+5134,other,1570.0,3.0,110.0,3
+5137,other,2120.0,3.0,177.0,3
+5138,other,1315.0,2.0,65.0,3
+5140,other,1713.0,3.0,125.0,3
+5143,other,1600.0,3.0,112.0,3
+5144,other,1266.67,2.0,69.0,2
+5146,other,1800.0,3.0,95.0,3
+5149,other,1089.0,2.0,60.0,2
+5151,other,1022.0,2.0,57.0,2
+5156,other,1333.0,2.0,77.27,2
+5157,other,2000.0,3.0,105.0,3
+5161,other,1200.0,3.0,99.0,3
+5163,other,1012.0,2.0,59.0,2
+5167,other,1200.0,2.0,80.0,2
+5169,other,665.0,1.0,32.0,1
+5170,other,2456.0,3.0,220.0,3
+5173,other,1717.0,3.0,120.0,3
+5175,other,1504.0,2.0,102.0,3
+5177,other,1490.0,2.0,92.0,3
+5178,other,1044.0,2.0,60.0,2
+5179,other,1352.0,3.0,93.0,2
+5181,other,1640.0,3.0,84.0,3
+5183,other,1240.0,2.0,65.0,3
+5184,other,1293.0,2.0,75.0,2
+5189,other,2400.0,3.0,180.0,3
+5192,other,834.0,1.0,62.0,1
+5195,other,1335.0,2.0,87.0,3
+5201,other,1350.0,3.0,68.0,3
+5203,other,2274.24,4.0,160.0,3
+5205,other,1570.0,3.0,80.0,3
+5207,other,2515.0,4.0,155.0,3
+5208,other,1440.0,3.0,72.0,3
+5211,other,1567.0,3.0,140.0,2
+5213,other,1300.0,2.0,75.0,3
+5215,other,1050.0,2.0,55.0,2
+5216,other,1421.0,2.0,90.0,2
+5218,other,3200.0,3.0,260.0,3
+5219,other,1450.0,3.0,90.0,3
+5220,other,1374.0,3.0,72.0,3
+5221,other,1893.0,3.0,115.0,3
+5223,other,1308.0,2.0,89.04,2
+5224,other,1205.0,2.0,70.0,2
+5225,other,1500.0,3.0,90.0,3
+5227,other,1400.0,2.0,85.0,2
+5228,other,925.0,2.0,70.0,2
+5230,other,1480.0,3.0,74.0,3
+5231,other,1253.0,2.0,81.5,2
+5233,other,1315.0,3.0,65.0,3
+5235,other,1305.0,2.0,70.0,2
+5238,other,4800.0,5.0,420.0,4
+5240,other,2273.0,4.0,192.0,3
+5241,other,655.0,1.0,27.0,1
+5242,other,600.0,1.0,18.0,1
+5245,other,1400.0,2.0,78.0,3
+5246,other,985.0,2.0,57.0,2
+5247,other,1540.0,2.0,78.0,3
+5249,other,1760.0,3.0,142.0,3
+5253,other,2095.0,3.0,142.0,3
+5254,other,1600.0,2.0,88.0,3
+5256,other,1300.0,3.0,77.99,3
+5257,other,1280.0,2.0,100.0,3
+5258,other,1650.0,3.0,110.0,3
+5264,other,1257.0,2.0,93.0,2
+5265,other,1517.0,2.0,125.0,2
+5267,other,1325.0,2.0,73.0,2
+5269,other,1365.0,2.0,72.0,3
+5270,other,2159.0,3.0,120.0,3
+5271,other,1200.0,3.0,72.0,3
+5272,other,2700.0,2.0,260.0,3
+5274,other,1730.0,3.0,93.0,3
+5275,other,1998.0,3.0,117.0,3
+5276,other,1450.0,2.0,85.0,3
+5277,other,527.0,1.0,35.0,1
+5278,other,1804.0,3.0,150.0,3
+5282,other,1250.0,2.0,95.0,2
+5283,other,1850.0,3.0,95.0,3
+5284,other,1567.0,3.0,100.0,3
+5286,other,1471.0,2.0,75.0,3
+5287,other,1220.0,2.0,65.0,2
+5289,other,1407.0,2.0,83.87,2
+5291,other,1200.0,2.0,67.0,2
+5295,other,1240.0,2.0,63.0,3
+5302,other,1075.0,2.0,57.0,2
+5303,other,1800.0,4.0,115.0,3
+5305,other,1499.0,3.0,89.0,3
+5308,other,1050.0,2.0,65.0,2
+5309,other,1056.0,2.0,55.0,2
+5311,other,1770.0,3.0,90.0,3
+5313,other,2357.0,3.0,135.0,3
+5314,other,1464.0,2.0,135.0,3
+5317,other,2400.0,4.0,130.0,3
+5318,other,1225.0,2.0,71.05,2
+5324,other,1620.0,3.0,95.0,3
+5328,other,1700.0,3.0,110.0,3
+5329,other,3700.0,4.0,314.0,4
+5331,other,4800.0,6.0,420.0,4
+5334,other,1720.0,2.0,126.0,3
+5337,other,1100.0,2.0,61.0,2
+5341,other,1465.0,2.0,88.0,3
+5342,other,1450.0,3.0,75.0,3
+5343,other,800.0,1.0,29.5,1
+5344,other,1352.0,2.0,72.0,2
+5345,other,1500.0,3.0,90.0,3
+5346,other,1275.0,2.0,105.0,2
+5349,other,1237.0,3.0,78.0,3
+5354,other,1900.0,3.0,150.0,3
+5355,other,1160.0,2.0,75.0,2
+5356,other,1257.0,2.0,105.0,2
+5361,other,1155.0,2.0,65.0,2
+5363,other,1148.0,2.0,69.0,2
+5364,other,1719.0,3.0,110.0,3
+5366,other,3000.0,4.0,264.0,4
+5368,other,1320.0,2.0,90.0,2
+5374,other,1332.0,2.0,101.0,2
+5375,other,1012.0,2.0,59.0,2
+5380,other,1600.0,2.0,90.0,3
+5381,other,1508.0,3.0,75.0,3
+5383,other,2996.0,4.0,200.0,4
+5385,other,2357.0,3.0,135.0,3
+5386,other,1310.0,3.0,90.0,3
+5387,other,1400.0,2.0,80.0,3
+5388,other,1603.0,2.0,125.0,3
+5392,other,1275.0,2.0,69.0,2
+5393,other,1623.0,3.0,155.0,3
+5399,other,991.0,2.0,64.0,2
+5401,other,2648.0,3.0,238.0,3
+5403,other,1721.0,3.0,93.0,3
+5405,other,1480.0,3.0,75.0,3
+5407,other,4800.0,4.0,420.0,4
+5408,other,1300.0,2.0,80.0,3
+5409,other,1009.0,2.0,65.0,2
+5410,other,2400.0,4.0,135.0,4
+5412,other,4446.0,3.0,410.0,3
+5418,other,1130.0,2.0,75.0,2
+5422,other,1202.0,2.0,65.0,2
+5426,other,4041.0,4.0,345.0,4
+5427,other,1210.0,2.0,75.0,2
+5428,other,1600.0,3.0,130.0,3
+5430,other,1130.0,2.0,68.0,2
+5434,other,1100.0,2.0,57.6,2
+5435,other,2159.0,3.0,120.0,3
+5436,other,1340.0,2.0,71.0,2
+5439,other,1450.0,2.0,90.0,2
+5442,other,925.0,2.0,55.0,2
+5443,other,3900.0,3.0,250.0,3
+5444,other,1715.0,3.0,95.0,3
+5447,other,4382.0,4.0,400.0,4
+5450,other,1293.0,2.0,80.0,2
+5451,other,1864.0,3.0,115.0,3
+5455,other,1300.0,3.0,77.99,3
+5456,other,2950.0,4.0,250.0,4
+5457,other,1464.0,2.0,115.0,3
+5460,other,1733.5,3.0,120.0,3
+5461,other,1415.0,2.0,120.0,2
+5464,other,1025.0,2.0,65.0,2
+5465,other,1020.0,2.0,70.0,2
+5466,other,1155.0,2.0,69.0,2
+5468,other,1000.0,2.0,58.0,2
+5470,other,1423.0,2.0,71.73,3
+5477,other,1201.0,2.0,65.0,2
+5478,other,1370.0,2.0,87.0,3
+5480,other,1265.0,2.0,68.0,2
+5481,other,1450.0,2.0,90.0,3
+5483,other,660.0,1.0,35.0,1
+5484,other,1140.0,2.0,60.0,2
+5485,other,1458.0,2.0,87.0,3
+5486,other,1178.0,2.0,80.0,2
+5489,other,1810.0,3.0,131.0,3
+5490,other,2400.0,2.0,195.0,3
+5491,other,1277.0,2.0,92.0,2
+5496,other,1839.0,3.0,160.0,3
+5499,other,650.0,1.0,50.0,1
+5500,other,2100.0,3.0,125.0,3
+5503,other,1100.0,2.0,60.0,2
+5505,other,1182.0,2.0,60.1,3
+5508,other,1410.0,3.0,90.0,3
+5509,other,1469.0,2.0,99.14,2
+5510,other,1460.0,2.0,87.0,3
+5511,other,1260.0,2.0,85.05,3
+5513,other,2507.0,4.0,155.0,4
+5517,other,509.0,1.0,20.0,1
+5518,other,3535.0,4.0,215.0,4
+5520,other,2050.0,3.0,135.0,3
+5521,other,1600.0,3.0,100.0,3
+5523,other,1184.0,2.0,62.0,2
+5525,other,1515.0,2.0,135.0,3
+5526,other,3200.0,4.0,270.0,4
+5527,other,1165.0,2.0,65.0,2
+5532,other,4395.0,3.0,240.0,3
+5535,other,1269.0,2.0,63.0,3
+5536,other,1220.0,2.0,65.0,2
+5537,other,2045.0,3.0,108.0,3
+5539,other,1310.0,2.0,88.0,2
+5540,other,1600.0,3.0,90.0,3
+5542,other,1441.0,2.0,115.0,2
+5544,other,610.0,1.0,28.0,1
+5545,other,1300.0,3.0,77.99,3
+5546,other,1864.0,3.0,120.0,3
+5549,other,1100.0,2.0,62.0,2
+5550,other,1392.0,3.0,69.46,3
+5551,other,1476.0,2.0,73.0,3
+5552,other,1279.0,2.0,100.0,2
+5557,other,740.0,1.0,23.65,1
+5561,other,1449.0,3.0,72.0,3
+5562,other,1300.0,2.0,95.0,2
+5564,other,1095.0,2.0,85.41,2
+5565,other,1776.0,3.0,124.0,3
+5567,other,6652.0,6.0,510.0,4
+5569,other,3150.0,4.0,180.0,4
+5570,other,1776.0,3.0,150.0,3
+5571,other,1293.0,2.0,80.0,2
+5572,other,1280.0,2.0,68.48,2
+5573,other,1475.0,3.0,75.0,3
+5576,other,1100.0,2.0,75.0,2
+5577,other,1192.0,2.0,75.0,2
+5579,other,1250.0,2.0,75.0,2
+5582,other,1180.0,2.0,65.0,2
+5589,other,1350.0,3.0,80.99,3
+5593,other,1000.0,2.0,60.0,2
+5596,other,675.0,1.0,35.0,1
+5602,other,485.0,1.0,19.5,1
+5603,other,1419.0,3.0,85.0,3
+5605,other,1145.0,2.0,60.0,3
+5608,other,2150.0,3.0,170.0,3
+5609,other,1368.0,2.0,87.0,2
+5610,other,1507.0,3.0,80.0,3
+5611,other,960.0,2.0,50.0,2
+5613,other,1175.0,2.0,83.0,2
+5614,other,1050.0,2.0,59.0,2
+5615,other,2400.0,3.0,200.0,4
+5616,other,1200.0,2.0,110.0,3
+5617,other,1400.0,3.0,98.0,3
+5621,other,1610.0,2.0,119.0,3
+5625,other,2360.0,3.0,185.0,4
+5626,other,1760.0,3.0,90.0,3
+5627,other,1100.0,2.0,58.5,2
+5638,other,1013.0,2.0,60.0,2
+5641,other,1625.0,3.0,95.0,3
+5642,other,1300.0,2.0,90.0,2
+5645,other,1420.0,2.0,95.0,3
+5647,other,2135.0,3.0,170.0,3
+5650,other,1150.0,2.0,90.0,2
+5651,other,5480.0,4.0,400.0,3
+5652,other,1500.0,3.0,75.0,3
+5653,other,5656.0,5.0,499.0,3
+5657,other,1625.0,3.0,150.0,3
+5659,other,1515.0,3.0,80.5,3
+5660,other,1470.0,2.0,99.0,3
+5663,other,1231.0,2.0,66.0,2
+5664,other,1750.0,3.0,100.0,3
+5666,other,1738.0,3.0,110.0,3
+5667,other,1290.0,2.0,72.0,2
+5668,other,1876.0,3.0,150.0,3
+5669,other,1720.0,3.0,95.0,3
+5670,other,850.0,2.0,45.0,2
+5671,other,1832.0,3.0,160.0,3
+5673,other,1290.0,2.0,71.95,2
+5677,other,720.0,1.0,28.0,1
+5678,other,1100.0,2.0,90.0,2
+5680,other,600.0,1.0,22.8,1
+5681,other,540.0,1.0,24.0,1
+5687,other,1442.0,3.0,80.0,3
+5689,other,1855.0,3.0,96.0,3
+5690,other,1280.0,2.0,88.0,2
+5691,other,1175.0,2.0,75.0,2
+5692,other,1770.0,3.0,99.0,3
+5693,other,1800.0,3.0,130.0,3
+5696,other,1570.0,2.0,95.0,3
+5697,other,2250.0,3.0,180.0,3
+5700,other,1684.0,3.0,86.0,3
+5702,other,1989.0,4.0,155.0,3
+5704,other,1950.0,3.0,132.0,3
+5705,other,1600.0,3.0,102.0,3
+5709,other,1850.0,3.0,110.0,3
+5712,other,1719.0,3.0,95.0,3
+5713,other,1200.0,3.0,80.0,2
+5718,other,540.0,1.0,22.5,1
+5720,other,1100.0,2.0,85.0,2
+5721,other,1360.0,2.0,73.0,3
+5722,other,1945.0,3.0,135.0,3
+5724,other,1081.0,2.0,60.0,2
+5727,other,1369.0,2.0,72.0,3
+5729,other,1035.0,2.0,60.0,2
+5732,other,1830.0,3.0,95.0,3
+5735,other,1350.0,3.0,80.99,3
+5736,other,1100.0,2.0,64.08,2
+5739,other,1012.0,2.0,62.0,2
+5740,other,1200.0,2.0,75.0,2
+5741,other,1490.0,3.0,140.0,3
+5743,other,1650.0,1.0,130.0,2
+5744,other,1500.0,2.0,78.0,3
+5746,other,1155.0,2.0,64.0,2
+5747,other,1508.0,3.0,77.0,3
+5749,other,1095.0,2.0,57.0,2
+5752,other,1353.0,2.0,110.0,2
